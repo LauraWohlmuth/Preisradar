@@ -232,6 +232,12 @@ def geizhals_angebote(seite, quelle):
         lief = re.search(r"Onlineshop:\|\s*([^|]+)", t) or re.search(r"\|\s*((?:nicht )?lagernd[^|]*|Lieferzeit[^|]*|[^|]*Werktage[^|]*)", t)
         a["lieferung"] = lief.group(1).strip() if lief else None
         a["verfuegbar"] = "offer--available" in klasse
+        # geizhals markiert nur sofort Lieferbares als "available". Händler mit Lieferzeit in Werktagen
+        # (z. B. Cyberport "Lieferzeit 7-14 Werktage") sind bestellbar: zählen mit, werden aber als "nicht sofort" markiert.
+        if not a["verfuegbar"] and a["lieferung"] and re.search(r"(?i)\d\s*(?:-|bis)?\s*\d*\s*(?:werk)?tag|lagernd|vorrätig|verfügbar", a["lieferung"]) \
+                and not re.search(r"(?i)nicht (?:lagernd|lieferbar|verfügbar|vorrätig)|ausverkauft|unbekannt", a["lieferung"]):
+            a["verfuegbar"] = True
+            a["nicht_sofort"] = True
         stand = re.search(r"Preis vom:\|\s*([\d.]+, [\d:]+)", t)
         a["preis_stand"] = stand.group(1) if stand else None
         vb = quelle.get("variante_block", "MDHE4D")  # Pflichtbegriff im Angebot; leer = jede Zeile der Produktseite zählt
