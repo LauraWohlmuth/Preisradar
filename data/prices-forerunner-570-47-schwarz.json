@@ -1061,7 +1061,23 @@
    "guenstigster": 429.0,
    "neuer_tiefstwert": true,
    "melden": true
+  },
+  {
+   "zeit": "2026-11-28T17:20:09+01:00",
+   "quellen": [
+    {
+     "quelle": "geizhals.de",
+     "url": "https://geizhals.de/garmin-forerunner-570-47mm-slate-grey-aluminium-translucent-black-010-02971-00-a3493578.html",
+     "abgerufen_um": "2026-11-28T17:20:09+01:00",
+     "status": "nicht prüfbar",
+     "grund": "Seite nicht geladen: HTTP Error 429: Too Many Requests"
+    }
+   ],
+   "angebote": [],
+   "guenstigster": null,
+   "neuer_tiefstwert": false,
+   "melden": false
   }
  ],
- "stand": "2026-11-28T17:18:06+01:00"
+ "stand": "2026-11-28T17:20:09+01:00"
 }
