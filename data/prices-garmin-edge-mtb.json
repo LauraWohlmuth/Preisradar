@@ -1674,7 +1674,79 @@
    "guenstigster": 333.48,
    "neuer_tiefstwert": false,
    "melden": false
+  },
+  {
+   "zeit": "2026-11-28T16:25:33+01:00",
+   "quellen": [
+    {
+     "quelle": "geizhals.de: Garmin Edge MTB",
+     "url": "https://geizhals.de/garmin-edge-mtb-010-02993-10-a3518184.html",
+     "abgerufen_um": "2026-11-28T16:25:33+01:00",
+     "status": "geprüft",
+     "tiefstpreis": 333.48,
+     "angebote_anzahl": 15,
+     "grund": "3 lieferbar"
+    }
+   ],
+   "angebote": [
+    {
+     "haendler": "bikevienna.at",
+     "preis": 333.48,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAACmJsGGYJrUrecigOCgAy4S4JmvToknce-tY2eCqBm9WTHb-XnjGqabepbu-EntKu1uSVav0rm7tu7PtBasHDA45mM9n0A2ZxSadGu2xJat_1RDOA0LgorFOyKB0cLQA_Aah-1Cn4002R0w8KxwwRgc",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 333.48,
+     "lieferung": "lagernd",
+     "verfuegbar": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 333.48
+    },
+    {
+     "haendler": "SportOkay.com Deutschland",
+     "preis": 343.19,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAOHGNgn-lZYpZ_LB4j8PhZ3NZ3QliajS845u3yEs1Upa-Pw6tgiTF5m7SHUfUXMXqK6Gm2FOuTtN1krAGXVL_OuwvItJs3BNPvVFS2b-e6XDVnhNeghQS2okBdp3W3KWZQOVsO6aJVRXNMDsaERhfkmxnYNaZR44fIilf_KNlMttAmZl7bWO8JgcEIY-6q4eeBkcOg9afi2DnMLTi5-2lSfCjVr9_QpkSiqQUi90UQMZ-_-L2u0-5TC-xRdazvNlhekQHj2VRZq7QwdBBn1bp9M",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 343.19,
+     "lieferung": "Sofort lieferbar, Lieferzeit: Innerhalb 1 bis 3 Werktage",
+     "verfuegbar": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "gh_code": {
+      "code": "BLACK12",
+      "rabatt_eur": null,
+      "rabatt_prozent": null,
+      "gueltig_bis": null,
+      "beschreibung": "",
+      "quelle": "geizhals.de"
+     },
+     "preis_mit_code": 343.19
+    },
+    {
+     "haendler": "Fitstore24.de",
+     "preis": 399.0,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAEW1OIuij-6IxirEAuVAv61twojiaD0ETJQc7kXosGqgqMemXmwEmXL7bc5-UnUlxRD-_erKbZQ4aoADGv-i5WPHX7_x4B48mkidhTuLq-aVsZ2DWmUeOHyIpX_yjZTLbdxzr21FawvEyS2aS9ZJ4PeLpwefnv3Ux5eklk3MNAJPBapOPoin_pjc3gDT3lSdD3VaJ4INeEwUJm7brb3JRIjT1kRGvydLht4pjdPxA7gB",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 399.0,
+     "lieferung": "lagernd, 3-4 Werktage",
+     "verfuegbar": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 399.0
+    }
+   ],
+   "guenstigster": 333.48,
+   "neuer_tiefstwert": false,
+   "melden": false
   }
  ],
- "stand": "2026-11-28T16:18:36+01:00"
+ "stand": "2026-11-28T16:25:33+01:00"
 }
