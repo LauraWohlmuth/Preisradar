@@ -1,5 +1,13 @@
 import json, csv, sys
 src, out = sys.argv[1], sys.argv[2]
+
+def _code(a):
+    """Code des Angebots; bei geizhals-Gutscheinaktionen ist der Rabatt schon im Preis enthalten."""
+    if a.get("code"):
+        return a["code"]
+    g = a.get("gh_code") or {}
+    return g.get("code") or ""
+
 d = json.load(open(src, encoding="utf-8"))
 L = d["laeufe"]; last = L[-1]
 seen = {}
@@ -30,6 +38,7 @@ print("stand", last["zeit"], len(seen), "Angebote")
 
 # ---- Zweites Produkt: iPhone 17 Pro refurbished + Kachel-Übersicht ----
 import os as _os
+
 def _trend(werte):
     if len(werte) < 2: return "–"
     d = werte[-1] - werte[-2]
@@ -146,7 +155,7 @@ def _weitere(out):
             if a.get("akku") and a["akku"] != "nicht angegeben": det.append("Akku " + a["akku"])
             det.append("Versand " + (f"{a['versand']:.2f} €".replace(".", ",") if a.get("versand") else ("frei" if a.get("versand") == 0 else "unbekannt")))
             if a.get("lieferung"): det.append(a["lieferung"])
-            if a.get("code"): det.append(f"mit Code {a['code']}")
+            if _code(a): det.append(f"Code {_code(a)} (im Preis enthalten)" if not a.get("code") else f"mit Code {a['code']}")
             if not fc:
                 zeilen.append([pid, a["haendler"], a["preis_mit_code"], " · ".join(det), a.get("url", "")])
         best = next((a for a in ang if a.get("verfuegbar", True) is not False), None)
@@ -238,7 +247,7 @@ def _fahrradcomputer(out, datei="fahrradcomputer_specs.csv", name="fahrradcomput
                 la = dd["laeufe"][-1]
                 ang = sorted([a for a in la.get("angebote", []) if a.get("verfuegbar", True) is not False], key=lambda a: a["preis_mit_code"])
                 if ang:
-                    preis, haendler, link, code = ang[0]["preis_mit_code"], ang[0]["haendler"], ang[0].get("url", ""), ang[0].get("code") or ""
+                    preis, haendler, link, code = ang[0]["preis_mit_code"], ang[0]["haendler"], ang[0].get("url", ""), _code(ang[0])
                 stand = la["zeit"][:16]
         zeilen.append({**r, "preis": preis, "haendler": haendler, "code": code, "link": link, "preis_stand": stand})
     with open(f"{out}/{name}.csv", "w", newline="", encoding="utf-8") as f:
