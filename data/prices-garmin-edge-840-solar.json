@@ -450,7 +450,74 @@
    "guenstigster": 349.99,
    "neuer_tiefstwert": false,
    "melden": false
+  },
+  {
+   "zeit": "2026-11-28T17:18:08+01:00",
+   "quellen": [
+    {
+     "quelle": "geizhals.de: Garmin Edge 840 Solar",
+     "url": "https://geizhals.de/garmin-edge-840-solar-010-02695-21-a2928554.html",
+     "abgerufen_um": "2026-11-28T17:18:08+01:00",
+     "status": "geprüft",
+     "tiefstpreis": 430.8,
+     "angebote_anzahl": 6,
+     "grund": "3 lieferbar"
+    }
+   ],
+   "angebote": [
+    {
+     "haendler": "Bergzeit",
+     "preis": 430.8,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAADT0VBKgd8vqgIRolaTHtXnFQ_Z2og4vpCHSFks3oyLRfvenDF3PCAipPSGkqaNkZ7EjCYEujoP3GUQv3Apbc2L-FjwdYvagOg143PSHBZz9wMiRfWPenzjor5PU0jh7r8Z2dPgREjMetibg_228IMYCMX-MevPzFgh4ViosALmMn4ASLJg9YAia_Bwk8ojXk3rCHQlmrk7_rO0EbXpw3y5G3ZFAl-MdKzvln4AmtfZetRGPrWU_2C-5Qp4I3hyjQbcBI0j3vprKId3UXnXlS8c",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 430.8,
+     "lieferung": "Lieferzeit 2-4 Tage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 430.8
+    },
+    {
+     "haendler": "Bergfreunde",
+     "preis": 449.96,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAABtNpqNUSbLjs3XoD-EbcdSXR1KCC7X6p-FWKJbfqQdSdgIuSkPO_jdwJiombMYeWNhmP-pAf5WztcoD4bp258UsbhsLbl3oKbqRfcLlNWS4eARX8M2Z9ktd-H3Y_zk27nwGLRMEAeZh5TuySZYVPlXUjcrhlb3_3_nEcuQgkX5z4Tv1yfQIrUX8Rn1fxkX3g3X-s9cwdTk_nKXBZp03zJTvM9Yg5Iat2R4uYl0inb7DZCB8uNB_AbJCL5WHNhrqvdGkSgYtrycPJKrq-_SvbFo_9k_4KReqqkIqecMuBK5qizn0cb6JpDcrjIz9LFCsNOufvi2Qdy38spAPrpu7Cys",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 449.96,
+     "lieferung": "2 - 4 Werktage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 449.96
+    },
+    {
+     "haendler": "TTW Offroad",
+     "preis": 665.3,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAIOKoiZ75O_vnMcb9LNP-15MQ8RuIbjySy65Z6UoTaZg1Nxy1iX5YSQ02n9h01nSQT_ErQiQpCu7M_4zCrPchbdEGIlaujD9_g3EQZYs-_O7TR4HgseMRPUlmafgiFDVFWyaR5AK5StbhtP3Y70yxfeyvUdu4uGl0SVPHi-NFRKM",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 665.3,
+     "lieferung": "Garmin - Edge 840 Solar - Radcomputer schwarz\",\"multi_id\":8271,\"more\":0,\"delivery_time\":\"2 - 4 Werktage\",\"promotion\":null,\"payment_badges\":[{\"h\":12,\"w\":10,\"img\":\"/b/payments/paypal.svg\",\"key\":\"paypal\",\"text\":\"PayPal\",\"title\":\"PayPal\"},{\"text\":\"VISA\",\"title\":\"VISA\",\"h\":8,\"img\":\"/b/payments/visa.svg\",\"w\":25,\"key\":\"visa\"},{\"text\":\"MasterCard\",\"title\":\"MasterCard\",\"h\":10,\"w\":16,\"img\":\"/b/payments/mastercard.svg\",\"key\":\"mastercard\"}],\"merchant_info_link\":\"https://geizhals.de/merchants/bergfreunde-de\",\"merchant_stars\":{\"rate_url\":\"https://geizhals.de/merchants/bergfreunde-de#rate\",\"no_user_interaction\":null,\"rating_url\":\"https://geizhals.de/merchants/bergfreunde-de#ratings\",\"rating\":{\"amount\":15,\"out_of\":\"von\",\"stars\":3.9,\"percent_int\":78,\"stars_max\":5,\"show_units\":1,\"show_info\":1}},\"merchant_name\":\"Bergfreunde\",\"industry_coop_badges_el\":\"\",\"merchant_free_shipping\":1,\"availability_text_el\":\"Kreditkarte, PayPal",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 665.3
+    }
+   ],
+   "guenstigster": 430.8,
+   "neuer_tiefstwert": false,
+   "melden": false
   }
  ],
- "stand": "2026-11-28T16:25:31+01:00"
+ "stand": "2026-11-28T17:18:08+01:00"
 }
