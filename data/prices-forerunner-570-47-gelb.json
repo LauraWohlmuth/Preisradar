@@ -1506,7 +1506,101 @@
    "guenstigster": 449.0,
    "neuer_tiefstwert": false,
    "melden": false
+  },
+  {
+   "zeit": "2026-11-28T16:18:32+01:00",
+   "quellen": [
+    {
+     "quelle": "geizhals.de",
+     "url": "https://geizhals.de/garmin-forerunner-570-47mm-amp-yellow-aluminium-translucent-whitestone-turquoise-010-02971-01-a3493595.html",
+     "abgerufen_um": "2026-11-28T16:18:32+01:00",
+     "status": "geprüft",
+     "tiefstpreis": 449.0,
+     "angebote_anzahl": 24,
+     "grund": "5 lieferbar"
+    }
+   ],
+   "angebote": [
+    {
+     "haendler": "Fitstore24.de",
+     "preis": 449.0,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAANlUS85SFpgp2XG0DkqWBQ3iSgtHw1zkt_sG74IMVCFUL--WohCKRpwcmS_ZKNADC1zHPbUe2QAypT6OSpUkzCOqKgHdWCebWloKdoCTnwHnygmnCrBjH1MWtPl10_ArjBZbF1msNOCVNjSrlydElbtRMdMtTA69KExdiUl6OQR1_EGuqULfRFP42auBIhsFWN8_X8A3OTyTT4hQI_kbgdtX20N9cEmVBrTdKY-yorO8HXXpCandIUfZb38A_XepXVvmb09EnPmGoErAAR7ecIc",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 449.0,
+     "lieferung": "lagernd, 3-4 Werktage",
+     "verfuegbar": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 449.0
+    },
+    {
+     "haendler": "JB-Computer",
+     "preis": 484.84,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAABFvuCCHNUSMNgwtv32nQquv_75L4fruzPCT0x_o-waIMtdnDqMILx1_4hOT9V_un7-ylDPI0IbyjRVCymU1OF0yBymLC0VA4JA-nzvku961iUxDQi62aHbuCMWXikCZ-18QC4L-nJN57Quzvyh9y9MJtcFkrUIAuuJ2qEWSMKeOtLLGmPRHdxjqGmTYcSIV9FSDBv9XSbfL55tm25w1rxOCVw1_-r6hSWGhOA5XJEuzHSeK4T8y15v66TBwsHUiHwjUqAgAhC9F5u4ekQEa2f0f75dq4Q8_CgGVNv_A2fhC",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 484.84,
+     "lieferung": "Auf Lager, sofort versandfertig Lieferzeit 1-2 Werktage",
+     "verfuegbar": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 484.84
+    },
+    {
+     "haendler": "galaxus",
+     "preis": 487.59,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAALPw32pvoDVeG8GeFJlLFylFnTgwMn5qDdytpx8dukbAWOuHUqLXRMMm9eXzjVy-dezWT6On7s0gyPoKpVwEljpIJ68IKKwGjWNofqGc0RHZSU5oeKXf78xvTsXQNy18xhWMAwvH-6ZoDimfJ93sAN0UjqB0Cl1xKr0ittnb_3CvW_z6-AA7232ONYEBQOJm8em1IAhef0nHzIbylTX21BMEJSxoDuljBiejRfhHNhhHIUNd9OW4WAQBoNBgGoeTqR0NsSsvhDsBTTiq5smpKbeQROTZjdzA5XTEIvj6N-NRWllA597lF6LMGxxXF3o7cau4aACVVbojHcKI3GYYTB0EMt72_zCz25g-09p3a-3v-D1sHEcVPFPAGoOqXuFcoA",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 487.59,
+     "lieferung": "Auf Lager, 1-2 Werktage",
+     "verfuegbar": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 487.59
+    },
+    {
+     "haendler": "camp4.de",
+     "preis": 499.99,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAADVjihqinxazZ6mnzEkOCdkHBzsFgWL2TtJ0V-V5jBlCIiW9bFeGlxG1GZtNrub05fRT65IuUPNcxVFd_q4bo4lkNurW0P27F0sWcb-GKwKvMJiEgJaxqBg3lZpL8-Z7qEJLkXM9FLScNvJAItaQzU5JpSsJ48GcVmAyQDExHXdhfxa92JRp3XkURBkbrx9S6g",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 499.99,
+     "lieferung": "Auf Lager, Lieferzeit 2-3 Werktage oder sofort in Berlin abholen",
+     "verfuegbar": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 499.99
+    },
+    {
+     "haendler": "jb-vertrieb",
+     "preis": 679.04,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAABMVxCMR9yPbsDFkFUHFUg2yRUoPeTqkCuB5nXaz5L0L9B8cBwYf9-cS_xHj0T9W2jhFHHRusk4rbj1YFXyHTt_SHZG3O3GvytIfiX9ctToY9kZR4HmqO0ZZFmReTHurT0ScbDBeMzV4SGkK_hHzkjUBGhSYGCYHkdB_qP031kkGF8JQ6uVPlJt9qsYUUy7AxIH78YNFAM7xjz6oKKiSG4pjpBJU_3hrjB2PjZfsZ5kth5D9uCpe9MO2A8JVrHAqHg",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 679.04,
+     "lieferung": "lagernd",
+     "verfuegbar": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 679.04
+    }
+   ],
+   "guenstigster": 449.0,
+   "neuer_tiefstwert": false,
+   "melden": false
   }
  ],
- "stand": "2026-11-28T15:18:22+01:00"
+ "stand": "2026-11-28T16:18:32+01:00"
 }
