@@ -53,7 +53,17 @@
    "ride mit"
   ]
  },
- "gutscheine": [],
+ "gutscheine": [
+  {
+   "haendler": "Cyberport",
+   "code": "PAYPAL15-BW26",
+   "rabatt_eur": 15,
+   "mindestwert": 150,
+   "gueltig_bis": "2026-12-02",
+   "bedingung": "nur bei Zahlung mit PayPal; einmal pro Bestellung; nicht mit anderen Aktionen kombinierbar",
+   "quelle": "Warenkorb-Screenshot von Laura am 28.11.2026 17:20 (Edge 540: 229 € − 15 € = 214 €); geizhals zeigt bei Cyberport den Preis OHNE Code"
+  }
+ ],
  "cashback": [],
  "debug": true,
  "kurzname": "Wahoo KICKR CORE 2",

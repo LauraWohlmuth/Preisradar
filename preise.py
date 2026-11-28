@@ -413,8 +413,10 @@ def gutscheine_anwenden(angebote, heute):
             a.pop("gh_code", None)
             gh = None
         if gh and gh.get("rabatt_eur"):
-            # geizhals zeigt bei Gutscheinaktionen mit Betrag schon den Preis MIT Code (geprüft am 26.11. bei notebooksbilliger:
-            # Shop 1.149 €, geizhals 1.119 € = mit CLICK2P). Nicht noch einmal abziehen.
+            # geizhals zeigt bei Gutscheinaktionen MIT Betrag in der Beschreibung schon den Preis MIT Code (geprüft am 26.11. bei
+            # notebooksbilliger: Shop 1.149 €, geizhals 1.119 € = mit CLICK2P). Nicht noch einmal abziehen.
+            # ACHTUNG: Ohne Betrag (z. B. Cyberport PAYPAL15-BW26) ist der geizhals-Preis OHNE Code (Warenkorb 28.11.: 229 € − 15 € = 214 €).
+            # Solche Codes nur über "gutscheine" in der Produktdatei abziehen, wenn im Warenkorb bestätigt.
             a.update(code=gh["code"], code_bedingung="bei geizhals schon im Preis enthalten; Shoppreis ohne Code " + eur(a["preis"] + gh["rabatt_eur"]),
                      code_quelle="geizhals.de", listenpreis=round(a["preis"] + gh["rabatt_eur"], 2))
             codes = []

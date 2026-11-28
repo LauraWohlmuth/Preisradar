@@ -6,7 +6,7 @@ def _code(a):
     if a.get("code"):
         return a["code"]
     g = a.get("gh_code") or {}
-    return g.get("code") or ""
+    return f"{g['code']} (laut geizhals; ob schon im Preis, im Warenkorb prüfen)" if g.get("code") else ""
 
 d = json.load(open(src, encoding="utf-8"))
 L = d["laeufe"]; last = L[-1]
@@ -155,7 +155,7 @@ def _weitere(out):
             if a.get("akku") and a["akku"] != "nicht angegeben": det.append("Akku " + a["akku"])
             det.append("Versand " + (f"{a['versand']:.2f} €".replace(".", ",") if a.get("versand") else ("frei" if a.get("versand") == 0 else "unbekannt")))
             if a.get("lieferung"): det.append(a["lieferung"])
-            if _code(a): det.append(f"Code {_code(a)} (im Preis enthalten)" if not a.get("code") else f"mit Code {a['code']}")
+            if _code(a): det.append(f"Code {_code(a)}" if not a.get("code") else f"mit Code {a['code']}")
             if not fc:
                 zeilen.append([pid, a["haendler"], a["preis_mit_code"], " · ".join(det), a.get("url", "")])
         best = next((a for a in ang if a.get("verfuegbar", True) is not False), None)
