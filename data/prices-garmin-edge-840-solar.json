@@ -1353,7 +1353,74 @@
    "guenstigster": 430.8,
    "neuer_tiefstwert": false,
    "melden": false
+  },
+  {
+   "zeit": "2026-11-29T12:19:57+01:00",
+   "quellen": [
+    {
+     "quelle": "geizhals.de: Garmin Edge 840 Solar",
+     "url": "https://geizhals.de/garmin-edge-840-solar-010-02695-21-a2928554.html",
+     "abgerufen_um": "2026-11-29T12:19:57+01:00",
+     "status": "geprüft",
+     "tiefstpreis": 430.8,
+     "angebote_anzahl": 6,
+     "grund": "3 lieferbar"
+    }
+   ],
+   "angebote": [
+    {
+     "haendler": "Bergzeit",
+     "preis": 430.8,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAADT0VBKgd8vqgIRolaTHtXnFQ_Z2og4vpCHSFks3oyLRfvenDF3PCAipPSGkqaNkZ7EjCYEujoP3GUQv3Apbc2L-FjwdYvagOg143PSHBZz9wMiRfWPenzjor5PU0jh7r8Z2dPgREjMetibg_228IMYCMX-MevPzFgh4ViosALmMn4ASLJg9YAia_Bwk8ojXk4AL_RzS4BlmSy88LnyOGKNG3ZFAl-MdKzvln4AmtfZeqrHwYXRkYgEPjLpa_RSY1-tY7yzOzQ3rl2lunJZco7g",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 430.8,
+     "lieferung": "Lieferzeit 2-4 Tage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 430.8
+    },
+    {
+     "haendler": "Bergfreunde",
+     "preis": 449.96,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAABtNpqNUSbLjs3XoD-EbcdSXR1KCC7X6p-FWKJbfqQdSdgIuSkPO_jdwJiombMYeWNhmP-pAf5WztcoD4bp258UsbhsLbl3oKbqRfcLlNWS4eARX8M2Z9ktd-H3Y_zk27nwGLRMEAeZh5TuySZYVPlXUjcrhlb3_3_nEcuQgkX5z4Tv1yfQIrUX8Rn1fxkX3g3X-s9cwdTk_nKXBZp03zJTvM9Yg5Iat2R4uYl0inb7DZCB8uNB_AbJCL5WHNhrqvebasAfR0XBp9EhvNXbpaEu_XRvdbJ-4fbFpTMMa9aaVF7fapDVKBgMChCH60TW83Q",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 449.96,
+     "lieferung": "3 - 5 Werktage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 449.96
+    },
+    {
+     "haendler": "TTW Offroad",
+     "preis": 665.3,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAIOKoiZ75O_vnMcb9LNP-15MQ8RuIbjySy65Z6UoTaZg1Nxy1iX5YSQ02n9h01nSQT_ErQiQpCu7M_4zCrPchbfUy3F_MfB6h8Pz3lrKgnIETR4HgseMRPUlmafgiFDVFdhfH9x6oSB9RxfH7w9GCCNFzBPfhIEZMDkOZV3xsk5V",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 665.3,
+     "lieferung": "\",\"ppu_merchant\":null,\"award_badges_el\":null,\"merchant_link_data\":{\"url\":\"https://geizhals.de/redir/BAAAABtNpqNUSbLjs3XoD-EbcdSXR1KCC7X6p-FWKJbfqQdSdgIuSkPO_jdwJiombMYeWNhmP-pAf5WztcoD4bp258UsbhsLbl3oKbqRfcLlNWS4eARX8M2Z9ktd-H3Y_zk27nwGLRMEAeZh5TuySZYVPlXUjcrhlb3_3_nEcuQgkX5z4Tv1yfQIrUX8Rn1fxkX3g3X-s9cwdTk_nKXBZp03zJTvM9Yg5Iat2R4uYl0inb7DZCB8uNB_AbJCL5WHNhrqvebasAfR0XBp9EhvNXbpaEu_XRvdbJ-4fbFpTMMa9aaVF7fapDVKBgMChCH60TW83Q\",\"name\":\"Bergfreunde\",\"has_analytics\":1,\"flag\":\"de\",\"track_base\":\"/outshop\",\"loc\":\"de\",\"logo\":{\"h\":32,\"src\":\"https://gzhls.at/b/logos/8271.png\",\"w\":90},\"tracking_merchant\":\"Bergfreunde\",\"product_price\":449.96},\"industry_coop_badges_el\":\"\",\"delivery_time\":\"3 - 5 Werktage\",\"promotion\":null,\"multi_id\":8271,\"raw_price\":449.96,\"merchant_id\":8271,\"more\":0,\"langtext\":null,\"description_text\":\"Garmin 010-02695-21",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 665.3
+    }
+   ],
+   "guenstigster": 430.8,
+   "neuer_tiefstwert": false,
+   "melden": false
   }
  ],
- "stand": "2026-11-29T11:20:28+01:00"
+ "stand": "2026-11-29T12:19:57+01:00"
 }
