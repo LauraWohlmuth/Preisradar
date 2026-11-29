@@ -1286,7 +1286,74 @@
    "guenstigster": 430.8,
    "neuer_tiefstwert": false,
    "melden": false
+  },
+  {
+   "zeit": "2026-11-29T11:20:28+01:00",
+   "quellen": [
+    {
+     "quelle": "geizhals.de: Garmin Edge 840 Solar",
+     "url": "https://geizhals.de/garmin-edge-840-solar-010-02695-21-a2928554.html",
+     "abgerufen_um": "2026-11-29T11:20:28+01:00",
+     "status": "geprüft",
+     "tiefstpreis": 430.8,
+     "angebote_anzahl": 6,
+     "grund": "3 lieferbar"
+    }
+   ],
+   "angebote": [
+    {
+     "haendler": "Bergzeit",
+     "preis": 430.8,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAADT0VBKgd8vqgIRolaTHtXnFQ_Z2og4vpCHSFks3oyLRfvenDF3PCAipPSGkqaNkZ7EjCYEujoP3GUQv3Apbc2L-FjwdYvagOg143PSHBZz9wMiRfWPenzjor5PU0jh7r8Z2dPgREjMetibg_228IMYCMX-MevPzFgh4ViosALmMn4ASLJg9YAia_Bwk8ojXkw3XlPYOy7Dp2VMOh2MFlKFG3ZFAl-MdKzvln4AmtfZeyYR_mWjNZDSI2_ROxa3w2EWXPM08KXuHZ71Vf5B1CL4",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 430.8,
+     "lieferung": "Lieferzeit 2-4 Tage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 430.8
+    },
+    {
+     "haendler": "Bergfreunde",
+     "preis": 449.96,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAABtNpqNUSbLjs3XoD-EbcdSXR1KCC7X6p-FWKJbfqQdSdgIuSkPO_jdwJiombMYeWNhmP-pAf5WztcoD4bp258UsbhsLbl3oKbqRfcLlNWS4eARX8M2Z9ktd-H3Y_zk27nwGLRMEAeZh5TuySZYVPlXUjcrhlb3_3_nEcuQgkX5z4Tv1yfQIrUX8Rn1fxkX3g3X-s9cwdTk_nKXBZp03zJTvM9Yg5Iat2R4uYl0inb7DZCB8uNB_AbJCL5WHNhrqvdcwro_mZT_ihr1J8UNyOTW_XRvdbJ-4fbFpTMMa9aaVkaAcie9Vejmoj15d8J2K9NlB3d7Ty4JgNd9vF5c4aOs",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 449.96,
+     "lieferung": "3 - 5 Werktage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 449.96
+    },
+    {
+     "haendler": "TTW Offroad",
+     "preis": 665.3,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAIOKoiZ75O_vnMcb9LNP-15MQ8RuIbjySy65Z6UoTaZg1Nxy1iX5YSQ02n9h01nSQT_ErQiQpCu7M_4zCrPchbcZuySpGp40556QmCTn80QeTR4HgseMRPUlmafgiFDVFXSaKNDI_BgMZwaNKPvjepx2xaCgTW45PtIQUY-gVpw1",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 665.3,
+     "lieferung": "\",\"raw_price\":430.8,\"multi_id\":8213,\"merchant_info_link\":\"https://geizhals.de/merchants/bergzeit-de\",\"merchant_free_shipping\":1,\"merchant_name\":\"Bergzeit\",\"delivery_time\":\"Lieferzeit 2-4 Tage\",\"merchant_info_agb\":\"https://geizhals.de/redir/BAAAAOq2wsSjCwm8s5sRP4nv9o4-o7JKCxOfbNbEw1z0kZ9dfr_dbBgeLKehCTPcq5i1PJTcbs_eTP4nvzzLhwdljyeRoByJ71V6OaiPXl3wnYr02UHd3tPLgmA1328Xlzho6w\",\"payment_badges\":[{\"key\":\"paypal\",\"title\":\"PayPal\",\"h\":12,\"w\":10,\"img\":\"/b/payments/paypal.svg\",\"text\":\"PayPal\"},{\"title\":\"VISA\",\"h\":8,\"w\":25,\"img\":\"/b/payments/visa.svg\",\"text\":\"VISA\",\"key\":\"visa\"},{\"title\":\"MasterCard\",\"h\":10,\"w\":16,\"img\":\"/b/payments/mastercard.svg\",\"text\":\"MasterCard\",\"key\":\"mastercard\"},{\"key\":\"sofortueberweisung\",\"text\":\"Klarna\",\"img\":\"/b/payments/klarna-logo.svg\",\"w\":22,\"h\":12,\"title\":\"Klarna\"},{\"key\":\"google_pay\",\"title\":\"Google Pay\",\"h\":9,\"img\":\"/b/payments/google-pay.svg\",\"w\":22,\"text\":\"Google Pay\"},{\"title\":\"Apple Pay\",\"h\":12,\"text\":\"Apple Pay\",\"img\":\"/b/payments/apple-pay.svg\",\"w\":19,\"key\":\"apple_pay\"}],\"description_text_short\":\"Garmin 010-02695-21 Garmin Edge 840 Solar …\",\"award_badges_el\":null,\"ppu_merchant\":null,\"langtext\":null,\"ampel\":1,\"more\":0,\"merchant_link_data\":{\"loc\":\"de\",\"flag\":\"de\",\"logo\":{\"w\":90,\"h\":32,\"src\":\"https://gzhls.at/b/logos/8213.jpg\"},\"url\":\"https://geizhals.de/redir/BAAAADT0VBKgd8vqgIRolaTHtXnFQ_Z2og4vpCHSFks3oyLRfvenDF3PCAipPSGkqaNkZ7EjCYEujoP3GUQv3Apbc2L-FjwdYvagOg143PSHBZz9wMiRfWPenzjor5PU0jh7r8Z2dPgREjMetibg_228IMYCMX-MevPzFgh4ViosALmMn4ASLJg9YAia_Bwk8ojXkw3XlPYOy7Dp2VMOh2MFlKFG3ZFAl-MdKzvln4AmtfZeyYR_mWjNZDSI2_ROxa3w2EWXPM08KXuHZ71Vf5B1CL4\",\"name\":\"Bergzeit\",\"tracking_merchant\":\"Bergzeit\",\"product_price\":430.8,\"has_analytics\":1,\"track_base\":\"/outshop\"}},{\"payment_badges\":[{\"key\":\"paypal\",\"img\":\"/b/payments/paypal.svg\",\"w\":10,\"text\":\"PayPal\",\"h\":12,\"title\":\"PayPal\"},{\"key\":\"visa\",\"text\":\"VISA\",\"img\":\"/b/payments/visa.svg\",\"w\":25,\"h\":8,\"title\":\"VISA\"},{\"key\":\"mastercard\",\"img\":\"/b/payments/mastercard.svg\",\"w\":16,\"text\":\"MasterCard\",\"h\":10,\"title\":\"MasterCard\"}],\"merchant_free_shipping\":1,\"merchant_name\":\"Bergfreunde\",\"delivery_time\":\"3 - 5 Werktage\",\"merchant_info_agb\":\"https://geizhals.de/redir/BAAAAJEERykYetp-keTxlzbKTOJsaIk-IHIWklTKHxlBAWGAygmnCrBjH1MWtPl10_ArjHLNpWVgIrWDufTNg9ffEENXGvxj47A1r1ONxwqzjb-hfNJhAZMEvVAwfzzj7Vmekuvtai0RvU62x7cC7o9A2TfZrwi67zenWC4FsH_jjJdjpMYRsO0RrlIWiaWq7Z_OmmQgfLjQfwGyQi-VhzYa6r2FSBrRg8s5ZT3yN27zEKqZNqYo0jbKx2TT6Sa8XZZQrOcdlx1_xsFwR0oYzqi4dYw\",\"multi_id\":8271,\"merchant_info_link\":\"https://geizhals.de/merchants/bergfreunde-de\",\"price_list_time\":\"",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 665.3
+    }
+   ],
+   "guenstigster": 430.8,
+   "neuer_tiefstwert": false,
+   "melden": false
   }
  ],
- "stand": "2026-11-29T10:20:03+01:00"
+ "stand": "2026-11-29T11:20:28+01:00"
 }
