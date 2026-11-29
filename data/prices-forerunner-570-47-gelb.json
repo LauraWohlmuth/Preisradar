@@ -8308,7 +8308,23 @@
    "guenstigster": 419.95,
    "neuer_tiefstwert": false,
    "melden": false
+  },
+  {
+   "zeit": "2026-11-29T21:20:15+01:00",
+   "quellen": [
+    {
+     "quelle": "geizhals.de",
+     "url": "https://geizhals.de/garmin-forerunner-570-47mm-amp-yellow-aluminium-translucent-whitestone-turquoise-010-02971-01-a3493595.html",
+     "abgerufen_um": "2026-11-29T21:20:15+01:00",
+     "status": "nicht prüfbar",
+     "grund": "Seite nicht geladen: HTTP Error 429: Too Many Requests"
+    }
+   ],
+   "angebote": [],
+   "guenstigster": null,
+   "neuer_tiefstwert": false,
+   "melden": false
   }
  ],
- "stand": "2026-11-29T20:20:20+01:00"
+ "stand": "2026-11-29T21:20:15+01:00"
 }
