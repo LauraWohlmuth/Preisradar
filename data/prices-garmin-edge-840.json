@@ -4327,7 +4327,211 @@
    "guenstigster": 319.44,
    "neuer_tiefstwert": false,
    "melden": false
+  },
+  {
+   "zeit": "2026-11-29T10:20:03+01:00",
+   "quellen": [
+    {
+     "quelle": "geizhals.de: Garmin Edge 840",
+     "url": "https://geizhals.de/garmin-edge-840-010-02695-01-a2928592.html",
+     "abgerufen_um": "2026-11-29T10:20:03+01:00",
+     "status": "geprüft",
+     "tiefstpreis": 319.44,
+     "angebote_anzahl": 12,
+     "grund": "10 lieferbar"
+    },
+    {
+     "quelle": "mydealz.de",
+     "url": "https://www.mydealz.de/search?q=garmin+edge+840",
+     "abgerufen_um": "2026-11-29T10:20:03+01:00",
+     "status": "geprüft",
+     "grund": "1 aktive Deals zur Variante",
+     "deals": [
+      {
+       "titel": "Garmin Edge 840 Radcomputer Rad Navigation",
+       "haendler": null,
+       "preis": 349,
+       "vorher": 379,
+       "code": null,
+       "temperatur": 170.92,
+       "veroeffentlicht": "2026-10-22T16:31+02:00",
+       "url": "https://www.mydealz.de/share-deal/2857615"
+      }
+     ]
+    }
+   ],
+   "angebote": [
+    {
+     "haendler": "SportOkay.com Deutschland",
+     "preis": 319.44,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAOHGNgn-lZYpZ_LB4j8PhZ3NZ3QliajS845u3yEs1UpaJMEg7UDxJ5D2Cbo96lDuEa6Gm2FOuTtN1krAGXVL_OuwvItJs3BNPvVFS2b-e6XDVnhNeghQS2okBdp3W3KWZQOVsO6aJVRXNMDsaERhfkmxnYNaZR44fIilf_KNlMttAmZl7bWO8JgcEIY-6q4eeBkcOg9afi2DnMLTi5-2lSeDSskS1lQlK_WMZdEEF_-nMOQKWkXcQZtIyp1XEjmFEiCkeqk7nvgOAjQvHcy6DtPZQd3e08uCYDXfbxeXOGjr",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 319.44,
+     "lieferung": "Sofort lieferbar, Lieferzeit: Innerhalb 1 bis 3 Werktage",
+     "verfuegbar": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "gh_code": {
+      "code": "BLACK12",
+      "rabatt_eur": null,
+      "rabatt_prozent": null,
+      "gueltig_bis": null,
+      "beschreibung": "",
+      "quelle": "geizhals.de"
+     },
+     "preis_mit_code": 319.44
+    },
+    {
+     "haendler": "SportScheck",
+     "preis": 339.0,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAEDqfxovg-Xdl1qwgTCHvWALLm-je9OBQGOHZ0WaiMxCmpLLIViN_czzbfJMHU5W3yp9eAm0riVsYBAy3s3bMJH6UwWsTqXysrrbIf3HT-GxWQ6sLrE9Nej9-MjePXZUaTMe3_iD8_Hy8mz1yu17d2iddBVessMHd6Tibo4OrPvmN6fiRWfw2UPaTfG4JlVwPJ5xBXLlfKINtTApWGfY5pVri8taBV2Et8nAj3jZ--AIJQ__w66bKdo3R4-Ts5MIycwp1ahDGrGIwH3c0hPg4U1fp7JNtKP3DP7nIeHHRcsGqes0Xj2CNOc2IILUkOkGv1Zk15_kPJiSfOMu33G-WN6jqglFmUXAnNR3QWIxTWRc_rqOfGuugaALU1k_af3Paw",
+     "versand": null,
+     "versand_bekannt": false,
+     "gesamtpreis": 339.0,
+     "lieferung": "1-3 Werktage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 339.0
+    },
+    {
+     "haendler": "Sporthaus Schuster",
+     "preis": 349.95,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAPqUvquqxntD9DGLbCCiOGKvheXOk83hDFh-b1bTvbsBC_-cqFjUJcfef8kQ_jHicWG3RajFR-pvWMyp4Ud36IK-I-DScqiwrqNQ5Y8qTYjhfEIoKiiCHjbUUfgKwQ7TQYiE05oRgc6cAtbs1Xt9M617lvqePLGazzGSmalpififflYfjfQOfFKtqU_EIuVjXcbWOSRHXAX8IhTkfuiTYLpSxqiMP99n6jmF-UIhmLnyaPBGCachDTqgx-wTkna91l74MV0HhxBEuQy75bln4LH7DjQfMzBTJlUoilPOyn8vBQK-jjeBlnqpXfMwGEsvdz6PhkVCTOnsdzHhL-4iiMbtoxhqNTu2phbES1vZw08tijiPZN5AQpr54JVdbkK6AHuW-p48sZrPMZKZqWmJ-J9-Vh-N9A58Uq2pT8Qi5WNdbEQx4eBoFDsjPFHzpXQLpblNFMZ081vD1umjU2OxpwCl1URuwnqv6e1Ia0ulDmAjK2nDNMuzTsfDkgQBQwX7lZoHmcGdmphWswK3PjHAXE7G2JEy6fffgDkDAzu7zTad2UHd3tPLgmA1328Xlzho6w",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 349.95,
+     "lieferung": "2-4 Werktage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 349.95
+    },
+    {
+     "haendler": "Bergzeit",
+     "preis": 379.0,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAF52IPSO9D2P3yd-iV82UkrFQ_Z2og4vpCHSFks3oyLR8k_RVTdHRl60-bioY3v_ECr244nXV14vR6Gzrklr2upMXARNe-osHYqtcivm08EYH6Obk7unDlrviYXdUG6kceV2iTyt3VT_Pt-RPiLafgafVBJ30YgqtEal7mAJjQSU0sSkrMUTYjKVlQLiOEElLnEMm6FNYO7QsvplsVVzhk2QrQ2RKmaQ88_AZDZCQi2xhFapd7VV0Vn86w0tzDs06tSd9-GaGqprJJai-Issc6Q",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 379.0,
+     "lieferung": "Lieferzeit 2-4 Tage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 379.0
+    },
+    {
+     "haendler": "TechnikDirekt",
+     "preis": 381.58,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAANfDP1J7C1_RLO-4SZYGl_7KdHWJE0aRFzGp-BxGItW0k-rSK_vMwSbFBGchSFXaLa9J7Y1NcR05M9mijkr5voltDYJk-NYHazUHDiLBgje7NtlMGJt_LCy3GK8pBDlEdoDQ2-7BepUDJpYJlTV--JO4Y71j3HyyGdovUWXFnxxVXeDgi3E-YtxWC4NoDPUYyA",
+     "versand": null,
+     "versand_bekannt": false,
+     "gesamtpreis": 381.58,
+     "lieferung": "Auf Lager, Lieferung in 1-3 Werktagen",
+     "verfuegbar": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 381.58
+    },
+    {
+     "haendler": "DigitalEmporium",
+     "preis": 399.9,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAM0auSk-zG59LlzFyuHybRrlWUvcowXcrxXWYjKZgHBuK_ngR7Zs8K_vwdzUTuuY2din8hkfsae6-EWg9llPB56geZ1OmAg1Vrjd-YxsMXI5JYCbebfljmKw9mc5NMJBxbutBLo_MIIu1X80bZmmb46B5Y_q24lqeHH1C_LgqCawSZuu8tJV9ZaUQ4W0t1NZRrSmrAKJhwSMvHzU3K6rw0fMO641WB-xxF4M2cAgTX8QXeDgi3E-YtxWC4NoDPUYyA",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 399.9,
+     "lieferung": "1-2 Werktage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 399.9
+    },
+    {
+     "haendler": "barax",
+     "preis": 413.25,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAD5-XnBOl4dRmBzC-QdktyEazYsJsmSHOnMxYm5AJhIxAOSmTm36q2mOoc14XxpOOQkuR1UoJw_GVGy7mB4kjz_YTJb5gckCz3WryJNsG5iWPFdR50eyPt_Ex0bQPNsduFCa6RiOnb4pR-Oyx80t18k",
+     "versand": null,
+     "versand_bekannt": false,
+     "gesamtpreis": 413.25,
+     "lieferung": "Ab Lager lieferbar - Lieferzeit 1-3 Werktage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 413.25
+    },
+    {
+     "haendler": "grooves.land",
+     "preis": 413.99,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAC7JcabsxGgxXMEjKX23RlElAUFYP9nwpwHQJyX6XTwQXltaxd1trQHKtyj7xcA5tpmaTcXqnyWHp1epxu5aTSXrsEdcuOvVujhWDhPtvkc3vGsSb2Bc-MGAfCV9sNyd6JCxwtxXJewP8pdXbmnmpI2R70uiHHsLQAPxDfqwNzdfb_mTw14ZOpJ2hf8Zfd4AJSuc2Q4GJ4xDw2EWhpyz9rAf9rEEspsPZeuxdRIUFQm9K44Phf_nR0GyvcpzO-L-ByrioVBxAUwQuNh0TNTYhsj-uo58a66BoAtTWT9p_c9r",
+     "versand": null,
+     "versand_bekannt": false,
+     "gesamtpreis": 413.99,
+     "lieferung": "lagernd, Lieferzeit: 1-4 Werktage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 413.99
+    },
+    {
+     "haendler": "mediareichgmbh",
+     "preis": 432.01,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAABMVxCMR9yPbsDFkFUHFUg2eGeenpkguE6JyLJnuKylW9B8cBwYf9-cS_xHj0T9W2jhFHHRusk4rbj1YFXyHTt_SHZG3O3GvytIfiX9ctToY9kZR4HmqO0ZZFmReTHurTzJRG3IR1hjrH-2D9gLLt3Z07Gg0IhZLyKiRa4avqGibK2nDNMuzTsfDkgQBQwX7lXuge06Pb08w5PbU4v2l-6RnOWU3YOHz8IhUmbbD5tfV",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 432.01,
+     "lieferung": "Lieferzeit 4-8 Werktage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 432.01
+    },
+    {
+     "haendler": "Fahrradteile Shop",
+     "preis": 580.99,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAD9oTrICXpGRPQ21uSEvaocYTbckmZr02pKGoE5YGhPkQHjIMrSos5XgaRY-vXE1278JWNqP-uE9a7qzhNSt2uVZe9IDj_6IXMtySj9cIoDGiE3gFlvizRuASdTsyDVRLWafv-vl9tF1rIgEqTUBPlc79Ko2z4Ce8wZA0tUfTGoOTfboRRgz9YBbo7UnncAoYrjzkxrrXRTZXU-wpAsGKvpmT4C-5Ac_K0swPGM7NG9NH3rhbWmf9tZYpVZsMEh7Lu6QDyj39AXbUDnvSp5wNYaeQ5kLOOVLdCu_JW_sHmNCxSCGjjCD3q59Y6jT3xXNJytpwzTLs07Hw5IEAUMF-5WdsYZyqwkiBRodDHjPWMKDZzllN2Dh8_CIVJm2w-bX1Q",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 580.99,
+     "lieferung": "\",\"award_badges_el\":null,\"merchant_stars\":{\"rating\":{\"percent_int\":94,\"stars_max\":5,\"amount\":104,\"stars\":4.7,\"show_units\":1,\"out_of\":\"von\",\"show_info\":1},\"rate_url\":\"https://geizhals.de/merchants/sportokaycom-at#rate\",\"rating_url\":\"https://geizhals.de/merchants/sportokaycom-at#ratings\",\"no_user_interaction\":null},\"multi_id\":207835,\"payment_badges\":[{\"h\":12,\"title\":\"PayPal\",\"key\":\"paypal\",\"w\":10,\"text\":\"PayPal\",\"img\":\"/b/payments/paypal.svg\"},{\"h\":8,\"title\":\"VISA\",\"key\":\"visa\",\"w\":25,\"text\":\"VISA\",\"img\":\"/b/payments/visa.svg\"},{\"h\":10,\"title\":\"MasterCard\",\"w\":16,\"text\":\"MasterCard\",\"key\":\"mastercard\",\"img\":\"/b/payments/mastercard.svg\"},{\"text\":\"Google Pay\",\"w\":22,\"key\":\"google_pay\",\"h\":9,\"title\":\"Google Pay\",\"img\":\"/b/payments/google-pay.svg\"},{\"title\":\"Apple Pay\",\"h\":12,\"w\":19,\"key\":\"apple_pay\",\"text\":\"Apple Pay\",\"img\":\"/b/payments/apple-pay.svg\"}],\"delivery_time\":\"Sofort lieferbar, Lieferzeit: Innerhalb 1 bis 3 Werktage\",\"price_list_time\":\"",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 580.99
+    }
+   ],
+   "guenstigster": 319.44,
+   "neuer_tiefstwert": false,
+   "melden": false
   }
  ],
- "stand": "2026-11-29T09:20:43+01:00"
+ "stand": "2026-11-29T10:20:03+01:00"
 }
