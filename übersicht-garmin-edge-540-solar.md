@@ -2,15 +2,15 @@
 
 *Garmin Edge 540 Solar Fahrradcomputer, neu* · Zielpreis **0 €**
 
-**Stand 2026-11-30 16:18: günstigster geprüfter Preis 585,97 €** (0 € zum Lauf davor), noch 585,97 € über dem Ziel
+**Stand 2026-11-30 17:18: günstigster geprüfter Preis 585,97 €** (0 € zum Lauf davor), noch 585,97 € über dem Ziel
 
-Tiefstwert 462 € · Höchstwert 585,97 € · 56 Läufe seit 2026-11-27
+Tiefstwert 462 € · Höchstwert 585,97 € · 57 Läufe seit 2026-11-27
 
 ## Angebote
 
 | Händler | Mit Code | Preis | Versand | Code | Cashback (später) |
 |---|---:|---:|---:|---|---|
-| [galaxus](https://geizhals.de/redir/BAAAAA5seWV4MaLUUWeHlVfethoIjIRwaqKpBIYaLxJq4cjxFYaD0in1u_qLXmYydMSt1ygL0EwqOJb2EzgnZAAmNoqjVJchwCSaXSOv-R8VfOLiT5wVOgmuxprGEWh3edk0b2ZDbhaxNZXqwoRxeZm79WomVGKMeDpOBbZU4wvCFZIveySMdxGhqtDXz--PWEXv6aGkSBfy0dl8w8T-G_zwm5p7jw_XuCRYtCFrVphDa0iEwmMR8Ztk_dICS4NLrib0vKpK0yS-1UrwcR47iG3qTP1YNjws3zNF1EPsHduxQ37amc73grfkfWvcS6Yuw4YUDA) | **585,97 €** | 585,97 € | 0 € | – | – |
+| [galaxus](https://geizhals.de/redir/BAAAAA5seWV4MaLUUWeHlVfethoIjIRwaqKpBIYaLxJq4cjxFYaD0in1u_qLXmYydMSt1ygL0EwqOJb2EzgnZAAmNoqjVJchwCSaXSOv-R8VfOLiT5wVOgmuxprGEWh3edk0b2ZDbhaxNZXqwoRxeZm79WomVGKMeDpOBbZU4wvCFZIveySMdxGhqtDXz--PWEXv6aGkSBfy0dl8w8T-G_zwm5p7jw_XuCRYtCFrVphDa0iEfiLasdXTMGqh4i66yevu_6pK0yS-1UrwcR47iG3qTP1QvXxhIQ4iK2B0qzSRBve63y5DCoUj-1NxWqg35Qft4w) | **585,97 €** | 585,97 € | 0 € | – | – |
 
 ## Quellen
 
@@ -22,6 +22,7 @@ Tiefstwert 462 € · Höchstwert 585,97 € · 56 Läufe seit 2026-11-27
 
 | Zeit | günstigster Preis |
 |---|---:|
+| 2026-11-30 17:18 | 585,97 € |
 | 2026-11-30 16:18 | 585,97 € |
 | 2026-11-30 15:19 | 585,97 € |
 | 2026-11-30 08:53 | – |
@@ -33,6 +34,5 @@ Tiefstwert 462 € · Höchstwert 585,97 € · 56 Läufe seit 2026-11-27
 | 2026-11-29 18:18 | 585,97 € |
 | 2026-11-29 17:17 | 585,97 € |
 | 2026-11-29 16:27 | 585,97 € |
-| 2026-11-29 16:20 | 585,97 € |
 
 _Preise werden nie geschätzt: Was nicht lesbar war, steht als „nicht prüfbar“ da. Codes nur, wenn belegt und gültig; Cashback zählt nicht zum Preis. Vor dem Kauf im Shop prüfen._
