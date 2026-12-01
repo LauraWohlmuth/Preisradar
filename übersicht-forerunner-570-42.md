@@ -2,25 +2,25 @@
 
 *Garmin Forerunner 570, 42 mm, Cloud Blue Aluminium mit Armband Steinweiß/Cloud Blue (010-02970-01), neu* · Zielpreis **350 €**
 
-**Stand 2026-12-01 09:18: günstigster geprüfter Preis 424 €** (0 € zum Lauf davor), noch 74 € über dem Ziel
+**Stand 2026-12-01 09:56: günstigster geprüfter Preis 424 €** (0 € zum Lauf davor), noch 74 € über dem Ziel
 
-Tiefstwert 424 € · Höchstwert 449 € · 56 Läufe seit 2026-11-27
+Tiefstwert 424 € · Höchstwert 449 € · 57 Läufe seit 2026-11-27
 
 ## Angebote
 
 | Händler | Mit Code | Preis | Versand | Code | Cashback (später) |
 |---|---:|---:|---:|---|---|
 | [bike-components](https://www.bike-components.de/de/Garmin/Forerunner-570-42-mm-Smartwatch-p216937/?o=1001011080-steinweiss-blau) | **414 €** | 414 € | unbekannt | – | – |
-| [Joybuy](https://geizhals.de/redir/BAAAAG9TD8OV4g2CSchn_XP28xLMpQSGVZ3ycyU00uYMNdpsUnnt4LAukvj3HRX2QOOrWWUdbT6xxv5I2Ic5G8d4Z4Ripotab-oogPgJzS63Uyee-51g5WoXQJGlHL1m5MK7PfNGFU0wlVo8QVyw50SpaXaN0ksnfjGR7yrwzlVfYSxb0wcnfNunTmZnmHZ7H7C5FPmHJ1084QfGQZEjHA8Qbrp-ASeyB3bAUMvk6V36vvtJKV-Xzsuv4gQg6ji2aOcVGiMwcF0jlvG-xzJWfCZ0oLDotTS0c2y55TKHr2CmG2AKx53L2Pn7CYHQNQZKpGQnj07B6bn1WWTRqjnceCnCAnNdJk2Vsvq2ioqwZtBdsR3yEjxCkGCz2WSmnr7aAuHHyQ) | **424 €** | 424 € | 0 € | – | – |
-| [Sporthaus Schuster](https://geizhals.de/redir/BAAAAH_4T7Phog6KpYApO_1r1_yvheXOk83hDFh-b1bTvbsBC_-cqFjUJcfef8kQ_jHicWG3RajFR-pvWMyp4Ud36IK-I-DScqiwrqNQ5Y8qTYjhfEIoKiiCHjbUUfgKwQ7TQYmcIpDqmwvWeSdulKdwiDIs8-li1Rws3TQmNl8KUJiODkz4FFcha01hyFIqrQrx2cbWOSRHXAX8IhTkfuiTYLozOdCmrn5MYeE-F2GmFppBzeuS_o6Zl53tWlSEZzBeFAgj1vonqsz3vwzMYT--QLU5scPxbfCa8rgVbqIh87qrD_7Dz4D9uT59Eqitp-4f1g1BykLAES5yy_RUE7Y6JicvIzzJGwLmN7GXytWvT5tL6JRW4ThndA14MuXBi-e0HJM3RCGosHlzE3QVy-2csZAs8-li1Rws3TQmNl8KUJiODkz4FFcha01hyFIqrQrx2WxEMeHgaBQ7IzxR86V0C6W5TRTGdPNbw9bpo1NjsacApdVEbsJ6r-ntSGtLpQ5gI-jL6lIldzG1CD4KE5e6aWL7HT2lTmUPIV8dWcDMwVt4yUabxb2wkyCZQZDieOmgj9quD-n8wg0umEDgKzWu264) | **429,95 €** | 429,95 € | 0 € | – | – |
-| [Fitstore24.de](https://geizhals.de/redir/BAAAANlUS85SFpgp2XG0DkqWBQ3iSgtHw1zkt_sG74IMVCFUL--WohCKRpwcmS_ZKNADC-4LttYAPuUvYMmdd5koDzMcn21h2PcEq4HSiJ0uc9sDygmnCrBjH1MWtPl10_ArjBZbF1msNOCVNjSrlydElbtRMdMtTA69KExdiUl6OQR1_EGuqULfRFP42auBIhsFWLndXbsxBItZZVsNN5KrGd4AozO7hgk6oPoSn66Y82vTRe-Pd6Baack4a2vblaTdJ7xAKRu89K226E24QcaNuvY) | **449 €** | 449 € | 0 € | – | – |
-| [TCC-Sport](https://geizhals.de/redir/BAAAAGjqpY1WmNFLBUznN2euxrTk19pWJlBMHfIGHODh3VRcsxTscdFwKGnVMA-sZMncgyzrFs3OPcDCl8ijzNS6dUJ29zN3GoHUOvpxQb7XkazLIXAj7Rzr_lOlJlku8BJc9UqXBqOBD5dQQJFdnFhQOK6i27zIg2R0cm3-B9Q6b3hZbdKVMOlw0UX7B3qPz3ap3LuIMUQO42k4jICz-NuAsrN4oz8Whejm9VXFzrMXYRwoZte4z_u9cMzDMSwm1bgUSOFKyx5MZJVixAI_RSkR7HIrMaGlJoSc96HKw5AwLpxOdY8iZacNM1eGvpEGN1HTqg) | **449,99 €** | 449,99 € | 0 € | – | – |
-| [Running Point](https://geizhals.de/redir/BAAAAChttDisEv2Pt2d33GwMSzVMQ8RuIbjySy65Z6UoTaZgzqZ6bHTCAtwYX-w633GKaiTrPvCZrS8pUPPMAtFNruueF9fmjYSd13s4hRj9VSdvvzWiQzogmqkxLFr1HEHsNxVOAjQB0NL6OKkwe1XwPphwYtpBYAg1euisUYcbX_Dl) | **477,95 €** | 477,95 € | 0 € | – | – |
-| [Bergfreunde](https://geizhals.de/redir/BAAAAAsAv3eRojM9YxKiCbcr27011lutW_0ik-VeDd1XuD9SvFmwRmz8H8UQ0dhpjOIhRLRynuc40XzOJ683v72_jJtUCqVeeoGKP5Q8LoQK8BRRCdlU9eZFBGmX5YEJFKlzgxzRana90aHow6vxbctVnMDl8V3Tg7xBi8f0T1aLKAWNT1w4cY13iktNXiBKhhMS8BtruVDqP86URhSxtRuxU8eLHyQdFMJspkoSRTUh1vdOhLxkC2B9NbxZ78kBUwfTOABPCCfFHLuskGueLtfU8XiHD4qquKxuXJrfdP5iRX4tgZIXxSxwBVXUZFyTxTFMVXBi2kFgCDV66KxRhxtf8OU) | **478,46 €** | 478,46 € | 0 € | – | – |
-| [camp4.de](https://geizhals.de/redir/BAAAADVjihqinxazZ6mnzEkOCdkHBzsFgWL2TtJ0V-V5jBlCDBpRL9kylDoB3T_-IyeOrfRT65IuUPNcxVFd_q4bo4lkNurW0P27F0sWcb-GKwKvtK37k5A8tVDkzM-Ru3xp8OFKyx5MZJVixAI_RSkR7HKeXA2uCsOtijWJi_yUFQJzdY8iZacNM1eGvpEGN1HTqg) | **499,99 €** | 499,99 € | 0 € | – | – |
-| [Runnershub](https://geizhals.de/redir/BAAAAIOKoiZ75O_vnMcb9LNP-15MQ8RuIbjySy65Z6UoTaZg20TNnsxLENesaRwWjqlxycp_T4A2S9qhyIHKEq2okyBufTDr9ZqHvmjyZcpdypm5z18uRnu-vNE80T9-dqQlAEi4RngWqNQSpqGLeyUf9v3aichKzySfsHIARRClV9tI) | **499,99 €** | 499,99 € | 0 € | – | – |
-| [galaxus](https://geizhals.de/redir/BAAAAIA7YiA7bbAGDLHQm83RcmZFnTgwMn5qDdytpx8dukbAWOuHUqLXRMMm9eXzjVy-dU3oERGNcv5c5CAlpU9MPAA0Z5EPn_gWmsqkCj0uQDZUq2B2gqMakWholSC1R9qo_mIU6DHQJnTPlVa7umWj4592m8nmxNC22Z7CU-Vh7oT4mTyvj8s8-yYPsgtqIcKSQFeVSMIVjJpW8GOWoVr5pv4rLwHO28xaCB1Q40XT2MoH2OckCsGQbKnWqImdUVWm5Y6wYgOSnjdDKbFMUkLJki-WzxJTmTxzSE5o1txQbTPDG8C0d6CmIK92jDef2VGn2oFkiIdS8zcoXJDrnx7oAKvaichKzySfsHIARRClV9tI) | **516,74 €** | 516,74 € | 0 € | – | – |
-| [machsport](https://geizhals.de/redir/BAAAAEtiANuM68TfGBvhNY75WxgceSY_quYkMFdaWZougqC73p7qHrw4gttglf6uq4zlFvoecVf6Rbt6iGDcOGo-nOlePet3qaK93gB21wqQ-ZooH0c_vuB7E6Fnw4_DmXuS10kLetKQmpKdjKKkq2rjhX2AOopS4wlfgMCzaiB1uPQ49C-umb7PeqRyAk5_3dVZbfGz_o3qkGnsEEpY_l1Tm1qiMAJD1F0EawnuW0_TngTR) | **549,99 €** | 549,99 € | 0 € | – | – |
+| [Joybuy](https://geizhals.de/redir/BAAAAG9TD8OV4g2CSchn_XP28xLMpQSGVZ3ycyU00uYMNdpsUnnt4LAukvj3HRX2QOOrWWUdbT6xxv5I2Ic5G8d4Z4Ripotab-oogPgJzS63Uyee-51g5WoXQJGlHL1m5MK7PfNGFU0wlVo8QVyw50SpaXaN0ksnfjGR7yrwzlVfYSxb0wcnfNunTmZnmHZ7H7C5FPmHJ1084QfGQZEjHA8Qbrp-ASeyB3bAUMvk6V36vvtJKV-Xzsuv4gQg6ji2aOcVGiMwcF0jlvG-xzJWfCZ0oLDotTS0c2y55TKHr2CmG2AKmZN_c5RT24hNX_TnVaCEyU7B6bn1WWTRqjnceCnCAnOVhyG3XVjApLZAGElMqpDGoYiIzPu3BbNFowqzpNvL9A) | **424 €** | 424 € | 0 € | – | – |
+| [Sporthaus Schuster](https://geizhals.de/redir/BAAAAH_4T7Phog6KpYApO_1r1_yvheXOk83hDFh-b1bTvbsBC_-cqFjUJcfef8kQ_jHicWG3RajFR-pvWMyp4Ud36IK-I-DScqiwrqNQ5Y8qTYjhfEIoKiiCHjbUUfgKwQ7TQYmcIpDqmwvWeSdulKdwiDIs8-li1Rws3TQmNl8KUJiODkz4FFcha01hyFIqrQrx2cbWOSRHXAX8IhTkfuiTYLozOdCmrn5MYeE-F2GmFppBzeuS_o6Zl53tWlSEZzBeFAgj1vonqsz3vwzMYT--QLU5scPxbfCa8rgVbqIh87qrD_7Dz4D9uT59Eqitp-4f1g1BykLAES5yy_RUE7Y6JicvIzzJGwLmN7GXytWvT5tL6JRW4ThndA14MuXBi-e0HJM3RCGosHlzE3QVy-2csZAs8-li1Rws3TQmNl8KUJiODkz4FFcha01hyFIqrQrx2WxEMeHgaBQ7IzxR86V0C6W5TRTGdPNbw9bpo1NjsacApdVEbsJ6r-ntSGtLpQ5gI8g4is62wxTBD_b4vmJ2TW_7HT2lTmUPIV8dWcDMwVt4wuDDxSG4ZKbrXVpN2IllObUE5t9oT30P4_0izyXKhh4) | **429,95 €** | 429,95 € | 0 € | – | – |
+| [Fitstore24.de](https://geizhals.de/redir/BAAAANlUS85SFpgp2XG0DkqWBQ3iSgtHw1zkt_sG74IMVCFUL--WohCKRpwcmS_ZKNADC-4LttYAPuUvYMmdd5koDzMcn21h2PcEq4HSiJ0uc9sDygmnCrBjH1MWtPl10_ArjBZbF1msNOCVNjSrlydElbtRMdMtTA69KExdiUl6OQR1_EGuqULfRFP42auBIhsFWPjYqQOzRWtFdCfUlOxYZCAAozO7hgk6oPoSn66Y82vTdiG4MROHDm3NyqY7ZDnyWPkgRi64ymjEqzdyeP6vA_o) | **449 €** | 449 € | 0 € | – | – |
+| [TCC-Sport](https://geizhals.de/redir/BAAAAGjqpY1WmNFLBUznN2euxrTk19pWJlBMHfIGHODh3VRcsxTscdFwKGnVMA-sZMncgyzrFs3OPcDCl8ijzNS6dUJ29zN3GoHUOvpxQb7XkazLIXAj7Rzr_lOlJlku8BJc9UqXBqOBD5dQQJFdnFhQOK6i27zIg2R0cm3-B9Q6b3hZbdKVMOlw0UX7B3qPz3ap3LuIMUQO42k4jICz-NuAsrN4oz8Whejm9VXFzrMXYRwoZte4z_u9cMzDMSwm1bgUSC-dmh4LM-0C6WG_XuhUeUErMaGlJoSc96HKw5AwLpxOGq-r5_qWKEBpyCaj8GAFbw) | **449,99 €** | 449,99 € | 0 € | – | – |
+| [Running Point](https://geizhals.de/redir/BAAAAChttDisEv2Pt2d33GwMSzVMQ8RuIbjySy65Z6UoTaZgzqZ6bHTCAtwYX-w633GKaiTrPvCZrS8pUPPMAtFNrus51q1XxvHvkH9NL5pKSmPMvzWiQzogmqkxLFr1HEHsNxVOAjQB0NL6OKkwe1XwPpgZ9kq3fzGDvXhryXv-sXZU) | **477,95 €** | 477,95 € | 0 € | – | – |
+| [Bergfreunde](https://geizhals.de/redir/BAAAAAsAv3eRojM9YxKiCbcr27011lutW_0ik-VeDd1XuD9SvFmwRmz8H8UQ0dhpjOIhRLRynuc40XzOJ683v72_jJtUCqVeeoGKP5Q8LoQK8BRRCdlU9eZFBGmX5YEJFKlzgxzRana90aHow6vxbctVnMDl8V3Tg7xBi8f0T1aLKAWNT1w4cY13iktNXiBKhhMS8BtruVDqP86URhSxtRuxU8eLHyQdFMJspkoSRTUh1vdOhLxkC2B9NbxZ78kBUwfTODAVO5MiMPSgmydiPzcossH9A5j4aozOTG0xPkiHqZbAgZIXxSxwBVXUZFyTxTFMVRn2Srd_MYO9eGvJe_6xdlQ) | **478,46 €** | 478,46 € | 0 € | – | – |
+| [camp4.de](https://geizhals.de/redir/BAAAADVjihqinxazZ6mnzEkOCdkHBzsFgWL2TtJ0V-V5jBlCDBpRL9kylDoB3T_-IyeOrfRT65IuUPNcxVFd_q4bo4lkNurW0P27F0sWcb-GKwKvtK37k5A8tVDkzM-Ru3xp8C-dmh4LM-0C6WG_XuhUeUGeXA2uCsOtijWJi_yUFQJzGq-r5_qWKEBpyCaj8GAFbw) | **499,99 €** | 499,99 € | 0 € | – | – |
+| [Runnershub](https://geizhals.de/redir/BAAAAIOKoiZ75O_vnMcb9LNP-15MQ8RuIbjySy65Z6UoTaZg20TNnsxLENesaRwWjqlxycp_T4A2S9qhyIHKEq2okyCjJpXOnKjJM64mI15zIFXEz18uRnu-vNE80T9-dqQlAPhL_5hJUIKUUv8K1kkoSY_6iXQvnq2rqfipxWxbR0OP) | **499,99 €** | 499,99 € | 0 € | – | – |
+| [galaxus](https://geizhals.de/redir/BAAAAIA7YiA7bbAGDLHQm83RcmZFnTgwMn5qDdytpx8dukbAWOuHUqLXRMMm9eXzjVy-dU3oERGNcv5c5CAlpU9MPAA0Z5EPn_gWmsqkCj0uQDZUq2B2gqMakWholSC1R9qo_mIU6DHQJnTPlVa7umWj4592m8nmxNC22Z7CU-Vh7oT4mTyvj8s8-yYPsgtqIcKSQFeVSMIVjJpW8GOWoVr5pv4rLwHO28xaCB1Q40XT2MoH2OckCsGQbKnWqImdUVWm5Y6wYgOSnjdDKbFMUkLJki-yIwlE5kd8T2wLXf9BDKKQG8C0d6CmIK92jDef2VGn2i02I9DRQ0z6X0vdZsxc1f76iXQvnq2rqfipxWxbR0OP) | **516,74 €** | 516,74 € | 0 € | – | – |
+| [machsport](https://geizhals.de/redir/BAAAAEtiANuM68TfGBvhNY75WxgceSY_quYkMFdaWZougqC73p7qHrw4gttglf6uq4zlFvoecVf6Rbt6iGDcOGo-nOlePet3qaK93gB21wqQ-ZooH0c_vuB7E6Fnw4_DmXuS10kLetKQmpKdjKKkq2rjhX2AOopS4wlfgMCzaiB1uPQ4yTWNxZwtP3ojIjX7miIZ8PGz_o3qkGnsEEpY_l1Tm1r82nwnhQzKoblvEvFmxBnQ) | **549,99 €** | 549,99 € | 0 € | – | – |
 
 ## Quellen
 
@@ -36,6 +36,7 @@ Tiefstwert 424 € · Höchstwert 449 € · 56 Läufe seit 2026-11-27
 
 | Zeit | günstigster Preis |
 |---|---:|
+| 2026-12-01 09:56 | 424 € |
 | 2026-12-01 09:18 | 424 € |
 | 2026-11-30 19:58 | 424 € |
 | 2026-11-30 17:17 | 424 € |
@@ -47,6 +48,5 @@ Tiefstwert 424 € · Höchstwert 449 € · 56 Läufe seit 2026-11-27
 | 2026-11-29 21:20 | – |
 | 2026-11-29 20:20 | 424 € |
 | 2026-11-29 19:20 | 424 € |
-| 2026-11-29 18:18 | 424 € |
 
 _Preise werden nie geschätzt: Was nicht lesbar war, steht als „nicht prüfbar“ da. Codes nur, wenn belegt und gültig; Cashback zählt nicht zum Preis. Vor dem Kauf im Shop prüfen._
