@@ -7657,7 +7657,30 @@
    "guenstigster": 429.95,
    "neuer_tiefstwert": false,
    "melden": false
+  },
+  {
+   "zeit": "2026-12-02T09:18:31+01:00",
+   "quellen": [
+    {
+     "quelle": "geizhals.de",
+     "url": "https://geizhals.de/garmin-forerunner-570-42mm-raspberry-aluminium-translucent-bone-mango-010-02970-02-a3493616.html",
+     "abgerufen_um": "2026-12-02T09:18:31+01:00",
+     "status": "nicht prüfbar",
+     "grund": "Seite nicht geladen: HTTP Error 429: Too Many Requests"
+    },
+    {
+     "quelle": "bike-components",
+     "url": "https://www.bike-components.de/de/Garmin/Forerunner-570-42-mm-Smartwatch-p216937/",
+     "abgerufen_um": "2026-12-02T09:18:31+01:00",
+     "status": "nicht prüfbar",
+     "grund": "Keine Preisdaten (schema.org) auf der Seite gefunden"
+    }
+   ],
+   "angebote": [],
+   "guenstigster": null,
+   "neuer_tiefstwert": false,
+   "melden": false
   }
  ],
- "stand": "2026-12-02T07:48:46+01:00"
+ "stand": "2026-12-02T09:18:31+01:00"
 }
