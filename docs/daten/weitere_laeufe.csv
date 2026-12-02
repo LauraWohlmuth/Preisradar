@@ -48,6 +48,7 @@ forerunner-570-42-himbeere,2026-11-30T17:17,429.95
 forerunner-570-42-himbeere,2026-11-30T19:58,429.95
 forerunner-570-42-himbeere,2026-12-01T09:18,429.95
 forerunner-570-42-himbeere,2026-12-01T09:56,429.95
+forerunner-570-42-himbeere,2026-12-02T07:48,429.95
 forerunner-570-42-schwarz,2026-11-27T19:59,419.0
 forerunner-570-42-schwarz,2026-11-27T20:00,419.0
 forerunner-570-42-schwarz,2026-11-27T21:17,419.0
@@ -100,6 +101,7 @@ forerunner-570-42-schwarz,2026-11-30T17:17,429.95
 forerunner-570-42-schwarz,2026-11-30T19:58,429.95
 forerunner-570-42-schwarz,2026-12-01T09:18,429.95
 forerunner-570-42-schwarz,2026-12-01T09:56,429.95
+forerunner-570-42-schwarz,2026-12-02T07:48,449.0
 forerunner-570-42,2026-11-27T19:46,449.0
 forerunner-570-42,2026-11-27T19:48,449.0
 forerunner-570-42,2026-11-27T19:56,449.0
@@ -152,6 +154,7 @@ forerunner-570-42,2026-11-30T17:17,424.0
 forerunner-570-42,2026-11-30T19:58,424.0
 forerunner-570-42,2026-12-01T09:18,424.0
 forerunner-570-42,2026-12-01T09:56,424.0
+forerunner-570-42,2026-12-02T07:48,424.0
 forerunner-570-47-gelb,2026-11-27T19:59,449.0
 forerunner-570-47-gelb,2026-11-27T20:00,449.0
 forerunner-570-47-gelb,2026-11-27T21:18,449.0
@@ -201,6 +204,7 @@ forerunner-570-47-gelb,2026-11-30T17:17,419.95
 forerunner-570-47-gelb,2026-11-30T19:59,419.95
 forerunner-570-47-gelb,2026-12-01T09:18,419.95
 forerunner-570-47-gelb,2026-12-01T09:56,419.95
+forerunner-570-47-gelb,2026-12-02T07:48,419.95
 forerunner-570-47-indigo,2026-11-27T19:59,449.0
 forerunner-570-47-indigo,2026-11-27T20:00,449.0
 forerunner-570-47-indigo,2026-11-27T21:18,449.0
@@ -250,6 +254,7 @@ forerunner-570-47-indigo,2026-11-30T17:17,429.0
 forerunner-570-47-indigo,2026-11-30T19:59,429.0
 forerunner-570-47-indigo,2026-12-01T09:18,429.0
 forerunner-570-47-indigo,2026-12-01T09:56,429.0
+forerunner-570-47-indigo,2026-12-02T07:48,429.0
 forerunner-570-47-schwarz,2026-11-27T19:59,449.0
 forerunner-570-47-schwarz,2026-11-27T20:00,449.0
 forerunner-570-47-schwarz,2026-11-27T21:18,449.0
@@ -299,6 +304,7 @@ forerunner-570-47-schwarz,2026-11-30T17:17,429.0
 forerunner-570-47-schwarz,2026-11-30T19:59,429.0
 forerunner-570-47-schwarz,2026-12-01T09:18,424.0
 forerunner-570-47-schwarz,2026-12-01T09:56,424.0
+forerunner-570-47-schwarz,2026-12-02T07:48,425.95
 garmin-edge-1050,2026-11-27T19:34,548.98
 garmin-edge-1050,2026-11-27T19:37,548.98
 garmin-edge-1050,2026-11-27T19:39,548.98
@@ -354,6 +360,7 @@ garmin-edge-1050,2026-11-30T17:18,539.0
 garmin-edge-1050,2026-11-30T19:59,539.0
 garmin-edge-1050,2026-12-01T09:18,548.98
 garmin-edge-1050,2026-12-01T09:56,548.98
+garmin-edge-1050,2026-12-02T07:48,529.0
 garmin-edge-540-solar,2026-11-27T19:34,462.0
 garmin-edge-540-solar,2026-11-27T19:37,462.0
 garmin-edge-540-solar,2026-11-27T19:39,462.0
@@ -409,6 +416,7 @@ garmin-edge-540-solar,2026-11-30T17:18,585.97
 garmin-edge-540-solar,2026-11-30T19:59,585.97
 garmin-edge-540-solar,2026-12-01T09:18,585.97
 garmin-edge-540-solar,2026-12-01T09:56,585.97
+garmin-edge-540-solar,2026-12-02T07:48,585.97
 garmin-edge-540,2026-11-27T18:17,229.0
 garmin-edge-540,2026-11-27T19:18,229.0
 garmin-edge-540,2026-11-27T19:34,229.0
@@ -466,6 +474,7 @@ garmin-edge-540,2026-11-30T17:18,214.0
 garmin-edge-540,2026-11-30T19:59,214.0
 garmin-edge-540,2026-12-01T09:18,227.37
 garmin-edge-540,2026-12-01T09:56,227.37
+garmin-edge-540,2026-12-02T07:48,227.37
 garmin-edge-840-solar,2026-11-27T19:34,349.99
 garmin-edge-840-solar,2026-11-27T19:37,349.99
 garmin-edge-840-solar,2026-11-27T19:39,349.99
@@ -521,6 +530,7 @@ garmin-edge-840-solar,2026-11-30T17:18,430.8
 garmin-edge-840-solar,2026-11-30T19:59,430.8
 garmin-edge-840-solar,2026-12-01T09:18,430.8
 garmin-edge-840-solar,2026-12-01T09:56,430.8
+garmin-edge-840-solar,2026-12-02T07:48,430.8
 garmin-edge-840,2026-11-27T18:17,319.44
 garmin-edge-840,2026-11-27T19:18,319.44
 garmin-edge-840,2026-11-27T19:34,319.44
@@ -578,6 +588,7 @@ garmin-edge-840,2026-11-30T17:18,319.44
 garmin-edge-840,2026-11-30T19:59,319.44
 garmin-edge-840,2026-12-01T09:18,319.44
 garmin-edge-840,2026-12-01T09:56,319.44
+garmin-edge-840,2026-12-02T07:48,319.44
 garmin-edge-mtb,2026-11-27T19:34,331.94
 garmin-edge-mtb,2026-11-27T19:37,331.94
 garmin-edge-mtb,2026-11-27T19:40,331.94
@@ -633,6 +644,7 @@ garmin-edge-mtb,2026-11-30T17:18,329.0
 garmin-edge-mtb,2026-11-30T19:59,329.0
 garmin-edge-mtb,2026-12-01T09:18,333.48
 garmin-edge-mtb,2026-12-01T09:56,333.48
+garmin-edge-mtb,2026-12-02T07:48,329.0
 kickr-core-2,2026-11-27T10:51,399.95
 kickr-core-2,2026-11-27T10:53,399.95
 kickr-core-2,2026-11-27T10:56,399.95
@@ -708,3 +720,4 @@ kickr-core-2,2026-11-30T17:18,398.99
 kickr-core-2,2026-11-30T19:59,398.99
 kickr-core-2,2026-12-01T09:18,399.99
 kickr-core-2,2026-12-01T09:56,399.99
+kickr-core-2,2026-12-02T07:48,419.95
