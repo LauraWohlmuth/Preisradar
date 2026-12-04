@@ -2808,7 +2808,74 @@
    "guenstigster": 430.8,
    "neuer_tiefstwert": false,
    "melden": false
+  },
+  {
+   "zeit": "2026-12-04T16:51:31+01:00",
+   "quellen": [
+    {
+     "quelle": "geizhals.de: Garmin Edge 840 Solar",
+     "url": "https://geizhals.de/garmin-edge-840-solar-010-02695-21-a2928554.html",
+     "abgerufen_um": "2026-12-04T16:51:31+01:00",
+     "status": "geprüft",
+     "tiefstpreis": 430.8,
+     "angebote_anzahl": 6,
+     "grund": "3 lieferbar"
+    }
+   ],
+   "angebote": [
+    {
+     "haendler": "Bergzeit",
+     "preis": 430.8,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAADT0VBKgd8vqgIRolaTHtXnFQ_Z2og4vpCHSFks3oyLRfvenDF3PCAipPSGkqaNkZ7EjCYEujoP3GUQv3Apbc2L-FjwdYvagOg143PSHBZz9wMiRfWPenzjor5PU0jh7r8Z2dPgREjMetibg_228IMYCMX-MevPzFgh4ViosALmMn4ASLJg9YAia_Bwk8ojXk7_04QDnFRtChVEr6ky5QqhG3ZFAl-MdKzvln4AmtfZeXWVVyIYxaKTx2jWJs8uIgVYCXD-90PCWin_4IR73qn8",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 430.8,
+     "lieferung": "Lieferzeit 3-5 Tage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 430.8
+    },
+    {
+     "haendler": "Bergfreunde",
+     "preis": 449.96,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAABtNpqNUSbLjs3XoD-EbcdSXR1KCC7X6p-FWKJbfqQdSdgIuSkPO_jdwJiombMYeWNhmP-pAf5WztcoD4bp258UsbhsLbl3oKbqRfcLlNWS4eARX8M2Z9ktd-H3Y_zk27nwGLRMEAeZh5TuySZYVPlXUjcrhlb3_3_nEcuQgkX5z4Tv1yfQIrUX8Rn1fxkX3g3X-s9cwdTk_nKXBZp03zJTvM9Yg5Iat2R4uYl0inb7DZCB8uNB_AbJCL5WHNhrqvaYABGNTDGNjfV8-s44mqck_9k_4KReqqkIqecMuBK5qX3vi5magoHhm1VoAt-NodbUE5t9oT30P4_0izyXKhh4",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 449.96,
+     "lieferung": "2 - 4 Werktage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 449.96
+    },
+    {
+     "haendler": "TTW Offroad",
+     "preis": 665.3,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAIOKoiZ75O_vnMcb9LNP-15MQ8RuIbjySy65Z6UoTaZg1Nxy1iX5YSQ02n9h01nSQT_ErQiQpCu7M_4zCrPchbd6d6UmYvXNDgdVIm9eWtjlTR4HgseMRPUlmafgiFDVFekXzzeAHe2XmVCfTYSCz_aq-deHPbLzUjj15_66YcGg",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 665.3,
+     "lieferung": "Garmin - Edge 840 Solar - Radcomputer schwarz\",\"promotion\":null,\"merchant_stars\":{\"no_user_interaction\":null,\"rating\":{\"stars\":3.8,\"amount\":16,\"show_info\":1,\"stars_max\":5,\"show_units\":1,\"percent_int\":76,\"out_of\":\"von\"},\"rating_url\":\"https://geizhals.de/merchants/bergfreunde-de#ratings\",\"rate_url\":\"https://geizhals.de/merchants/bergfreunde-de#rate\"},\"ampel\":1,\"payment_badges\":[{\"key\":\"paypal\",\"w\":10,\"title\":\"PayPal\",\"img\":\"/b/payments/paypal.svg\",\"h\":12,\"text\":\"PayPal\"},{\"w\":25,\"key\":\"visa\",\"img\":\"/b/payments/visa.svg\",\"title\":\"VISA\",\"h\":8,\"text\":\"VISA\"},{\"h\":10,\"text\":\"MasterCard\",\"key\":\"mastercard\",\"w\":16,\"title\":\"MasterCard\",\"img\":\"/b/payments/mastercard.svg\"}],\"langtext\":null,\"industry_coop_badges_el\":\"\",\"ppu_merchant\":null,\"merchant_name\":\"Bergfreunde\",\"delivery_time\":\"2 - 4 Werktage\"},{\"langtext\":null,\"delivery_time\":\"Auf Lager\",\"merchant_name\":\"HaTro Commerce\",\"ppu_merchant\":null,\"industry_coop_badges_el\":\"\",\"multi_id\":7413,\"promotion\":null,\"merchant_stars\":{\"rating\":{\"show_units\":1,\"show_info\":1,\"amount\":0},\"no_user_interaction\":null,\"rating_url\":\"https://geizhals.de/merchants/a3bxv68ym1gyd0-am-de#ratings\",\"rate_url\":\"https://geizhals.de/merchants/a3bxv68ym1gyd0-am-de#rate\"},\"ampel\":1,\"payment_badges\":[{\"key\":\"visa\",\"w\":25,\"title\":\"VISA\",\"img\":\"/b/payments/visa.svg\",\"h\":8,\"text\":\"VISA\"},{\"text\":\"MasterCard\",\"h\":10,\"title\":\"MasterCard\",\"img\":\"/b/payments/mastercard.svg\",\"w\":16,\"key\":\"mastercard\"}],\"description_text\":\"Garmin Edge 840 Solar (Schwarz)\",\"price_el\":\"",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 665.3
+    }
+   ],
+   "guenstigster": 430.8,
+   "neuer_tiefstwert": false,
+   "melden": false
   }
  ],
- "stand": "2026-12-04T07:57:51+01:00"
+ "stand": "2026-12-04T16:51:31+01:00"
 }
