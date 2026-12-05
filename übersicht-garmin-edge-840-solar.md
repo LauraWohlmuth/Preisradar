@@ -2,17 +2,17 @@
 
 *Garmin Edge 840 Solar Fahrradcomputer, neu* · Zielpreis **0 €**
 
-**Stand 2026-12-05 16:30: günstigster geprüfter Preis 430,80 €** (0 € zum Lauf davor), noch 430,80 € über dem Ziel
+**Stand 2026-12-05 23:41: günstigster geprüfter Preis 430,80 €** (0 € zum Lauf davor), noch 430,80 € über dem Ziel
 
-Tiefstwert 349,99 € · Höchstwert 430,80 € · 67 Läufe seit 2026-11-27
+Tiefstwert 349,99 € · Höchstwert 430,80 € · 68 Läufe seit 2026-11-27
 
 ## Angebote
 
 | Händler | Mit Code | Preis | Versand | Code | Cashback (später) |
 |---|---:|---:|---:|---|---|
-| [Bergzeit](https://geizhals.de/redir/BAAAADT0VBKgd8vqgIRolaTHtXnFQ_Z2og4vpCHSFks3oyLRfvenDF3PCAipPSGkqaNkZ7EjCYEujoP3GUQv3Apbc2L-FjwdYvagOg143PSHBZz9wMiRfWPenzjor5PU0jh7r8Z2dPgREjMetibg_228IMYCMX-MevPzFgh4ViosALmMn4ASLJg9YAia_Bwk8ojXk0XQs86stQvkBcmy8aw47tBG3ZFAl-MdKzvln4AmtfZeqxsNQJt26bQ9SxIrYLsSBXYDXVKO6sBiINnHhX4lLHE) | **430,80 €** | 430,80 € | 0 € | – | – |
-| [Bergfreunde](https://geizhals.de/redir/BAAAABtNpqNUSbLjs3XoD-EbcdSXR1KCC7X6p-FWKJbfqQdSdgIuSkPO_jdwJiombMYeWNhmP-pAf5WztcoD4bp258UsbhsLbl3oKbqRfcLlNWS4eARX8M2Z9ktd-H3Y_zk27nwGLRMEAeZh5TuySZYVPlXUjcrhlb3_3_nEcuQgkX5z4Tv1yfQIrUX8Rn1fxkX3g3X-s9cwdTk_nKXBZp03zJTvM9Yg5Iat2R4uYl0inb7DZCB8uNB_AbJCL5WHNhrqvYfeqBZY5vgI1VAjKSNCVKs_9k_4KReqqkIqecMuBK5qOE2ajZTHQoOUf3nIzBW40p5tpsNR48hbDdcy9XONG7k) | **449,96 €** | 449,96 € | 0 € | – | – |
-| [TTW Offroad](https://geizhals.de/redir/BAAAAIOKoiZ75O_vnMcb9LNP-15MQ8RuIbjySy65Z6UoTaZg1Nxy1iX5YSQ02n9h01nSQT_ErQiQpCu7M_4zCrPchbdbWcP9mNWKHKRD0Qn2zqjSTR4HgseMRPUlmafgiFDVFbgzLgimGFnsxOXx86lza268geu2a6TP-APh9PmnYsH1) | **665,30 €** | 665,30 € | 0 € | – | – |
+| [Bergzeit](https://geizhals.de/redir/BAAAADT0VBKgd8vqgIRolaTHtXnFQ_Z2og4vpCHSFks3oyLRfvenDF3PCAipPSGkqaNkZ7EjCYEujoP3GUQv3Apbc2L-FjwdYvagOg143PSHBZz9wMiRfWPenzjor5PU0jh7r8Z2dPgREjMetibg_228IMYCMX-MevPzFgh4ViosALmMn4ASLJg9YAia_Bwk8ojXk79BXlJmTPJxK20resHJrcxG3ZFAl-MdKzvln4AmtfZeU6txTijxSP8XkDgBFj43sZmlNaYarq44KPvRimsZmmM) | **430,80 €** | 430,80 € | 0 € | – | – |
+| [Bergfreunde](https://geizhals.de/redir/BAAAABtNpqNUSbLjs3XoD-EbcdSXR1KCC7X6p-FWKJbfqQdSdgIuSkPO_jdwJiombMYeWNhmP-pAf5WztcoD4bp258UsbhsLbl3oKbqRfcLlNWS4eARX8M2Z9ktd-H3Y_zk27nwGLRMEAeZh5TuySZYVPlXUjcrhlb3_3_nEcuQgkX5z4Tv1yfQIrUX8Rn1fxkX3g3X-s9cwdTk_nKXBZp03zJTvM9Yg5Iat2R4uYl0inb7DZCB8uNB_AbJCL5WHNhrqvXlyu1I81V2o5oXkLXf8270_9k_4KReqqkIqecMuBK5qqWBihcV-yYCyiEGfAoal3NlB3d7Ty4JgNd9vF5c4aOs) | **449,96 €** | 449,96 € | 0 € | – | – |
+| [TTW Offroad](https://geizhals.de/redir/BAAAAIOKoiZ75O_vnMcb9LNP-15MQ8RuIbjySy65Z6UoTaZg1Nxy1iX5YSQ02n9h01nSQT_ErQiQpCu7M_4zCrPchbcg81hF15-YXoALl7Gb14FaTR4HgseMRPUlmafgiFDVFQaX0yK4FaxzJoGnVUerkKb7NmRpz1cGKBe1jaLOqn0E) | **665,30 €** | 665,30 € | 0 € | – | – |
 
 ## Quellen
 
@@ -24,6 +24,7 @@ Tiefstwert 349,99 € · Höchstwert 430,80 € · 67 Läufe seit 2026-11-27
 
 | Zeit | günstigster Preis |
 |---|---:|
+| 2026-12-05 23:41 | 430,80 € |
 | 2026-12-05 16:30 | 430,80 € |
 | 2026-12-05 00:09 | 430,80 € |
 | 2026-12-04 16:51 | 430,80 € |
@@ -35,6 +36,5 @@ Tiefstwert 349,99 € · Höchstwert 430,80 € · 67 Läufe seit 2026-11-27
 | 2026-12-01 09:18 | 430,80 € |
 | 2026-11-30 19:59 | 430,80 € |
 | 2026-11-30 17:18 | 430,80 € |
-| 2026-11-30 16:18 | 430,80 € |
 
 _Preise werden nie geschätzt: Was nicht lesbar war, steht als „nicht prüfbar“ da. Codes nur, wenn belegt und gültig; Cashback zählt nicht zum Preis. Vor dem Kauf im Shop prüfen._
