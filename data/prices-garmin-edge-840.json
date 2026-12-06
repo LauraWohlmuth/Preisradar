@@ -9979,7 +9979,188 @@
    "guenstigster": 349.0,
    "neuer_tiefstwert": false,
    "melden": false
+  },
+  {
+   "zeit": "2026-12-06T16:33:17+01:00",
+   "quellen": [
+    {
+     "quelle": "geizhals.de: Garmin Edge 840",
+     "url": "https://geizhals.de/garmin-edge-840-010-02695-01-a2928592.html",
+     "abgerufen_um": "2026-12-06T16:33:17+01:00",
+     "status": "geprüft",
+     "tiefstpreis": 349.0,
+     "angebote_anzahl": 11,
+     "grund": "9 lieferbar"
+    },
+    {
+     "quelle": "mydealz.de",
+     "url": "https://www.mydealz.de/search?q=garmin+edge+840",
+     "abgerufen_um": "2026-12-06T16:33:17+01:00",
+     "status": "geprüft",
+     "grund": "1 aktive Deals zur Variante",
+     "deals": [
+      {
+       "titel": "Garmin Edge 840 Radcomputer Rad Navigation",
+       "haendler": null,
+       "preis": 349,
+       "vorher": 379,
+       "code": null,
+       "temperatur": 173.4,
+       "veroeffentlicht": "2026-10-22T16:31+02:00",
+       "url": "https://www.mydealz.de/share-deal/2857615"
+      }
+     ]
+    }
+   ],
+   "angebote": [
+    {
+     "haendler": "SportScheck",
+     "preis": 349.0,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAEDqfxovg-Xdl1qwgTCHvWALLm-je9OBQGOHZ0WaiMxCmpLLIViN_czzbfJMHU5W3yp9eAm0riVsYBAy3s3bMJH6UwWsTqXysrrbIf3HT-GxWQ6sLrE9Nej9-MjePXZUaTMe3_iD8_Hy8mz1yu17d2iddBVessMHd6Tibo4OrPvmN6fiRWfw2UPaTfG4JlVwPJ5xBXLlfKINtTApWGfY5pVri8taBV2Et8nAj3jZ--AIJQ__w66bKdo3R4-Ts5MIycwp1ahDGrGIwH3c0hPg4U1fp7JNtKP3DP7nIeHHRcsGdfvgnCXyzpZctugfRteudVZk15_kPJiSfOMu33G-WN7Lf-LUZaCYDHmw7HfTsv5HHF1fesRTH0vOVxMgkSqmdQ",
+     "versand": null,
+     "versand_bekannt": false,
+     "gesamtpreis": 349.0,
+     "lieferung": "1-3 Werktage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 349.0
+    },
+    {
+     "haendler": "Sporthaus Schuster",
+     "preis": 349.95,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAPqUvquqxntD9DGLbCCiOGKvheXOk83hDFh-b1bTvbsBC_-cqFjUJcfef8kQ_jHicWG3RajFR-pvWMyp4Ud36IK-I-DScqiwrqNQ5Y8qTYjhfEIoKiiCHjbUUfgKwQ7TQYiE05oRgc6cAtbs1Xt9M617lvqePLGazzGSmalpififflYfjfQOfFKtqU_EIuVjXcbWOSRHXAX8IhTkfuiTYLpSxqiMP99n6jmF-UIhmLnyaPBGCachDTqgx-wTkna91l74MV0HhxBEuQy75bln4LH7DjQfMzBTJlUoilPOyn8vBQK-jjeBlnqpXfMwGEsvdz6PhkVCTOnsdzHhL-4iiMbtoxhqNTu2phbES1vZw08tijiPZN5AQpr54JVdbkK6AHuW-p48sZrPMZKZqWmJ-J9-Vh-N9A58Uq2pT8Qi5WNdbEQx4eBoFDsjPFHzpXQLpblNFMZ081vD1umjU2OxpwCl1URuwnqv6e1Ia0ulDmAjIWg3S8FbVGgBybwLzfjz55oHmcGdmphWswK3PjHAXE698qcq871zJ_r3o_gJWEA22UHd3tPLgmA1328Xlzho6w",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 349.95,
+     "lieferung": "2-4 Werktage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 349.95
+    },
+    {
+     "haendler": "TechnikDirekt",
+     "preis": 381.58,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAANfDP1J7C1_RLO-4SZYGl_7KdHWJE0aRFzGp-BxGItW0k-rSK_vMwSbFBGchSFXaLa9J7Y1NcR05M9mijkr5voltDYJk-NYHazUHDiLBgje7nrB_t85sxPxru3o2F36zP4DQ2-7BepUDJpYJlTV--JOwAV-G5U6eO2DGAtpz0t48Op74eKTZnMZqmcy_FnInYA",
+     "versand": null,
+     "versand_bekannt": false,
+     "gesamtpreis": 381.58,
+     "lieferung": "Auf Lager, Lieferung in 1-3 Werktagen",
+     "verfuegbar": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 381.58
+    },
+    {
+     "haendler": "Bergzeit",
+     "preis": 388.95,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAF52IPSO9D2P3yd-iV82UkrFQ_Z2og4vpCHSFks3oyLR8k_RVTdHRl60-bioY3v_ECr244nXV14vR6Gzrklr2upMXARNe-osHYqtcivm08EYH6Obk7unDlrviYXdUG6kceV2iTyt3VT_Pt-RPiLafgafVBJ30YgqtEal7mAJjQSU0sSkrMUTYjKVlQLiOEElLpGLhfpqnkzAjd_Uthz93aRl2KtI2ShuPOIs-YJp3aIYZbVSLwATNiitKVei_buOtLJ6GDNBeKCvKER6B3OJq0E",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 388.95,
+     "lieferung": "Lieferzeit 3-5 Tage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 388.95
+    },
+    {
+     "haendler": "DigitalEmporium",
+     "preis": 399.9,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAM0auSk-zG59LlzFyuHybRrlWUvcowXcrxXWYjKZgHBuK_ngR7Zs8K_vwdzUTuuY2din8hkfsae6-EWg9llPB56geZ1OmAg1Vrjd-YxsMXI5JYCbebfljmKw9mc5NMJBxbutBLo_MIIu1X80bZmmb46B5Y_q24lqeHH1C_LgqCawfILKa7shAo3stJEI8OBz6rSmrAKJhwSMvHzU3K6rw0ednCFrYQmdOnpO-84BRC9QOp74eKTZnMZqmcy_FnInYA",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 399.9,
+     "lieferung": "1-2 Werktage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 399.9
+    },
+    {
+     "haendler": "barax",
+     "preis": 413.25,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAD5-XnBOl4dRmBzC-QdktyEazYsJsmSHOnMxYm5AJhIxAOSmTm36q2mOoc14XxpOOfo0PdgtiK4uXnXcvTDDZA6QyXT2GTORCAmNZt6BsBDWLmGqOQMs7KQRS3Vjh6oIU7PcXxCG9B6cJ4WnceWQqNI",
+     "versand": null,
+     "versand_bekannt": false,
+     "gesamtpreis": 413.25,
+     "lieferung": "Ab Lager lieferbar - Lieferzeit 1-3 Werktage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 413.25
+    },
+    {
+     "haendler": "grooves.land",
+     "preis": 413.99,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAC7JcabsxGgxXMEjKX23RlElAUFYP9nwpwHQJyX6XTwQXltaxd1trQHKtyj7xcA5tpmaTcXqnyWHp1epxu5aTSXrsEdcuOvVujhWDhPtvkc3vGsSb2Bc-MGAfCV9sNyd6JCxwtxXJewP8pdXbmnmpI2R70uiHHsLQAPxDfqwNzdfb_mTw14ZOpJ2hf8Zfd4AJSuc2Q4GJ4xDw2EWhpyz9rAf23p6BIEoArAFhs5a_XWMK44Phf_nR0GyvcpzO-L-B5zJrH-2d_ZOmRkeghy6KOkcXV96xFMfS85XEyCRKqZ1",
+     "versand": null,
+     "versand_bekannt": false,
+     "gesamtpreis": 413.99,
+     "lieferung": "lagernd, Lieferzeit: 1-4 Werktage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 413.99
+    },
+    {
+     "haendler": "ersazza",
+     "preis": 547.0,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAABMVxCMR9yPbsDFkFUHFUg3_D-dAJ0Bjto6PY4bGtw039B8cBwYf9-cS_xHj0T9W2jhFHHRusk4rbj1YFXyHTt_SHZG3O3GvytIfiX9ctToY9kZR4HmqO0ZZFmReTHurT9fH0thiOEV4U5jr6U8vCkkQGlGS8s-tSOd5X-iCUVdRkMl09hkzkQgJjWbegbAQ1rN-D9el2pU-UNTtGQM6GpI89VL3KYyPaqB6zRRD6Mh-",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 547.0,
+     "lieferung": "Lieferzeit 6-11 Werktage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 547.0
+    },
+    {
+     "haendler": "Fahrradteile Shop",
+     "preis": 571.99,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAD9oTrICXpGRPQ21uSEvaocYTbckmZr02pKGoE5YGhPkQHjIMrSos5XgaRY-vXE1278JWNqP-uE9a7qzhNSt2uVZe9IDj_6IXMtySj9cIoDGiE3gFlvizRuASdTsyDVRLWafv-vl9tF1rIgEqTUBPlc79Ko2z4Ce8wZA0tUfTGoOTfboRRgz9YBbo7UnncAoYrjzkxrrXRTZXU-wpAsGKvpmT4C-5Ac_K0swPGM7NG9NH3rhbWmf9tZYpVZsMEh7Lu6QDyj39AXbUDnvSp5wNYaeQ5kLOOVLdCu_JW_sHmNCxSCGjjCD3q59Y6jT3xXNJyFoN0vBW1RoAcm8C8348-fcnLynCOEMQiuNdti2bB3JCgdHFdAIuqkxFRbNSwe0wQ",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 571.99,
+     "lieferung": "\",\"ppu_merchant\":null,\"delivery_time\":\"1-3 Werktage\",\"merchant_id\":7452,\"payment_badges\":[{\"img\":\"/b/payments/paypal.svg\",\"title\":\"PayPal\",\"key\":\"paypal\",\"w\":10,\"text\":\"PayPal\",\"h\":12},{\"h\":8,\"text\":\"VISA\",\"key\":\"visa\",\"w\":25,\"img\":\"/b/payments/visa.svg\",\"title\":\"VISA\"},{\"text\":\"MasterCard\",\"h\":10,\"img\":\"/b/payments/mastercard.svg\",\"title\":\"MasterCard\",\"w\":16,\"key\":\"mastercard\"}],\"promotion\":null,\"description_text\":\"Garmin 010-02695-01",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 571.99
+    }
+   ],
+   "guenstigster": 349.0,
+   "neuer_tiefstwert": false,
+   "melden": false
   }
  ],
- "stand": "2026-12-05T23:41:02+01:00"
+ "stand": "2026-12-06T16:33:17+01:00"
 }
