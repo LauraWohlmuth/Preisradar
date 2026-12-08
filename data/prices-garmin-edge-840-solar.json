@@ -3277,7 +3277,74 @@
    "guenstigster": 430.8,
    "neuer_tiefstwert": false,
    "melden": false
+  },
+  {
+   "zeit": "2026-12-08T07:25:38+01:00",
+   "quellen": [
+    {
+     "quelle": "geizhals.de: Garmin Edge 840 Solar",
+     "url": "https://geizhals.de/garmin-edge-840-solar-010-02695-21-a2928554.html",
+     "abgerufen_um": "2026-12-08T07:25:38+01:00",
+     "status": "geprüft",
+     "tiefstpreis": 430.8,
+     "angebote_anzahl": 6,
+     "grund": "3 lieferbar"
+    }
+   ],
+   "angebote": [
+    {
+     "haendler": "Bergzeit",
+     "preis": 430.8,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAADT0VBKgd8vqgIRolaTHtXnFQ_Z2og4vpCHSFks3oyLRfvenDF3PCAipPSGkqaNkZ7EjCYEujoP3GUQv3Apbc2L-FjwdYvagOg143PSHBZz9wMiRfWPenzjor5PU0jh7r8Z2dPgREjMetibg_228IMYCMX-MevPzFgh4ViosALmMn4ASLJg9YAia_Bwk8ojXky3JqyUTkFAdK1E45b52rF5G3ZFAl-MdKzvln4AmtfZeSBfTFlKgdlqeEtErgspw6sHOndBPMW40vBpYSw9wF0I",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 430.8,
+     "lieferung": "Lieferzeit 3-5 Tage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 430.8
+    },
+    {
+     "haendler": "Bergfreunde",
+     "preis": 449.96,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAABtNpqNUSbLjs3XoD-EbcdSXR1KCC7X6p-FWKJbfqQdSdgIuSkPO_jdwJiombMYeWNhmP-pAf5WztcoD4bp258UsbhsLbl3oKbqRfcLlNWS4eARX8M2Z9ktd-H3Y_zk27nwGLRMEAeZh5TuySZYVPlXUjcrhlb3_3_nEcuQgkX5z4Tv1yfQIrUX8Rn1fxkX3g3X-s9cwdTk_nKXBZp03zJTvM9Yg5Iat2R4uYl0inb7DZCB8uNB_AbJCL5WHNhrqvckx0803zLqk0e4JCOt-0BY_9k_4KReqqkIqecMuBK5q4RUkx1QvW6_iaUNfcy8xo-ufvi2Qdy38spAPrpu7Cys",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 449.96,
+     "lieferung": "2 - 4 Werktage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 449.96
+    },
+    {
+     "haendler": "TTW Offroad",
+     "preis": 665.3,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAIOKoiZ75O_vnMcb9LNP-15MQ8RuIbjySy65Z6UoTaZg1Nxy1iX5YSQ02n9h01nSQT_ErQiQpCu7M_4zCrPchbeRiW-BeuQaQOS4daw6I5BJTR4HgseMRPUlmafgiFDVFY-vmZhe43-qN7Zsx7K3M7WURfEHuYzLbdRYdaP0oy2O",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 665.3,
+     "lieferung": "\",\"promotion\":null,\"merchant_name\":\"Bergfreunde\",\"raw_price\":449.96,\"merchant_stars\":{\"rating_url\":\"https://geizhals.de/merchants/bergfreunde-de#ratings\",\"rating\":{\"stars_max\":5,\"stars\":3.8,\"show_info\":1,\"out_of\":\"von\",\"percent_int\":76,\"amount\":16,\"show_units\":1},\"rate_url\":\"https://geizhals.de/merchants/bergfreunde-de#rate\",\"no_user_interaction\":null},\"merchant_link_data\":{\"product_price\":449.96,\"has_analytics\":1,\"url\":\"https://geizhals.de/redir/BAAAABtNpqNUSbLjs3XoD-EbcdSXR1KCC7X6p-FWKJbfqQdSdgIuSkPO_jdwJiombMYeWNhmP-pAf5WztcoD4bp258UsbhsLbl3oKbqRfcLlNWS4eARX8M2Z9ktd-H3Y_zk27nwGLRMEAeZh5TuySZYVPlXUjcrhlb3_3_nEcuQgkX5z4Tv1yfQIrUX8Rn1fxkX3g3X-s9cwdTk_nKXBZp03zJTvM9Yg5Iat2R4uYl0inb7DZCB8uNB_AbJCL5WHNhrqvckx0803zLqk0e4JCOt-0BY_9k_4KReqqkIqecMuBK5q4RUkx1QvW6_iaUNfcy8xo-ufvi2Qdy38spAPrpu7Cys\",\"name\":\"Bergfreunde\",\"logo\":{\"h\":32,\"src\":\"https://gzhls.at/b/logos/8271.png\",\"w\":90},\"flag\":\"de\",\"tracking_merchant\":\"Bergfreunde\",\"track_base\":\"/outshop\",\"loc\":\"de\"},\"payment_badges\":[{\"img\":\"/b/payments/paypal.svg\",\"h\":12,\"w\":10,\"key\":\"paypal\",\"title\":\"PayPal\",\"text\":\"PayPal\"},{\"w\":25,\"key\":\"visa\",\"title\":\"VISA\",\"text\":\"VISA\",\"img\":\"/b/payments/visa.svg\",\"h\":8},{\"h\":10,\"img\":\"/b/payments/mastercard.svg\",\"text\":\"MasterCard\",\"title\":\"MasterCard\",\"w\":16,\"key\":\"mastercard\"}],\"ppu\":null,\"merchant_info_agb\":\"https://geizhals.de/redir/BAAAAJEERykYetp-keTxlzbKTOJsaIk-IHIWklTKHxlBAWGAygmnCrBjH1MWtPl10_ArjHLNpWVgIrWDufTNg9ffEENXGvxj47A1r1ONxwqzjb-hfNJhAZMEvVAwfzzj7Vmekuvtai0RvU62x7cC7o9A2TfZrwi67zenWC4FsH_jjJdjpMYRsO0RrlIWiaWq7Z_OmmQgfLjQfwGyQi-VhzYa6r2PZRiRC1LNg4dYgA4pQPMbNqYo0jbKx2TT6Sa8XZZQrC7NDodQacgPrkkgwlr-5VM\",\"more\":0,\"langtext\":null,\"merchant_id\":8271,\"delivery_time\":\"2 - 4 Werktage\",\"multi_id\":8271,\"merchant_info_link\":\"https://geizhals.de/merchants/bergfreunde-de\",\"ppu_merchant\":null,\"merchant_free_shipping\":1,\"industry_coop_badges_el\":\"\",\"ampel\":1,\"award_badges_el\":null},{\"raw_price\":499.99,\"promotion\":null,\"merchant_name\":\"HaTro Commerce\",\"merchant_link_data\":{\"has_analytics\":1,\"product_price\":499.99,\"flag\":\"de\",\"url\":\"https://geizhals.de/redir/BAAAAJBDVJGNxUDRlfT1wCPbRqlheMqMdqvOrqXQpEcWWKD70FMoq3md0RTVnlju8ztl0IhZ4Pc1SmMVtT2EIZsOEX1hrTc8_-_jxThwt88LDDnsv_KtLMMnqGRbAQTeEWevl9RP6063IS01NLhiak-vw8xvVST8tV65CcQWDGV3Ajzh1fZgWlsP4x-FtB4a-Pn56JqtlGYktnSczgiQFSOzIyOpIVhRSiXVgymOCt9bBXd6C4sLJ0v96nWqQXD68nSyKZuJ1-9fF74s2gWUknNAUdg\",\"name\":\"HaTro Commerce\",\"logo\":{\"h\":32,\"src\":\"https://gzhls.at/b/logos/7413.png\",\"w\":90},\"track_base\":\"/outshop\",\"tracking_merchant\":\"HaTro Commerce\",\"loc\":\"de\"},\"merchant_stars\":{\"rate_url\":\"https://geizhals.de/merchants/a3bxv68ym1gyd0-am-de#rate\",\"rating\":{\"show_units\":1,\"amount\":0,\"show_info\":1},\"rating_url\":\"https://geizhals.de/merchants/a3bxv68ym1gyd0-am-de#ratings\",\"no_user_interaction\":null},\"payment_badges\":[{\"w\":25,\"key\":\"visa\",\"title\":\"VISA\",\"text\":\"VISA\",\"img\":\"/b/payments/visa.svg\",\"h\":8},{\"h\":10,\"img\":\"/b/payments/mastercard.svg\",\"text\":\"MasterCard\",\"w\":16,\"title\":\"MasterCard\",\"key\":\"mastercard\"}],\"price_list_time\":\"",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 665.3
+    }
+   ],
+   "guenstigster": 430.8,
+   "neuer_tiefstwert": false,
+   "melden": false
   }
  ],
- "stand": "2026-12-07T20:04:20+01:00"
+ "stand": "2026-12-08T07:25:38+01:00"
 }
