@@ -2,9 +2,9 @@
 
 *Wahoo KICKR CORE 2 Smart-Trainer (neu), mit oder ohne Zwift Click & Cog* · Zielpreis **375 €**
 
-**Stand 2026-12-08 20:28: günstigster geprüfter Preis 549,99 €** (+150 € zum Lauf davor), noch 174,99 € über dem Ziel
+**Stand 2026-12-09 05:43: günstigster geprüfter Preis 549,99 €** (0 € zum Lauf davor), noch 174,99 € über dem Ziel
 
-Tiefstwert 398,99 € · Höchstwert 549,99 € · 88 Läufe seit 2026-11-27
+Tiefstwert 398,99 € · Höchstwert 549,99 € · 89 Läufe seit 2026-11-27
 
 ## Angebote
 
@@ -26,6 +26,7 @@ Tiefstwert 398,99 € · Höchstwert 549,99 € · 88 Läufe seit 2026-11-27
 
 | Zeit | günstigster Preis |
 |---|---:|
+| 2026-12-09 05:43 | 549,99 € |
 | 2026-12-08 20:28 | 549,99 € |
 | 2026-12-08 07:25 | 399,99 € |
 | 2026-12-07 20:04 | 399,99 € |
@@ -37,6 +38,5 @@ Tiefstwert 398,99 € · Höchstwert 549,99 € · 88 Läufe seit 2026-11-27
 | 2026-12-04 16:51 | 399,99 € |
 | 2026-12-04 07:57 | 419,95 € |
 | 2026-12-03 09:56 | 419,95 € |
-| 2026-12-02 09:18 | 549,99 € |
 
 _Preise werden nie geschätzt: Was nicht lesbar war, steht als „nicht prüfbar“ da. Codes nur, wenn belegt und gültig; Cashback zählt nicht zum Preis. Vor dem Kauf im Shop prüfen._

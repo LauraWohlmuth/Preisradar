@@ -15652,7 +15652,30 @@
    "guenstigster": null,
    "neuer_tiefstwert": false,
    "melden": false
+  },
+  {
+   "zeit": "2026-12-09T05:43:28+01:00",
+   "quellen": [
+    {
+     "quelle": "geizhals.de",
+     "url": "https://geizhals.de/garmin-forerunner-570-42mm-slate-grey-aluminium-translucent-black-010-02970-00-a3493607.html",
+     "abgerufen_um": "2026-12-09T05:43:28+01:00",
+     "status": "nicht prüfbar",
+     "grund": "Seite nicht geladen: HTTP Error 429: Too Many Requests"
+    },
+    {
+     "quelle": "bike-components",
+     "url": "https://www.bike-components.de/de/Garmin/Forerunner-570-42-mm-Smartwatch-p216937/",
+     "abgerufen_um": "2026-12-09T05:43:28+01:00",
+     "status": "nicht prüfbar",
+     "grund": "Keine Preisdaten (schema.org) auf der Seite gefunden"
+    }
+   ],
+   "angebote": [],
+   "guenstigster": null,
+   "neuer_tiefstwert": false,
+   "melden": false
   }
  ],
- "stand": "2026-12-08T20:28:07+01:00"
+ "stand": "2026-12-09T05:43:28+01:00"
 }
