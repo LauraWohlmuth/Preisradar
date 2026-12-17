@@ -4337,7 +4337,106 @@
    "guenstigster": 430.8,
    "neuer_tiefstwert": false,
    "melden": false
+  },
+  {
+   "zeit": "2026-12-17T19:20:20+01:00",
+   "quellen": [
+    {
+     "quelle": "geizhals.de: Garmin Edge 840 Solar",
+     "url": "https://geizhals.de/garmin-edge-840-solar-010-02695-21-a2928554.html",
+     "abgerufen_um": "2026-12-17T19:20:20+01:00",
+     "status": "geprüft",
+     "tiefstpreis": 430.8,
+     "angebote_anzahl": 8,
+     "grund": "5 lieferbar"
+    }
+   ],
+   "angebote": [
+    {
+     "haendler": "Bergzeit",
+     "preis": 430.8,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAADT0VBKgd8vqgIRolaTHtXnFQ_Z2og4vpCHSFks3oyLRfvenDF3PCAipPSGkqaNkZ7EjCYEujoP3GUQv3Apbc2L-FjwdYvagOg143PSHBZz9wMiRfWPenzjor5PU0jh7r8Z2dPgREjMetibg_228IMYCMX-MevPzFgh4ViosALmMn4ASLJg9YAia_Bwk8ojXk-HUBGyFtyX_9aDcQ8VbZU5zGAxlNiUVBXnepa8AeK2aU6txTijxSP8XkDgBFj43sY-Gi6eXzKuWs8YUgdHLVi4",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 430.8,
+     "lieferung": "Lieferzeit 3-5 Tage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 430.8
+    },
+    {
+     "haendler": "bike-components",
+     "preis": 449.0,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAGtFf5J4bth4yEnGQLUaCEY17_cEKJt6trqS6SVtPYsU5KqOF_l0c8GCfqVaMv2ATnh5MSeHDm9qpSTmlBlyf0S45_lGT6SNVDwkUDxJFMHza2Xeh1pVC-jaPOap8UGIBVEFToPsH8lRHJJnKgxOfSRb9nmjglDKfopX8wk-hYzTyMC0By6mSwIQpWVBz3t9PlEt8llyYgpYv1uQfc_AL6XIqs4QMpbbefSZCoFcH9rZ-tTU1Udfd1pgtDz2htTCM9r3D3FC_2RdqwZLdh3QkgEEoIyz3D8WpcKGVGqiRAz9h_6nsQ2jbvdvPQ75LqL6y0x5zZUuTy8GTAieANRdUkuYbolEDJS0aFSb11Dn4LaYIWM1EJNsnhQnaLPxPtuRgW0-XoGbNBeOyAmJyFl_4HIIy9RzlCO5lf2tP5pxtoge9-A5QuqSwNMabFu8J57IRcyt84Y-viq8oYQALbP_zTk",
+     "versand": null,
+     "versand_bekannt": false,
+     "gesamtpreis": 449.0,
+     "lieferung": "sofort, lieferbar, Versand in 1-3 Werktagen",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 449.0
+    },
+    {
+     "haendler": "Bergfreunde",
+     "preis": 449.96,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAABtNpqNUSbLjs3XoD-EbcdSXR1KCC7X6p-FWKJbfqQdSdgIuSkPO_jdwJiombMYeWNhmP-pAf5WztcoD4bp258UsbhsLbl3oKbqRfcLlNWS4eARX8M2Z9ktd-H3Y_zk27nwGLRMEAeZh5TuySZYVPlXUjcrhlb3_3_nEcuQgkX5z4Tv1yfQIrUX8Rn1fxkX3g3X-s9cwdTk_nKXBZp03zJTvM9Yg5Iat2R4uYl0inb7DZCB8uNB_AbJCL5WHNhrqvafwkHRt1Aydv3EVrVjKX0M_9k_4KReqqkIqecMuBK5qliZ9mQFjuRN83TJ8WR1w-tlB3d7Ty4JgNd9vF5c4aOs",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 449.96,
+     "lieferung": "2 - 3 Werktage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 449.96
+    },
+    {
+     "haendler": "WallUniverse",
+     "preis": 499.99,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAM0auSk-zG59LlzFyuHybRocVwv62TRgFRcBlUFqXq-02Ztuj3A8RXZQ7wNCOqmfPtin8hkfsae6-EWg9llPB56geZ1OmAg1Vrjd-YxsMXI5JYCbebfljmKw9mc5NMJBxbutBLo_MIIu1X80bZmmb443N1gL0IF5aNI73pkM58aM4BeRm66qgFsyn9zPtTnuxqkhWFFKJdWDKY4K31sFd3oVSqOuMYYENef4__-9ry_xq7KzoNzj9l6EFCdlDcztsg",
+     "versand": null,
+     "versand_bekannt": false,
+     "gesamtpreis": 499.99,
+     "lieferung": "2-3 Werktage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 499.99
+    },
+    {
+     "haendler": "TTW Offroad",
+     "preis": 665.3,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAIOKoiZ75O_vnMcb9LNP-15MQ8RuIbjySy65Z6UoTaZg1Nxy1iX5YSQ02n9h01nSQT_ErQiQpCu7M_4zCrPchbc7CSog1juPXm9_j8w_hGlhTR4HgseMRPUlmafgiFDVFRktvCdu4pTrepLTMYFJsb6ucTd_6uiPcn4w5DNPcrmv",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 665.3,
+     "lieferung": "Edge 840 Solar GPS …\",\"more\":0,\"raw_price\":449.0,\"price_el\":\"\\u003cspan class=\\\"gh_price\\\"\\u003e€ 449,00\\u003c/span\\u003e\",\"langtext\":null,\"payment_badges\":[{\"text\":\"PayPal\",\"h\":12,\"w\":10,\"img\":\"/b/payments/paypal.svg\",\"title\":\"PayPal\",\"key\":\"paypal\"},{\"text\":\"VISA\",\"h\":8,\"w\":25,\"img\":\"/b/payments/visa.svg\",\"title\":\"VISA\",\"key\":\"visa\"},{\"text\":\"MasterCard\",\"title\":\"MasterCard\",\"key\":\"mastercard\",\"h\":10,\"w\":16,\"img\":\"/b/payments/mastercard.svg\"},{\"w\":22,\"h\":12,\"img\":\"/b/payments/klarna-logo.svg\",\"key\":\"sofortueberweisung\",\"title\":\"Klarna\",\"text\":\"Klarna\"},{\"key\":\"apple_pay\",\"title\":\"Apple Pay\",\"img\":\"/b/payments/apple-pay.svg\",\"w\":19,\"h\":12,\"text\":\"Apple Pay\"},{\"text\":\"Amazon Payments\",\"title\":\"Amazon Payments\",\"key\":\"amazon_pay\",\"img\":\"/b/payments/amazon-pay.svg\",\"w\":19,\"h\":12}],\"multi_id\":707505,\"ampel\":0,\"ppu\":null,\"merchant_id\":707505,\"merchant_name\":\"bike-components\",\"ppu_merchant\":null,\"merchant_link_data\":{\"url\":\"https://geizhals.de/redir/BAAAAGtFf5J4bth4yEnGQLUaCEY17_cEKJt6trqS6SVtPYsU5KqOF_l0c8GCfqVaMv2ATnh5MSeHDm9qpSTmlBlyf0S45_lGT6SNVDwkUDxJFMHza2Xeh1pVC-jaPOap8UGIBVEFToPsH8lRHJJnKgxOfSRb9nmjglDKfopX8wk-hYzTyMC0By6mSwIQpWVBz3t9PlEt8llyYgpYv1uQfc_AL6XIqs4QMpbbefSZCoFcH9rZ-tTU1Udfd1pgtDz2htTCM9r3D3FC_2RdqwZLdh3QkgEEoIyz3D8WpcKGVGqiRAz9h_6nsQ2jbvdvPQ75LqL6y0x5zZUuTy8GTAieANRdUkuYbolEDJS0aFSb11Dn4LaYIWM1EJNsnhQnaLPxPtuRgW0-XoGbNBeOyAmJyFl_4HIIy9RzlCO5lf2tP5pxtoge9-A5QuqSwNMabFu8J57IRcyt84Y-viq8oYQALbP_zTk\",\"flag\":\"de\",\"name\":\"bike-components\",\"track_base\":\"/outshop\",\"logo\":{\"src\":\"https://gzhls.at/b/logos/707505.png\",\"w\":90,\"h\":32},\"product_price\":449,\"has_analytics\":1,\"loc\":\"de\",\"tracking_merchant\":\"bike-components\"},\"price_list_time\":\"\\u003ctime datetime=\\\"2026-12-17T18:40:13+0100\\\" title=\\\"Datumsformat: Tag.Monat.Jahr\\\"\\u003e17.12.2026, 18:40:13\\u003c/time\\u003e\",\"merchant_info_link\":\"https://geizhals.de/merchants/bikecomponents-de\",\"industry_coop_badges_el\":\"\",\"promotion\":null,\"delivery_time\":\"sofort, lieferbar, Versand in 1-3 Werktagen\",\"description_text\":\"Garmin 010-02695-21\\u003cbr\\u003eGarmin",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 665.3
+    }
+   ],
+   "guenstigster": 430.8,
+   "neuer_tiefstwert": false,
+   "melden": false
   }
  ],
- "stand": "2026-12-17T13:51:03+01:00"
+ "stand": "2026-12-17T19:20:20+01:00"
 }
