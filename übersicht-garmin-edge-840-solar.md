@@ -2,20 +2,31 @@
 
 *Garmin Edge 840 Solar Fahrradcomputer, neu* · Zielpreis **0 €**
 
-**Stand 2026-12-18 13:31:** Keine Quelle konnte geprüft werden. Details unten.
+**Stand 2026-12-18 19:03: günstigster geprüfter Preis 430,80 €** (0 € zum Lauf davor), noch 430,80 € über dem Ziel
 
-Tiefstwert 349,99 € · Höchstwert 430,80 € · 89 Läufe seit 2026-11-27
+Tiefstwert 349,99 € · Höchstwert 430,80 € · 90 Läufe seit 2026-11-27
+
+## Angebote
+
+| Händler | Mit Code | Preis | Versand | Code | Cashback (später) |
+|---|---:|---:|---:|---|---|
+| [Bergzeit](https://geizhals.de/redir/BAAAADT0VBKgd8vqgIRolaTHtXnFQ_Z2og4vpCHSFks3oyLRfvenDF3PCAipPSGkqaNkZ7EjCYEujoP3GUQv3Apbc2L-FjwdYvagOg143PSHBZz9wMiRfWPenzjor5PU0jh7r8Z2dPgREjMetibg_228IMYCMX-MevPzFgh4ViosALmMn4ASLJg9YAia_Bwk8ojXkxBd8qh2VVKCSTmLdFCMkWZzGAxlNiUVBXnepa8AeK2a_AykVFDDdYbG6cLnfcIw1M2MDrJUoUyf4j7tnSErtkU) | **430,80 €** | 430,80 € | 0 € | – | – |
+| [bike-components](https://geizhals.de/redir/BAAAAGtFf5J4bth4yEnGQLUaCEY17_cEKJt6trqS6SVtPYsU5KqOF_l0c8GCfqVaMv2ATnh5MSeHDm9qpSTmlBlyf0S45_lGT6SNVDwkUDxJFMHza2Xeh1pVC-jaPOap8UGIBVEFToPsH8lRHJJnKgxOfSRb9nmjglDKfopX8wk-hYzTyMC0By6mSwIQpWVBz3t9PlEt8llyYgpYv1uQfc_AL6XIqs4QMpbbefSZCoFcH9rZ-tTU1Udfd1pgtDz2htTCM9r3D3FC_2RdqwZLdh3QkgEEoIyz3D8WpcKGVGqiRAz9h_6nsQ2jbvdvPQ75LqL6y0x5zZUuTy8GTAieANRdUkuYbolEDJS0aFSb11Dn4LaYIWM1EJNsnhQnaLPxPtuRgW0-XoGbNBeOyAmJyFl_4HLnY0IU48OvRAkZK2BPg0wb9-A5QuqSwNMabFu8J57IRZ1MoAo2GB6m3L--QTzav7Y) | **449 €** | 449 € | unbekannt | – | – |
+| [Bergfreunde](https://geizhals.de/redir/BAAAABtNpqNUSbLjs3XoD-EbcdSXR1KCC7X6p-FWKJbfqQdSdgIuSkPO_jdwJiombMYeWNhmP-pAf5WztcoD4bp258UsbhsLbl3oKbqRfcLlNWS4eARX8M2Z9ktd-H3Y_zk27nwGLRMEAeZh5TuySZYVPlXUjcrhlb3_3_nEcuQgkX5z4Tv1yfQIrUX8Rn1fxkX3g3X-s9cwdTk_nKXBZp03zJTvM9Yg5Iat2R4uYl0inb7DZCB8uNB_AbJCL5WHNhrqvY0CvN4P_SoDFyQ0OEy2X90_9k_4KReqqkIqecMuBK5qvhiJfG4xp-W7aektnAyhUHqoBcgbAwAeuuO5_7WvEvM) | **449,96 €** | 449,96 € | 0 € | – | – |
+| [WallUniverse](https://geizhals.de/redir/BAAAAM0auSk-zG59LlzFyuHybRocVwv62TRgFRcBlUFqXq-02Ztuj3A8RXZQ7wNCOqmfPtin8hkfsae6-EWg9llPB56geZ1OmAg1Vrjd-YxsMXI5JYCbebfljmKw9mc5NMJBxbutBLo_MIIu1X80bZmmb443N1gL0IF5aNI73pkM58aM3SATQShWW4cvQMOZLYEZkKkhWFFKJdWDKY4K31sFd3pA6dHsv68HtfjSsYFXO-YlKmOZtS6KLc743MdsP2ffDQ) | **499,99 €** | 499,99 € | unbekannt | – | – |
+| [TTW Offroad](https://geizhals.de/redir/BAAAAIOKoiZ75O_vnMcb9LNP-15MQ8RuIbjySy65Z6UoTaZg1Nxy1iX5YSQ02n9h01nSQT_ErQiQpCu7M_4zCrPchbeFjd3DAjgRTJW-0G8jkcDeTR4HgseMRPUlmafgiFDVFYd6BOXNe4KvpZPGFqUc7g1Yb65vG5bFdoWJpbqNp5dN) | **665,30 €** | 665,30 € | 0 € | – | – |
 
 ## Quellen
 
 | Quelle | ab | Status | Hinweis |
 |---|---:|---|---|
-| [geizhals.de: Garmin Edge 840 Solar](https://geizhals.de/garmin-edge-840-solar-010-02695-21-a2928554.html) | – | ❌ nicht prüfbar | Seite nicht geladen: HTTP Error 429: Too Many Requests |
+| [geizhals.de: Garmin Edge 840 Solar](https://geizhals.de/garmin-edge-840-solar-010-02695-21-a2928554.html) | 430,80 € | ✅ geprüft | 5 lieferbar |
 
 ## Verlauf
 
 | Zeit | günstigster Preis |
 |---|---:|
+| 2026-12-18 19:03 | 430,80 € |
 | 2026-12-18 13:31 | – |
 | 2026-12-17 23:44 | 430,80 € |
 | 2026-12-17 19:20 | 430,80 € |
@@ -27,6 +38,5 @@ Tiefstwert 349,99 € · Höchstwert 430,80 € · 89 Läufe seit 2026-11-27
 | 2026-12-14 02:47 | 430,80 € |
 | 2026-12-13 10:35 | 430,80 € |
 | 2026-12-12 22:58 | 430,80 € |
-| 2026-12-12 00:17 | 430,80 € |
 
 _Preise werden nie geschätzt: Was nicht lesbar war, steht als „nicht prüfbar“ da. Codes nur, wenn belegt und gültig; Cashback zählt nicht zum Preis. Vor dem Kauf im Shop prüfen._
