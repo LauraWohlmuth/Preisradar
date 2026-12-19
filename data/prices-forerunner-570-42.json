@@ -16322,7 +16322,197 @@
    "guenstigster": 419.0,
    "neuer_tiefstwert": false,
    "melden": false
+  },
+  {
+   "zeit": "2026-12-19T12:53:37+01:00",
+   "quellen": [
+    {
+     "quelle": "geizhals.de: Forerunner 570 42 mm Cloud Blue",
+     "url": "https://geizhals.de/garmin-forerunner-570-42mm-cloud-blue-aluminium-translucent-whitestone-cloud-blue-010-02970-01-a3493611.html",
+     "abgerufen_um": "2026-12-19T12:53:37+01:00",
+     "status": "geprüft",
+     "tiefstpreis": 419.0,
+     "angebote_anzahl": 13,
+     "grund": "9 lieferbar"
+    },
+    {
+     "quelle": "bike-components",
+     "url": "https://www.bike-components.de/de/Garmin/Forerunner-570-42-mm-Smartwatch-p216937/",
+     "abgerufen_um": "2026-12-19T12:53:37+01:00",
+     "status": "nicht prüfbar",
+     "grund": "Seite nicht geladen: HTTP Error 403: Forbidden"
+    },
+    {
+     "quelle": "r2-bike",
+     "url": "https://r2-bike.com/GARMIN-Forerunner-570-GPS-Lauf-und-Triathlon-Smartwatch-42-mm-Steinweiss-Cloud-Blue",
+     "abgerufen_um": "2026-12-19T12:53:37+01:00",
+     "status": "nicht prüfbar",
+     "grund": "Seite nicht geladen: HTTP Error 403: Forbidden"
+    },
+    {
+     "quelle": "Bike24",
+     "url": "https://www.bike24.de/p1936960.html",
+     "abgerufen_um": "2026-12-19T12:53:37+01:00",
+     "status": "nicht prüfbar",
+     "grund": "Seite nicht geladen: HTTP Error 403: Forbidden"
+    },
+    {
+     "quelle": "mydealz.de",
+     "url": "https://www.mydealz.de/search?q=forerunner+570",
+     "abgerufen_um": "2026-12-19T12:53:37+01:00",
+     "status": "geprüft",
+     "grund": "0 aktive Deals zur Variante",
+     "deals": []
+    }
+   ],
+   "angebote": [
+    {
+     "haendler": "TCC-Sport",
+     "preis": 419.0,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAGjqpY1WmNFLBUznN2euxrTk19pWJlBMHfIGHODh3VRcsxTscdFwKGnVMA-sZMncgyzrFs3OPcDCl8ijzNS6dUJ29zN3GoHUOvpxQb7XkazLIXAj7Rzr_lOlJlku8BJc9UqXBqOBD5dQQJFdnFhQOK6i27zIg2R0cm3-B9Q6b3hZbdKVMOlw0UX7B3qPz3ap3LuIMUQO42k4jICz-NuAsrN4oz8Whejm9VXFzrMXYRwoZte4z_u9cMzDMSwm1bgUSP7lLJ7K_iSKXiTAM_wuKqoa3yCKrKMOxAgzh1FJI-BK4s2x7UIjaAg-IjZTSYX4Ww",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 419.0,
+     "lieferung": "Lieferzeit 1-4 Werktage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 419.0
+    },
+    {
+     "haendler": "Joybuy",
+     "preis": 424.0,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAG9TD8OV4g2CSchn_XP28xLMpQSGVZ3ycyU00uYMNdpsUnnt4LAukvj3HRX2QOOrWWUdbT6xxv5I2Ic5G8d4Z4Ripotab-oogPgJzS63Uyee-51g5WoXQJGlHL1m5MK7PfNGFU0wlVo8QVyw50SpaXaN0ksnfjGR7yrwzlVfYSxb0wcnfNunTmZnmHZ7H7C5FPmHJ1084QfGQZEjHA8Qbrp-ASeyB3bAUMvk6V36vvtJKV-Xzsuv4gQg6ji2aOcVGiMwcF0jlvG-xzJWfCZ0oLDotTS0c2y55TKHr2CmG2AKkGQLxicwCR-tqZoCDu_qaU7B6bn1WWTRqjnceCnCAnMjrLT0r0k0gwa7rZaPalH2UAooOMHELQULJRtzBe6wsQ",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 424.0,
+     "lieferung": "Lieferzeit 1-2 Werktage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 424.0
+    },
+    {
+     "haendler": "Bergzeit",
+     "preis": 443.3,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAEIWE5DF1uqXlrtSmt2t5W2F1R9Ny1vRp0BPjNpfSUrk8oHC4_nW29FhbaKcsFnLVwCYEP8nwHUp8vPJkkC8qEDVZZIg_TFBc-pB8-2h6ytt6rWqezBLpx59nkAWNsLXmOXiZWFeXi1J2GuH7dzq91cjjRynzMRen8Mj2YnRmNL2zuCFIzP3Wjoy4GtyETwssPFiRiUwpY9pXbvMLERIUv9aL7Z4W0KSZtQMyJqnZQUfRvWxK20oQrBJy4R52v7lZ-jkKOy25icSsjUxjfIhagY",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 443.3,
+     "lieferung": "Lieferzeit 3-5 Tage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 443.3
+    },
+    {
+     "haendler": "galaxus",
+     "preis": 465.47,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAIA7YiA7bbAGDLHQm83RcmZFnTgwMn5qDdytpx8dukbAWOuHUqLXRMMm9eXzjVy-dU3oERGNcv5c5CAlpU9MPAA0Z5EPn_gWmsqkCj0uQDZUq2B2gqMakWholSC1R9qo_mIU6DHQJnTPlVa7umWj4592m8nmxNC22Z7CU-Vh7oT4mTyvj8s8-yYPsgtqIcKSQFeVSMIVjJpW8GOWoVr5pv4rLwHO28xaCB1Q40XT2MoH2OckCsGQbKnWqImdUVWm5Y6wYgOSnjdDKbFMUkLJki9oVSPIHRElBBOxiiRKOqg7-82byGEj4g2iF7T1dUR3LNmYjV1vGpmb6-nJe3wiY1hvV9spY_MZDOGK_82tC2AX",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 465.47,
+     "lieferung": "11-27 Werktage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 465.47
+    },
+    {
+     "haendler": "Running Point",
+     "preis": 477.95,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAChttDisEv2Pt2d33GwMSzVMQ8RuIbjySy65Z6UoTaZgzqZ6bHTCAtwYX-w633GKaiTrPvCZrS8pUPPMAtFNrut4SLNHum9ISXOLpj8WY8hW6_2dMe8M4PQDBdGbWSeekezgQUqpiuc0SBLUwS6UtITyzDcerQPX7h7mfwRGZjI-",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 477.95,
+     "lieferung": "2-3 Werktage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 477.95
+    },
+    {
+     "haendler": "Bergfreunde",
+     "preis": 478.46,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAAsAv3eRojM9YxKiCbcr27011lutW_0ik-VeDd1XuD9SvFmwRmz8H8UQ0dhpjOIhRLRynuc40XzOJ683v72_jJtUCqVeeoGKP5Q8LoQK8BRRCdlU9eZFBGmX5YEJFKlzgxzRana90aHow6vxbctVnMDl8V3Tg7xBi8f0T1aLKAWNT1w4cY13iktNXiBKhhMS8BtruVDqP86URhSxtRuxU8eLHyQdFMJspkoSRTUh1vdOhLxkC2B9NbxZ78kBUwfTOMo7J6Qz-1sjUQKGfvxRBxQgRb4Y_0yoXYBKNIRzUEn1jPx845zOuMKtjnMAwIY8T6dTMN7M8r6GX9g275aKtAg",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 478.46,
+     "lieferung": "2 - 3 Werktage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 478.46
+    },
+    {
+     "haendler": "camp4.de",
+     "preis": 499.99,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAADVjihqinxazZ6mnzEkOCdkHBzsFgWL2TtJ0V-V5jBlCDBpRL9kylDoB3T_-IyeOrfRT65IuUPNcxVFd_q4bo4lkNurW0P27F0sWcb-GKwKvtK37k5A8tVDkzM-Ru3xp8P7lLJ7K_iSKXiTAM_wuKqrBlGFlelfdcKpINJTjoJGm4s2x7UIjaAg-IjZTSYX4Ww",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 499.99,
+     "lieferung": "Auf Lager, Lieferzeit 2-3 Werktage oder sofort in Berlin abholen",
+     "verfuegbar": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 499.99
+    },
+    {
+     "haendler": "Runnershub",
+     "preis": 499.99,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAIOKoiZ75O_vnMcb9LNP-15MQ8RuIbjySy65Z6UoTaZg20TNnsxLENesaRwWjqlxycp_T4A2S9qhyIHKEq2okyAkn8l-LQWLpeGJGHaFX58ez18uRnu-vNE80T9-dqQlACTuUxC9wOceY3AZ-5MRrU1vV9spY_MZDOGK_82tC2AX",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 499.99,
+     "lieferung": "1-2 Werktage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 499.99
+    },
+    {
+     "haendler": "machsport",
+     "preis": 549.99,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAEtiANuM68TfGBvhNY75WxgceSY_quYkMFdaWZougqC73p7qHrw4gttglf6uq4zlFvoecVf6Rbt6iGDcOGo-nOlePet3qaK93gB21wqQ-ZooH0c_vuB7E6Fnw4_DmXuS10kLetKQmpKdjKKkq2rjhX2AOopS4wlfgMCzaiB1uPQ4_1d1rqKzL_67jwrEltUvI_Gz_o3qkGnsEEpY_l1Tm1qn18uN_HaU1GaxTNmNzZv2",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 549.99,
+     "lieferung": "Auf Lager, 1-2 Werktage",
+     "verfuegbar": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 549.99
+    }
+   ],
+   "guenstigster": 419.0,
+   "neuer_tiefstwert": false,
+   "melden": false
   }
  ],
- "stand": "2026-12-19T02:11:35+01:00"
+ "stand": "2026-12-19T12:53:37+01:00"
 }
