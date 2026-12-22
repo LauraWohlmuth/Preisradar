@@ -2,9 +2,9 @@
 
 *Garmin Edge 540 Fahrradcomputer (010-02694-01), neu, ohne Solar und ohne Bundle* · Zielpreis **220 €**
 
-**Stand 2026-12-21 23:31:** Keine Quelle konnte geprüft werden. Details unten.
+**Stand 2026-12-22 14:52:** Keine Quelle konnte geprüft werden. Details unten.
 
-Tiefstwert 214 € · Höchstwert 280,98 € · 104 Läufe seit 2026-11-27
+Tiefstwert 214 € · Höchstwert 280,98 € · 105 Läufe seit 2026-11-27
 
 ## Quellen
 
@@ -17,6 +17,7 @@ Tiefstwert 214 € · Höchstwert 280,98 € · 104 Läufe seit 2026-11-27
 
 | Zeit | günstigster Preis |
 |---|---:|
+| 2026-12-22 14:52 | – |
 | 2026-12-21 23:31 | – |
 | 2026-12-21 15:56 | 280,98 € |
 | 2026-12-21 02:09 | 264,99 € |
@@ -28,6 +29,5 @@ Tiefstwert 214 € · Höchstwert 280,98 € · 104 Läufe seit 2026-11-27
 | 2026-12-19 17:55 | 264,99 € |
 | 2026-12-19 12:53 | 264,99 € |
 | 2026-12-19 02:11 | 264,99 € |
-| 2026-12-18 22:52 | 264,99 € |
 
 _Preise werden nie geschätzt: Was nicht lesbar war, steht als „nicht prüfbar“ da. Codes nur, wenn belegt und gültig; Cashback zählt nicht zum Preis. Vor dem Kauf im Shop prüfen._
