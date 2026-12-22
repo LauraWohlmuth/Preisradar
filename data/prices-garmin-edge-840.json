@@ -15998,7 +15998,210 @@
    "guenstigster": null,
    "neuer_tiefstwert": false,
    "melden": false
+  },
+  {
+   "zeit": "2026-12-22T21:21:49+01:00",
+   "quellen": [
+    {
+     "quelle": "geizhals.de: Garmin Edge 840",
+     "url": "https://geizhals.de/garmin-edge-840-010-02695-01-a2928592.html",
+     "abgerufen_um": "2026-12-22T21:21:49+01:00",
+     "status": "geprüft",
+     "tiefstpreis": 319.44,
+     "angebote_anzahl": 10,
+     "grund": "10 lieferbar"
+    },
+    {
+     "quelle": "mydealz.de",
+     "url": "https://www.mydealz.de/search?q=garmin+edge+840",
+     "abgerufen_um": "2026-12-22T21:21:49+01:00",
+     "status": "geprüft",
+     "grund": "1 aktive Deals zur Variante",
+     "deals": [
+      {
+       "titel": "Garmin Edge 840 Radcomputer Rad Navigation",
+       "haendler": null,
+       "preis": 349,
+       "vorher": 379,
+       "code": null,
+       "temperatur": 173.4,
+       "veroeffentlicht": "2026-10-22T16:31+02:00",
+       "url": "https://www.mydealz.de/share-deal/2857615"
+      }
+     ]
+    }
+   ],
+   "angebote": [
+    {
+     "haendler": "SportOkay.com Deutschland",
+     "preis": 319.44,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAOHGNgn-lZYpZ_LB4j8PhZ3NZ3QliajS845u3yEs1UpaJMEg7UDxJ5D2Cbo96lDuEa6Gm2FOuTtN1krAGXVL_OuwvItJs3BNPvVFS2b-e6XDVnhNeghQS2okBdp3W3KWZQOVsO6aJVRXNMDsaERhfkmxnYNaZR44fIilf_KNlMttAmZl7bWO8JgcEIY-6q4eeBkcOg9afi2DnMLTi5-2lSfr_dy3iaLooihyjFJT5rt_MOQKWkXcQZtIyp1XEjmFEruARISXcRYDIlk6_Fvi9PZM6F-8w2twNDpchgvTo-bw",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 319.44,
+     "lieferung": "Sofort lieferbar, Lieferzeit: Innerhalb 1 bis 3 Werktage",
+     "verfuegbar": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "gh_code": {
+      "code": "XMAS12",
+      "rabatt_eur": null,
+      "rabatt_prozent": null,
+      "gueltig_bis": null,
+      "beschreibung": "",
+      "quelle": "geizhals.de"
+     },
+     "preis_mit_code": 319.44
+    },
+    {
+     "haendler": "SportScheck",
+     "preis": 349.0,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAEDqfxovg-Xdl1qwgTCHvWALLm-je9OBQGOHZ0WaiMxCmpLLIViN_czzbfJMHU5W3yp9eAm0riVsYBAy3s3bMJH6UwWsTqXysrrbIf3HT-GxWQ6sLrE9Nej9-MjePXZUaTMe3_iD8_Hy8mz1yu17d2iddBVessMHd6Tibo4OrPvmN6fiRWfw2UPaTfG4JlVwPJ5xBXLlfKINtTApWGfY5pVri8taBV2Et8nAj3jZ--AIJQ__w66bKdo3R4-Ts5MIycwp1ahDGrGIwH3c0hPg4U1fp7JNtKP3DP7nIeHHRcsGDw3BbylI-ComVKP39LAqy1Zk15_kPJiSfOMu33G-WN70ZR3kbIQuOQCddkvVjRuCaCgxAEnDd5lJKKoxskuZ_A",
+     "versand": null,
+     "versand_bekannt": false,
+     "gesamtpreis": 349.0,
+     "lieferung": "1-3 Werktage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 349.0
+    },
+    {
+     "haendler": "bike-components",
+     "preis": 369.0,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAF7zF6dl6ohO5lnmptLkxFY17_cEKJt6trqS6SVtPYsUvYHbpTyYPVwvPx12N_p_73J9kVj6wLBqiqgFrsXLzLrvDCIsA_PivWYrVx9qS_WeP7P4YGwzxmLisYekvj714lmQNZ-mTYNBb5d13mj9FP-5M_wUiTq0GYDQSZ0Qq8eYZlU3hbfa2eiWPwJuXP6i1RqXAgkeU65tLvOFE4G8AafE4Zx1DdQ7Bq31dOLldHG_UJxwO7rvvcJnOijAOB_bbRh-NL6alNwtAPyNxTtz5N440SRfZZR5TFggC9FQAxcJkH_hOG_IyM6mR2dEfDStqKx6PQTZSWmurqi6H7gIdVqppUANS82KdmKsBLTEDF3cwVdQ86iOovW0WfapjFHZWndD8YX_4yTmpzbdD5Kk1gFDhxqo3znw30Bhu1RZZQA53TzUW0GFiYEiprfoHFBILPQXizkGoUvzTQH7KmhvoYA",
+     "versand": null,
+     "versand_bekannt": false,
+     "gesamtpreis": 369.0,
+     "lieferung": "sofort, lieferbar, Versand in 1-3 Werktagen",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 369.0
+    },
+    {
+     "haendler": "TechnikDirekt",
+     "preis": 369.0,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAANfDP1J7C1_RLO-4SZYGl_7KdHWJE0aRFzGp-BxGItW0k-rSK_vMwSbFBGchSFXaLa9J7Y1NcR05M9mijkr5voltDYJk-NYHazUHDiLBgje7MUJPW6OLq1H9iWIkEvFPjNufyHz2S5W8WWq-cyATKpqg8b31XjMxkf8H1Sd1Btg6n6C-5KdgHg_dBAPG5pIKUw",
+     "versand": null,
+     "versand_bekannt": false,
+     "gesamtpreis": 369.0,
+     "lieferung": "Auf Lager, Lieferung in 1-3 Werktagen",
+     "verfuegbar": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 369.0
+    },
+    {
+     "haendler": "galaxus",
+     "preis": 385.21,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAGi7wiIMJgrvl_He2EpRfFAIjIRwaqKpBIYaLxJq4cjx_2sUapKKwq4kfvFCb6gmHGFTyskrpFIysK4zNsz9LJgWr8FJVLOIygqsZmWjgo7tQWmHdPvvLtkt0WEE5G8h_vwoX2BPh3iGw1Hhy7Vy3AlMaUMEICiVslPafCgAj6_8ZqkXdVJh05zgHoLpg_xgKlfKpCDQt-pvKcwWHzY0o4JCuaX-LT6ru4W6Sy3c8jv3ggkScUtcMJZEa-IsmIEs562kTk14ZndIu4qzDP77UIiaytn5F2qp9pXSeQkZ6b9RDjN2CfOiq5CME1OB2aBbEg",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 385.21,
+     "lieferung": "Auf Lager, 1-2 Werktage",
+     "verfuegbar": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 385.21
+    },
+    {
+     "haendler": "Bergzeit",
+     "preis": 388.2,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAF52IPSO9D2P3yd-iV82UkrFQ_Z2og4vpCHSFks3oyLR8k_RVTdHRl60-bioY3v_ECr244nXV14vR6Gzrklr2upMXARNe-osHYqtcivm08EYH6Obk7unDlrviYXdUG6kceV2iTyt3VT_Pt-RPiLafgafVBJ30YgqtEal7mAJjQSU0sSkrMUTYjKVlQLiOEElLm8qSMWZDM4IVoOZmujDHl1adlxRgsnsMJLatdbw4oo1MJB_9655cyg-Xi6B7w0i54b4hTFGqF0A-752K3KfRPA",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 388.2,
+     "lieferung": "Lieferzeit 3-5 Tage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 388.2
+    },
+    {
+     "haendler": "barax",
+     "preis": 398.53,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAD5-XnBOl4dRmBzC-QdktyEazYsJsmSHOnMxYm5AJhIxAOSmTm36q2mOoc14XxpOOUL5RmXXbnWSc3fYOUQgucGQTWC3bLlfQz0byKA0dpEm_H973jWKIDuYNeEXbXKqJqXHyFK275i0qjD3yC-GHHU",
+     "versand": null,
+     "versand_bekannt": false,
+     "gesamtpreis": 398.53,
+     "lieferung": "Ab Lager lieferbar - Lieferzeit 1-3 Werktage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 398.53
+    },
+    {
+     "haendler": "DigitalEmporium",
+     "preis": 399.9,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAM0auSk-zG59LlzFyuHybRrlWUvcowXcrxXWYjKZgHBuK_ngR7Zs8K_vwdzUTuuY2din8hkfsae6-EWg9llPB56geZ1OmAg1Vrjd-YxsMXI5JYCbebfljmKw9mc5NMJBxbutBLo_MIIu1X80bZmmb46B5Y_q24lqeHH1C_LgqCawIDjUDUJhocsX9sp7T3NhprSmrAKJhwSMvHzU3K6rw0eXUd1A0JnEBk3cL_5gHM0Yn6C-5KdgHg_dBAPG5pIKUw",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 399.9,
+     "lieferung": "1-2 Werktage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 399.9
+    },
+    {
+     "haendler": "mediareichgmbh",
+     "preis": 417.92,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAABMVxCMR9yPbsDFkFUHFUg2eGeenpkguE6JyLJnuKylW9B8cBwYf9-cS_xHj0T9W2jhFHHRusk4rbj1YFXyHTt_SHZG3O3GvytIfiX9ctToY9kZR4HmqO0ZZFmReTHurTzJRG3IR1hjrH-2D9gLLt3Z07Gg0IhZLyKiRa4avqGib_Z--jhfoCD4gCUG0nRNAfKDja8Ucy8MObtQCDNfci_FAHc3VAFVqvvlqyoJmnKIv2UHd3tPLgmA1328Xlzho6w",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 417.92,
+     "lieferung": "Lieferzeit 4-8 Werktage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 417.92
+    },
+    {
+     "haendler": "TTW Offroad",
+     "preis": 571.34,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAIOKoiZ75O_vnMcb9LNP-15MQ8RuIbjySy65Z6UoTaZgdzmzddj6aJ1yeM1QCWG9lD_ErQiQpCu7M_4zCrPchbf6_l-utRDAlo86S2Uzm-rBQ4caqN858N9AYbtUWWUAOWbPe6jiqX5cf-4w_lPlkNn0F4s5BqFL800B-ypob6GA",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 571.34,
+     "lieferung": "import ratings from 'ghpak/ratings/ratings.ghp.js' ratings.init({ id: 2928592, variant: { id: 127973, name: 'Garmin Edge 840', url: 'garmin\\u002dedge\\u002d840\\u002dv127973.html', brand: 'Garmin', images: [{\"h\":821,\"w\":652,\"u\":\"https://gzhls.at/pix/e8/46/e84655223b5af524-l.webp\",\"c\":\"Garmin\",\"t\":\"jpg\",\"s\":0},{\"t\":\"jpg\",\"s\":1,\"h\":816,\"u\":\"https://gzhls.at/pix/93/67/9367a92f8ab758f2-l.webp\",\"w\":666,\"c\":\"Garmin\"},{\"t\":\"jpg\",\"s\":2,\"c\":\"Garmin\",\"u\":\"https://gzhls.at/pix/f0/a3/f0a37a62fe2d0d24-l.webp\",\"w\":542,\"h\":863},{\"t\":\"jpg\",\"s\":3,\"h\":810,\"c\":\"Garmin\",\"u\":\"https://gzhls.at/pix/f9/f9/f9f9140994d2a26a-l.webp\",\"w\":662},{\"h\":821,\"w\":652,\"u\":\"https://gzhls.at/pix/f4/1e/f41eacf371b353bd-l.webp\",\"c\":\"Garmin\",\"s\":4,\"t\":\"jpg\"},{\"h\":821,\"u\":\"https://gzhls.at/pix/6b/da/6bda2b0c716c8627-l.webp\",\"w\":650,\"c\":\"Garmin\",\"t\":\"jpg\",\"s\":5},{\"h\":821,\"u\":\"https://gzhls.at/pix/6d/f4/6df44774606f9de3-l.webp\",\"w\":650,\"c\":\"Garmin\",\"t\":\"jpg\",\"s\":6},{\"u\":\"https://gzhls.at/pix/af/a5/afa5ca17bcf0ba00-l.webp\",\"w\":540,\"c\":\"Garmin\",\"h\":863,\"t\":\"jpg\",\"s\":7},{\"t\":\"jpg\",\"s\":8,\"w\":338,\"u\":\"https://gzhls.at/pix/46/a2/46a293f03a6c9d1b-l.webp\",\"c\":\"Garmin\",\"h\":393}], highPrice: 571.34, lowPrice: 319.44, offerCount: 11, offers: [{\"ppu\":null,\"langtext\":\"Kostenlose Rücksendung: 60 Tage.\",\"multi_id\":207835,\"merchant_free_shipping\":1,\"merchant_link_data\":{\"flag\":\"de\",\"name\":\"SportOkay.com Deutschland\",\"logo\":{\"src\":\"https://gzhls.at/b/logos/207835.gif\",\"w\":90,\"h\":32},\"has_analytics\":1,\"track_base\":\"/outshop\",\"product_price\":319.44,\"tracking_merchant\":\"SportOkay.com Deutschland\",\"loc\":\"de\",\"url\":\"https://geizhals.de/redir/BAAAAOHGNgn-lZYpZ_LB4j8PhZ3NZ3QliajS845u3yEs1UpaJMEg7UDxJ5D2Cbo96lDuEa6Gm2FOuTtN1krAGXVL_OuwvItJs3BNPvVFS2b-e6XDVnhNeghQS2okBdp3W3KWZQOVsO6aJVRXNMDsaERhfkmxnYNaZR44fIilf_KNlMttAmZl7bWO8JgcEIY-6q4eeBkcOg9afi2DnMLTi5-2lSfr_dy3iaLooihyjFJT5rt_MOQKWkXcQZtIyp1XEjmFEruARISXcRYDIlk6_Fvi9PZM6F-8w2twNDpchgvTo-bw\"},\"merchant_link_extra_el\":\"Hinweis: Firmensitz in Österreich\",\"eid\":410842228279,\"merchant_info_agb\":\"https://geizhals.de/redir/BAAAAIq2zTRkxiNk75CwIkoq1OISXijh4hoFMJX_EgsSo5QAn3RDwwz6zkS_bLJsbREg1ASZ2CffeFXCJNJMJSRAemn1pmQrh60hULc73KHu3EW82SNKo5iq4vveczBGHzzJpkzoX7zDa3A0OlyGC9Oj5vA\",\"price_el\":\"\\u003cspan class=\\\"gh_price\\\"\\u003e€ 319,44\\u003c/span\\u003e\",\"description_text\":\"Garmin 010-02695-01\\u003cbr\\u003eGarmin Edge 840 Fahrradcomputer-Schwarz-One Size\",\"delivery_time\":\"Sofort lieferbar, Lieferzeit: Innerhalb 1 bis 3 Werktage\",\"merchant_info_link\":\"https://geizhals.de/merchants/sportokaycomdeutschlan-de\",\"payment_badges\":[{\"img\":\"/b/payments/paypal.svg\",\"text\":\"PayPal\",\"title\":\"PayPal\",\"w\":10,\"h\":12,\"key\":\"paypal\"},{\"text\":\"VISA\",\"img\":\"/b/payments/visa.svg\",\"title\":\"VISA\",\"h\":8,\"w\":25,\"key\":\"visa\"},{\"title\":\"MasterCard\",\"img\":\"/b/payments/mastercard.svg\",\"text\":\"MasterCard\",\"key\":\"mastercard\",\"h\":10,\"w\":16},{\"key\":\"google_pay\",\"h\":9,\"w\":22,\"title\":\"Google Pay\",\"text\":\"Google Pay\",\"img\":\"/b/payments/google-pay.svg\"},{\"w\":19,\"h\":12,\"key\":\"apple_pay\",\"text\":\"Apple Pay\",\"img\":\"/b/payments/apple-pay.svg\",\"title\":\"Apple Pay\"}],\"ppu_merchant\":null,\"industry_coop_badges_el\":\"\",\"raw_price\":319.44,\"merchant_stars\":{\"rating_url\":\"https://geizhals.de/merchants/sportokaycom-at#ratings\",\"rating\":{\"out_of\":\"von\",\"amount\":105,\"stars_max\":5,\"percent_int\":88,\"stars\":4.4,\"show_units\":1,\"show_info\":1},\"rate_url\":\"https://geizhals.de/merchants/sportokaycom-at#rate\",\"no_user_interaction\":null},\"ampel\":2,\"merchant_name\":\"SportOkay.com Deutschland\",\"merchant_id\":207835,\"availability_text_el\":\"Kreditkarte, PayPal\\u003cbr\\u003e\\u003cfont color=red\\u003e\\u003cb\\u003eGRATISVERSAND\\u003c/b\\u003e\\u003c/font\\u003e.\\u003cbr\\u003e\\u003cbr\\u003eLieferung in weitere Länder auf Anfrage.\\u003cbr\\u003e\",\"award_badges_el\":null,\"more\":0,\"promotion\":{\"end_time\":1798153140,\"coupon_auto\":1,\"condition_url_label\":null,\"clickcode\":\"sportokaycomdeutschlan-de\",\"type\":\"coupon\",\"_h\":\"Hinweis zu Gutscheinaktionen\",\"_b\":\"Gutscheinaktion\",\"title\":\"Preis gültig mit Rabattcode: \\u003cstrong\\u003eXMAS12\\u003c/strong\\u003e (-12% Rabatt ON TOP ausg.Voucher,Patagonia,Arcteryx,VAN-DEER,Bikes2027",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 571.34
+    }
+   ],
+   "guenstigster": 319.44,
+   "neuer_tiefstwert": false,
+   "melden": false
   }
  ],
- "stand": "2026-12-22T14:52:16+01:00"
+ "stand": "2026-12-22T21:21:49+01:00"
 }
