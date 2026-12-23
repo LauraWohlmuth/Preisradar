@@ -2,15 +2,15 @@
 
 *Garmin Edge 540 Solar Fahrradcomputer, neu* · Zielpreis **0 €**
 
-**Stand 2026-12-23 14:35: günstigster geprüfter Preis 585,97 €** (0 € zum Lauf davor), noch 585,97 € über dem Ziel
+**Stand 2026-12-23 20:53: günstigster geprüfter Preis 585,97 €** (0 € zum Lauf davor), noch 585,97 € über dem Ziel
 
-Tiefstwert 462 € · Höchstwert 585,97 € · 106 Läufe seit 2026-11-27
+Tiefstwert 462 € · Höchstwert 585,97 € · 107 Läufe seit 2026-11-27
 
 ## Angebote
 
 | Händler | Mit Code | Preis | Versand | Code | Cashback (später) |
 |---|---:|---:|---:|---|---|
-| [galaxus](https://geizhals.de/redir/BAAAAA5seWV4MaLUUWeHlVfethoIjIRwaqKpBIYaLxJq4cjxFYaD0in1u_qLXmYydMSt1ygL0EwqOJb2EzgnZAAmNoqjVJchwCSaXSOv-R8VfOLiT5wVOgmuxprGEWh3edk0b2ZDbhaxNZXqwoRxeZm79WomVGKMeDpOBbZU4wvCFZIveySMdxGhqtDXz--PWEXv6aGkSBfy0dl8w8T-G_zwm5p7jw_XuCRYtCFrVphDa0iE9IuqOB6LNnidM3xj1rGCGapK0yS-1UrwcR47iG3qTP2eQiEn-mf-u1sGKuoXN5j0P_S8yl1a5OL5LkFahELl6g) | **585,97 €** | 585,97 € | 0 € | – | – |
+| [galaxus](https://geizhals.de/redir/BAAAAA5seWV4MaLUUWeHlVfethoIjIRwaqKpBIYaLxJq4cjxFYaD0in1u_qLXmYydMSt1ygL0EwqOJb2EzgnZAAmNoqjVJchwCSaXSOv-R8VfOLiT5wVOgmuxprGEWh3edk0b2ZDbhaxNZXqwoRxeZm79WomVGKMeDpOBbZU4wvCFZIveySMdxGhqtDXz--PWEXv6aGkSBfy0dl8w8T-G_zwm5p7jw_XuCRYtCFrVphDa0iEv0htQ5amq6PmHKuzPg72dapK0yS-1UrwcR47iG3qTP1bC1CzGRkfojXt6r_9N1ZeNiMgpu3a_BLU7XmRaQRH-g) | **585,97 €** | 585,97 € | 0 € | – | – |
 
 ## Quellen
 
@@ -22,6 +22,7 @@ Tiefstwert 462 € · Höchstwert 585,97 € · 106 Läufe seit 2026-11-27
 
 | Zeit | günstigster Preis |
 |---|---:|
+| 2026-12-23 20:53 | 585,97 € |
 | 2026-12-23 14:35 | 585,97 € |
 | 2026-12-23 02:15 | – |
 | 2026-12-22 21:21 | 585,97 € |
@@ -33,6 +34,5 @@ Tiefstwert 462 € · Höchstwert 585,97 € · 106 Läufe seit 2026-11-27
 | 2026-12-20 18:12 | 585,97 € |
 | 2026-12-20 12:59 | 585,97 € |
 | 2026-12-20 00:50 | 585,97 € |
-| 2026-12-19 21:12 | 585,97 € |
 
 _Preise werden nie geschätzt: Was nicht lesbar war, steht als „nicht prüfbar“ da. Codes nur, wenn belegt und gültig; Cashback zählt nicht zum Preis. Vor dem Kauf im Shop prüfen._
