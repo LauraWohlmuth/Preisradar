@@ -17240,7 +17240,202 @@
    "guenstigster": 349.0,
    "neuer_tiefstwert": false,
    "melden": false
+  },
+  {
+   "zeit": "2026-12-25T14:32:59+01:00",
+   "quellen": [
+    {
+     "quelle": "geizhals.de: Garmin Edge 840",
+     "url": "https://geizhals.de/garmin-edge-840-010-02695-01-a2928592.html",
+     "abgerufen_um": "2026-12-25T14:32:59+01:00",
+     "status": "geprüft",
+     "tiefstpreis": 349.0,
+     "angebote_anzahl": 10,
+     "grund": "10 lieferbar"
+    },
+    {
+     "quelle": "mydealz.de",
+     "url": "https://www.mydealz.de/search?q=garmin+edge+840",
+     "abgerufen_um": "2026-12-25T14:32:59+01:00",
+     "status": "geprüft",
+     "grund": "1 aktive Deals zur Variante",
+     "deals": [
+      {
+       "titel": "Garmin Edge 840 Radcomputer Rad Navigation",
+       "haendler": null,
+       "preis": 349,
+       "vorher": 379,
+       "code": null,
+       "temperatur": 173.4,
+       "veroeffentlicht": "2026-10-22T16:31+02:00",
+       "url": "https://www.mydealz.de/share-deal/2857615"
+      }
+     ]
+    }
+   ],
+   "angebote": [
+    {
+     "haendler": "SportScheck",
+     "preis": 349.0,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAEDqfxovg-Xdl1qwgTCHvWALLm-je9OBQGOHZ0WaiMxCmpLLIViN_czzbfJMHU5W3yp9eAm0riVsYBAy3s3bMJH6UwWsTqXysrrbIf3HT-GxWQ6sLrE9Nej9-MjePXZUaTMe3_iD8_Hy8mz1yu17d2iddBVessMHd6Tibo4OrPvmN6fiRWfw2UPaTfG4JlVwPJ5xBXLlfKINtTApWGfY5pVri8taBV2Et8nAj3jZ--AIJQ__w66bKdo3R4-Ts5MIycwp1ahDGrGIwH3c0hPg4U1fp7JNtKP3DP7nIeHHRcsGz8sTHJm9TdDy7Lrv35LwQlZk15_kPJiSfOMu33G-WN6wIr3s_N1U0NmUT2e8H0NAIgm2uLbXZfqb7MP6zfMwwg",
+     "versand": null,
+     "versand_bekannt": false,
+     "gesamtpreis": 349.0,
+     "lieferung": "1-3 Werktage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 349.0
+    },
+    {
+     "haendler": "bike-components",
+     "preis": 369.0,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAF7zF6dl6ohO5lnmptLkxFY17_cEKJt6trqS6SVtPYsUvYHbpTyYPVwvPx12N_p_73J9kVj6wLBqiqgFrsXLzLrvDCIsA_PivWYrVx9qS_WeP7P4YGwzxmLisYekvj714lmQNZ-mTYNBb5d13mj9FP-5M_wUiTq0GYDQSZ0Qq8eYZlU3hbfa2eiWPwJuXP6i1RqXAgkeU65tLvOFE4G8AafE4Zx1DdQ7Bq31dOLldHG_UJxwO7rvvcJnOijAOB_bbRh-NL6alNwtAPyNxTtz5N440SRfZZR5TFggC9FQAxcJkH_hOG_IyM6mR2dEfDStqKx6PQTZSWmurqi6H7gIdVqppUANS82KdmKsBLTEDF3cwVdQ86iOovW0WfapjFHZWk6XDRC7fTNoBgqa3tiVddlDhxqo3znw30Bhu1RZZQA5oXIbWiv4C5O-_WcE7_qDD4wEe-Dg3YHqexkwrgwRou8",
+     "versand": null,
+     "versand_bekannt": false,
+     "gesamtpreis": 369.0,
+     "lieferung": "sofort, lieferbar, Versand in 1-3 Werktagen",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 369.0
+    },
+    {
+     "haendler": "TechnikDirekt",
+     "preis": 369.0,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAANfDP1J7C1_RLO-4SZYGl_7KdHWJE0aRFzGp-BxGItW0k-rSK_vMwSbFBGchSFXaLa9J7Y1NcR05M9mijkr5voltDYJk-NYHazUHDiLBgje70vq2B3KqU2BaB0e1eSWQ8tufyHz2S5W8WWq-cyATKpqbD_M4pdRbA4dQIH5np_Y7Op74eKTZnMZqmcy_FnInYA",
+     "versand": null,
+     "versand_bekannt": false,
+     "gesamtpreis": 369.0,
+     "lieferung": "Auf Lager, Lieferung in 1-3 Werktagen",
+     "verfuegbar": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 369.0
+    },
+    {
+     "haendler": "SportOkay.com Deutschland",
+     "preis": 379.99,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAOHGNgn-lZYpZ_LB4j8PhZ3NZ3QliajS845u3yEs1UpaJMEg7UDxJ5D2Cbo96lDuEa6Gm2FOuTtN1krAGXVL_OuwvItJs3BNPvVFS2b-e6XDVnhNeghQS2okBdp3W3KWZQOVsO6aJVRXNMDsaERhfkmxnYNaZR44fIilf_KNlMttAmZl7bWO8JgcEIY-6q4eeBkcOg9afi2DnMLTi5-2lSdNTYglZbVpLoJ5clxThCobjEdXBkJ3ZOuMQwPcCGLTOzzvctoz6fedapXZuhnKGBY",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 379.99,
+     "lieferung": "Sofort lieferbar, Lieferzeit: Innerhalb 1 bis 3 Werktage",
+     "verfuegbar": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 379.99
+    },
+    {
+     "haendler": "galaxus",
+     "preis": 385.21,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAGi7wiIMJgrvl_He2EpRfFAIjIRwaqKpBIYaLxJq4cjx_2sUapKKwq4kfvFCb6gmHGFTyskrpFIysK4zNsz9LJgWr8FJVLOIygqsZmWjgo7tQWmHdPvvLtkt0WEE5G8h_vwoX2BPh3iGw1Hhy7Vy3AlMaUMEICiVslPafCgAj6_8ZqkXdVJh05zgHoLpg_xgKlfKpCDQt-pvKcwWHzY0o4JCuaX-LT6ru4W6Sy3c8jv3jYKj9Pn__q3TKq0v3zi28K2kTk14ZndIu4qzDP77UIjcMIZwr1gXh2rf3hOi4JB1tytXpYzZLA_B1PT1tXZ7OQ",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 385.21,
+     "lieferung": "Auf Lager, 1-2 Werktage",
+     "verfuegbar": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 385.21
+    },
+    {
+     "haendler": "Bergzeit",
+     "preis": 387.95,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAF52IPSO9D2P3yd-iV82UkrFQ_Z2og4vpCHSFks3oyLR8k_RVTdHRl60-bioY3v_ECr244nXV14vR6Gzrklr2upMXARNe-osHYqtcivm08EYH6Obk7unDlrviYXdUG6kceV2iTyt3VT_Pt-RPiLafgafVBJ30YgqtEal7mAJjQSU0sSkrMUTYjKVlQLiOEElLipaJ_y6bTZXQO_QnW1I_zytN3r2JTKZzqp3BA-8nruJNnm4h65O2lREb2jp1DSsA7J6GDNBeKCvKER6B3OJq0E",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 387.95,
+     "lieferung": "Lieferzeit 3-5 Tage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 387.95
+    },
+    {
+     "haendler": "barax",
+     "preis": 398.53,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAD5-XnBOl4dRmBzC-QdktyEazYsJsmSHOnMxYm5AJhIxAOSmTm36q2mOoc14XxpOOVS_R03Qp465fR_qHrbJrgsBOjHpVEU1QfieYX5Q2p2pA_09jZWloigk-Sj_SGPHvB4gZWxLM2U7dfRv8q_6i0Q",
+     "versand": null,
+     "versand_bekannt": false,
+     "gesamtpreis": 398.53,
+     "lieferung": "Ab Lager lieferbar - Lieferzeit 1-3 Werktage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 398.53
+    },
+    {
+     "haendler": "DigitalEmporium",
+     "preis": 399.9,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAM0auSk-zG59LlzFyuHybRrlWUvcowXcrxXWYjKZgHBuK_ngR7Zs8K_vwdzUTuuY2din8hkfsae6-EWg9llPB56geZ1OmAg1Vrjd-YxsMXI5JYCbebfljmKw9mc5NMJBxbutBLo_MIIu1X80bZmmb46B5Y_q24lqeHH1C_LgqCawvQT_gLLOxx4mLBxDuYh93bSmrAKJhwSMvHzU3K6rw0df-0l2HfyTbvnK2TQQyuYDOp74eKTZnMZqmcy_FnInYA",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 399.9,
+     "lieferung": "1-2 Werktage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 399.9
+    },
+    {
+     "haendler": "mediareichgmbh",
+     "preis": 417.92,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAABMVxCMR9yPbsDFkFUHFUg2eGeenpkguE6JyLJnuKylW9B8cBwYf9-cS_xHj0T9W2jhFHHRusk4rbj1YFXyHTt_SHZG3O3GvytIfiX9ctToY9kZR4HmqO0ZZFmReTHurTzJRG3IR1hjrH-2D9gLLt3Z07Gg0IhZLyKiRa4avqGib1T2PrSKOfCSqqTsGxixO9qDja8Ucy8MObtQCDNfci_E873LaM-n3nWqV2boZyhgW",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 417.92,
+     "lieferung": "Lieferzeit 4-8 Werktage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 417.92
+    },
+    {
+     "haendler": "TTW Offroad",
+     "preis": 571.34,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAIOKoiZ75O_vnMcb9LNP-15MQ8RuIbjySy65Z6UoTaZgdzmzddj6aJ1yeM1QCWG9lD_ErQiQpCu7M_4zCrPchbeyozC19Khk-rb2v05wThpgQ4caqN858N9AYbtUWWUAOVMaXdaWVizu73c3L-2LF7SMBHvg4N2B6nsZMK4MEaLv",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 571.34,
+     "lieferung": "import ratings from 'ghpak/ratings/ratings.ghp.js' ratings.init({ id: 2928592, variant: { id: 127973, name: 'Garmin Edge 840', url: 'garmin\\u002dedge\\u002d840\\u002dv127973.html', brand: 'Garmin', images: [{\"t\":\"jpg\",\"w\":652,\"u\":\"https://gzhls.at/pix/e8/46/e84655223b5af524-l.webp\",\"s\":0,\"c\":\"Garmin\",\"h\":821},{\"c\":\"Garmin\",\"h\":816,\"u\":\"https://gzhls.at/pix/93/67/9367a92f8ab758f2-l.webp\",\"t\":\"jpg\",\"w\":666,\"s\":1},{\"c\":\"Garmin\",\"h\":863,\"t\":\"jpg\",\"w\":542,\"u\":\"https://gzhls.at/pix/f0/a3/f0a37a62fe2d0d24-l.webp\",\"s\":2},{\"s\":3,\"u\":\"https://gzhls.at/pix/f9/f9/f9f9140994d2a26a-l.webp\",\"t\":\"jpg\",\"w\":662,\"h\":810,\"c\":\"Garmin\"},{\"c\":\"Garmin\",\"h\":821,\"u\":\"https://gzhls.at/pix/f4/1e/f41eacf371b353bd-l.webp\",\"t\":\"jpg\",\"w\":652,\"s\":4},{\"u\":\"https://gzhls.at/pix/6b/da/6bda2b0c716c8627-l.webp\",\"w\":650,\"t\":\"jpg\",\"s\":5,\"c\":\"Garmin\",\"h\":821},{\"c\":\"Garmin\",\"h\":821,\"u\":\"https://gzhls.at/pix/6d/f4/6df44774606f9de3-l.webp\",\"w\":650,\"t\":\"jpg\",\"s\":6},{\"u\":\"https://gzhls.at/pix/af/a5/afa5ca17bcf0ba00-l.webp\",\"w\":540,\"t\":\"jpg\",\"s\":7,\"c\":\"Garmin\",\"h\":863},{\"u\":\"https://gzhls.at/pix/46/a2/46a293f03a6c9d1b-l.webp\",\"w\":338,\"t\":\"jpg\",\"s\":8,\"c\":\"Garmin\",\"h\":393}], highPrice: 571.34, lowPrice: 349, offerCount: 11, offers: [{\"industry_coop_badges_el\":\"\",\"payment_badges\":[{\"w\":10,\"key\":\"paypal\",\"img\":\"/b/payments/paypal.svg\",\"text\":\"PayPal\",\"title\":\"PayPal\",\"h\":12},{\"title\":\"VISA\",\"h\":8,\"key\":\"visa\",\"w\":25,\"text\":\"VISA\",\"img\":\"/b/payments/visa.svg\"},{\"title\":\"MasterCard\",\"h\":10,\"w\":16,\"key\":\"mastercard\",\"text\":\"MasterCard\",\"img\":\"/b/payments/mastercard.svg\"}],\"more\":0,\"availability_text_el\":\"Kreditkarte, PayPal \\u003cspan class='gh_extracost'\\u003e€ 4,50\\u003c/span\\u003e.\\u003cbr\\u003e\\u003cbr\\u003eLieferung in weitere Länder auf Anfrage.\\u003cbr\\u003eAbholung in den \\u003ca href=\\\"https://geizhals.de/merchants/sportscheck-de#branches\\\"\\u003eFilialen\\u003c/a\\u003e möglich\\u003cbr\\u003e\",\"raw_price\":349.0,\"merchant_name\":\"SportScheck\",\"ampel\":1,\"award_badges_el\":\"\\u003ca href=\\\"https://geizhals.at/redir/BAAAANh8P6TO0ndxNl_3gHwG_5iadUvagx8iZh-ZsUSZ_HGQOLWUbAEfmG38wTIXkEuR3UHI_GAFfPadYza4VNxbjtMg-_k5eYPwpsb0Qc55uROZUgQo9RFYPX6o5XMDOrgfWrcrV6WM2SwPwdT09bV2ezk\\\" rel=\\\"nofollow noopener\\\" target=\\\"_blank\\\"\\u003e\\u003cimg src=\\\"https://gzhls.at/b/badges/ehi_small.png\\\" width=\\\"60\\\" height=\\\"60\\\" alt=\\\"EHI GeprÃ¼fter Online Shop\\\" loading=\\\"lazy\\\"\\u003e\\u003c/a\\u003e \",\"ppu\":null,\"price_list_time\":\"\\u003ctime datetime=\\\"2026-12-25T13:56:11+0100\\\" title=\\\"Datumsformat: Tag.Monat.Jahr\\\"\\u003e25.12.2026, 13:56:11\\u003c/time\\u003e\",\"merchant_link_data\":{\"tracking_merchant\":\"SportScheck\",\"loc\":\"de\",\"url\":\"https://geizhals.de/redir/BAAAAEDqfxovg-Xdl1qwgTCHvWALLm-je9OBQGOHZ0WaiMxCmpLLIViN_czzbfJMHU5W3yp9eAm0riVsYBAy3s3bMJH6UwWsTqXysrrbIf3HT-GxWQ6sLrE9Nej9-MjePXZUaTMe3_iD8_Hy8mz1yu17d2iddBVessMHd6Tibo4OrPvmN6fiRWfw2UPaTfG4JlVwPJ5xBXLlfKINtTApWGfY5pVri8taBV2Et8nAj3jZ--AIJQ__w66bKdo3R4-Ts5MIycwp1ahDGrGIwH3c0hPg4U1fp7JNtKP3DP7nIeHHRcsGz8sTHJm9TdDy7Lrv35LwQlZk15_kPJiSfOMu33G-WN6wIr3s_N1U0NmUT2e8H0NAIgm2uLbXZfqb7MP6zfMwwg\",\"logo\":{\"h\":23,\"src\":\"https://gzhls.at/b/logos/7452.png\",\"w\":90},\"track_base\":\"/outshop\",\"has_analytics\":1,\"product_price\":349,\"name\":\"SportScheck\",\"flag\":\"de\"},\"price_el\":\"\\u003cspan class=\\\"gh_price\\\"\\u003e€ 349,00\\u003c/span\\u003e\",\"promotion\":null,\"delivery_time\":\"1-3 Werktage\",\"merchant_free_shipping\":null,\"ppu_merchant\":null,\"langtext\":null,\"description_text_short\":\"Garmin 010-02695-01 Garmin Edge 840 …\",\"multi_id\":7452,\"description_text\":\"Garmin 010-02695-01\\u003cbr\\u003eGarmin Edge 840 Fahrradcomputer",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 571.34
+    }
+   ],
+   "guenstigster": 349.0,
+   "neuer_tiefstwert": false,
+   "melden": false
   }
  ],
- "stand": "2026-12-25T01:05:16+01:00"
+ "stand": "2026-12-25T14:32:59+01:00"
 }
