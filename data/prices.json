@@ -90499,7 +90499,184 @@
    "guenstigster": 1147.8,
    "neuer_tiefstwert": false,
    "melden": false
+  },
+  {
+   "zeit": "2026-12-31T22:19:53+01:00",
+   "quellen": [
+    {
+     "quelle": "geizhals.de",
+     "url": "https://geizhals.de/apple-macbook-air-13-m5-mdhe4d-a-z1l6-a3743120.html",
+     "abgerufen_um": "2026-12-31T22:19:53+01:00",
+     "status": "nicht prüfbar",
+     "grund": "Seite nicht geladen: HTTP Error 429: Too Many Requests"
+    },
+    {
+     "quelle": "notebookinfo.de",
+     "url": "https://www.notebookinfo.de/produkt/apple-macbook-air-13-2026-m5-10c-cpu-8c-gpu-16gb-ram-512gb-ssd-mitternacht-mdhe4d-a-48211",
+     "abgerufen_um": "2026-12-31T22:19:53+01:00",
+     "status": "geprüft",
+     "tiefstpreis": 1179.0,
+     "angebote_anzahl": 7
+    },
+    {
+     "quelle": "mydealz.de",
+     "url": "https://www.mydealz.de/search?q=macbook+air+m5",
+     "abgerufen_um": "2026-12-31T22:19:53+01:00",
+     "status": "geprüft",
+     "grund": "2 aktive Deals zur Variante",
+     "deals": [
+      {
+       "titel": "Apple MacBook Air 13” M5 (2026) | 16 GB RAM / 512 GB SSD für 1.160 € – effektiv 1.102 € mit 5 % Shoop Cashback (Neukunden)",
+       "haendler": "Coolblue",
+       "preis": 1161,
+       "vorher": 1179,
+       "code": null,
+       "temperatur": 320.94,
+       "veroeffentlicht": "2026-11-21T23:47+01:00",
+       "url": "https://www.mydealz.de/share-deal/2878276"
+      },
+      {
+       "titel": "[CB+Edu] MacBook Air 13\" 2026 M5 10/8 Cores CPU/GPU | 16GB RAM | 512GB SSD | alle Farben | 3 Monate Finanzierung",
+       "haendler": "MacTrade",
+       "preis": 1126.83,
+       "vorher": 1229,
+       "code": "MTSPAR-75FZG",
+       "temperatur": 396.63,
+       "veroeffentlicht": "2026-10-10T08:37+02:00",
+       "url": "https://www.mydealz.de/share-deal/2852015"
+      }
+     ]
+    },
+    {
+     "quelle": "idealo.de",
+     "url": "https://www.idealo.de/preisvergleich/MainSearchProductCategory.html?q=MDHE4D%2FA",
+     "abgerufen_um": "2026-12-31T22:19:53+01:00",
+     "status": "nicht prüfbar",
+     "grund": "blockt automatische Abrufe (403), auch von GitHub"
+    },
+    {
+     "quelle": "billiger.de",
+     "url": "https://www.billiger.de/search?searchstring=MDHE4D%2FA",
+     "abgerufen_um": "2026-12-31T22:19:53+01:00",
+     "status": "nicht prüfbar",
+     "grund": "blockt automatische Abrufe (403)"
+    },
+    {
+     "quelle": "guenstiger.de",
+     "url": "https://www.guenstiger.de/Produkt/Apple/MacBook_Air_13_2026_M5_10_Core_CPU_8_Core_GPU_16GB_512GB_MDHE4D_A.html",
+     "abgerufen_um": "2026-12-31T22:19:53+01:00",
+     "status": "nicht prüfbar",
+     "grund": "blockt automatische Abrufe (403)"
+    },
+    {
+     "quelle": "check24.de",
+     "url": "https://preisvergleich.check24.de/search?query=MDHE4D%2FA",
+     "abgerufen_um": "2026-12-31T22:19:53+01:00",
+     "status": "nicht prüfbar",
+     "grund": "blockt automatische Abrufe (403)"
+    }
+   ],
+   "angebote": [
+    {
+     "haendler": "Coolblue.de",
+     "preis": 1179.0,
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 1179.0,
+     "url": "https://www.notebookinfo.de/produkt/apple-macbook-air-13-2026-m5-10c-cpu-8c-gpu-16gb-ram-512gb-ssd-mitternacht-mdhe4d-a-48211#preisvergleich",
+     "via": "notebookinfo.de",
+     "lieferung": "Morgen gratis geliefert",
+     "verfuegbar": true,
+     "variante_ok": true,
+     "preis_mit_code": 1179.0,
+     "cashback": "5 % über Shoop (nur Neukunden; später gutgeschrieben)",
+     "effektiv_mit_cashback": 1120.05
+    },
+    {
+     "haendler": "Cyberport",
+     "preis": 1199.0,
+     "versand": 6.99,
+     "versand_bekannt": true,
+     "gesamtpreis": 1205.99,
+     "url": "https://www.notebookinfo.de/produkt/apple-macbook-air-13-2026-m5-10c-cpu-8c-gpu-16gb-ram-512gb-ssd-mitternacht-mdhe4d-a-48211#preisvergleich",
+     "via": "notebookinfo.de",
+     "lieferung": "1-3 Werktage",
+     "verfuegbar": true,
+     "variante_ok": true,
+     "preis_mit_code": 1205.99,
+     "cashback": "3.5 % über Shoop (wird später gutgeschrieben, nicht im Preis enthalten)",
+     "effektiv_mit_cashback": 1163.78
+    },
+    {
+     "haendler": "Otto.de",
+     "preis": 1211.56,
+     "versand": 4.95,
+     "versand_bekannt": true,
+     "gesamtpreis": 1216.51,
+     "url": "https://www.notebookinfo.de/produkt/apple-macbook-air-13-2026-m5-10c-cpu-8c-gpu-16gb-ram-512gb-ssd-mitternacht-mdhe4d-a-48211#preisvergleich",
+     "via": "notebookinfo.de",
+     "lieferung": "lieferbar in 6 Wochen",
+     "verfuegbar": false,
+     "variante_ok": true,
+     "preis_mit_code": 1216.51
+    },
+    {
+     "haendler": "Conrad Electronic",
+     "preis": 1259.0,
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 1259.0,
+     "url": "https://www.notebookinfo.de/produkt/apple-macbook-air-13-2026-m5-10c-cpu-8c-gpu-16gb-ram-512gb-ssd-mitternacht-mdhe4d-a-48211#preisvergleich",
+     "via": "notebookinfo.de",
+     "lieferung": "Lieferung in 2 bis 5 Tagen",
+     "verfuegbar": true,
+     "variante_ok": true,
+     "preis_mit_code": 1259.0
+    },
+    {
+     "haendler": "Saturn",
+     "preis": 1269.0,
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 1269.0,
+     "url": "https://www.notebookinfo.de/produkt/apple-macbook-air-13-2026-m5-10c-cpu-8c-gpu-16gb-ram-512gb-ssd-mitternacht-mdhe4d-a-48211#preisvergleich",
+     "via": "notebookinfo.de",
+     "lieferung": "Lieferung in 3 - 4 Werktagen",
+     "verfuegbar": true,
+     "variante_ok": true,
+     "preis_mit_code": 1269.0
+    },
+    {
+     "haendler": "Jacob Elektronik",
+     "preis": 1276.06,
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 1276.06,
+     "url": "https://www.notebookinfo.de/produkt/apple-macbook-air-13-2026-m5-10c-cpu-8c-gpu-16gb-ram-512gb-ssd-mitternacht-mdhe4d-a-48211#preisvergleich",
+     "via": "notebookinfo.de",
+     "lieferung": "Sofort lieferbar",
+     "verfuegbar": true,
+     "variante_ok": true,
+     "preis_mit_code": 1276.06
+    },
+    {
+     "haendler": "Proshop",
+     "preis": 1311.17,
+     "versand": 4.99,
+     "versand_bekannt": true,
+     "gesamtpreis": 1316.16,
+     "url": "https://www.notebookinfo.de/produkt/apple-macbook-air-13-2026-m5-10c-cpu-8c-gpu-16gb-ram-512gb-ssd-mitternacht-mdhe4d-a-48211#preisvergleich",
+     "via": "notebookinfo.de",
+     "lieferung": "DE",
+     "verfuegbar": false,
+     "variante_ok": true,
+     "preis_mit_code": 1316.16
+    }
+   ],
+   "guenstigster": 1179.0,
+   "neuer_tiefstwert": false,
+   "melden": false
   }
  ],
- "stand": "2026-12-31T15:19:53+01:00"
+ "stand": "2026-12-31T22:19:53+01:00"
 }
