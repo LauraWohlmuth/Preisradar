@@ -25217,7 +25217,23 @@
    "guenstigster": null,
    "neuer_tiefstwert": false,
    "melden": false
+  },
+  {
+   "zeit": "2027-01-01T03:39:21+01:00",
+   "quellen": [
+    {
+     "quelle": "geizhals.de: Garmin Edge 1050",
+     "url": "https://geizhals.de/garmin-edge-1050-010-02890-01-a3217786.html",
+     "abgerufen_um": "2027-01-01T03:39:21+01:00",
+     "status": "nicht prüfbar",
+     "grund": "Seite nicht geladen: HTTP Error 429: Too Many Requests"
+    }
+   ],
+   "angebote": [],
+   "guenstigster": null,
+   "neuer_tiefstwert": false,
+   "melden": false
   }
  ],
- "stand": "2026-12-31T22:19:58+01:00"
+ "stand": "2027-01-01T03:39:21+01:00"
 }

@@ -2,9 +2,9 @@
 
 *Garmin Edge 840 Solar Fahrradcomputer, neu* · Zielpreis **0 €**
 
-**Stand 2026-12-31 22:20:** Keine Quelle konnte geprüft werden. Details unten.
+**Stand 2027-01-01 03:39:** Keine Quelle konnte geprüft werden. Details unten.
 
-Tiefstwert 349,99 € · Höchstwert 430,80 € · 131 Läufe seit 2026-11-27
+Tiefstwert 349,99 € · Höchstwert 430,80 € · 132 Läufe seit 2026-11-27
 
 ## Quellen
 
@@ -16,6 +16,7 @@ Tiefstwert 349,99 € · Höchstwert 430,80 € · 131 Läufe seit 2026-11-27
 
 | Zeit | günstigster Preis |
 |---|---:|
+| 2027-01-01 03:39 | – |
 | 2026-12-31 22:20 | – |
 | 2026-12-31 15:20 | 430,80 € |
 | 2026-12-31 02:39 | 430,80 € |
@@ -27,6 +28,5 @@ Tiefstwert 349,99 € · Höchstwert 430,80 € · 131 Läufe seit 2026-11-27
 | 2026-12-29 02:00 | 430,80 € |
 | 2026-12-28 17:21 | 430,80 € |
 | 2026-12-27 23:50 | 430,80 € |
-| 2026-12-27 19:26 | – |
 
 _Preise werden nie geschätzt: Was nicht lesbar war, steht als „nicht prüfbar“ da. Codes nur, wenn belegt und gültig; Cashback zählt nicht zum Preis. Vor dem Kauf im Shop prüfen._

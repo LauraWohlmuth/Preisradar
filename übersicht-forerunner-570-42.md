@@ -2,9 +2,9 @@
 
 *Garmin Forerunner 570, 42 mm, Cloud Blue Aluminium mit Armband Steinweiß/Cloud Blue (010-02970-01), neu* · Zielpreis **350 €**
 
-**Stand 2026-12-31 22:19:** Keine Quelle konnte geprüft werden. Details unten.
+**Stand 2027-01-01 03:39:** Keine Quelle konnte geprüft werden. Details unten.
 
-Tiefstwert 419 € · Höchstwert 449 € · 128 Läufe seit 2026-11-27
+Tiefstwert 419 € · Höchstwert 449 € · 129 Läufe seit 2026-11-27
 
 ## Quellen
 
@@ -20,6 +20,7 @@ Tiefstwert 419 € · Höchstwert 449 € · 128 Läufe seit 2026-11-27
 
 | Zeit | günstigster Preis |
 |---|---:|
+| 2027-01-01 03:39 | – |
 | 2026-12-31 22:19 | – |
 | 2026-12-31 15:19 | 424 € |
 | 2026-12-31 02:39 | 424 € |
@@ -31,6 +32,5 @@ Tiefstwert 419 € · Höchstwert 449 € · 128 Läufe seit 2026-11-27
 | 2026-12-29 02:00 | 440,80 € |
 | 2026-12-28 17:20 | 440,80 € |
 | 2026-12-27 23:50 | 440,80 € |
-| 2026-12-27 19:26 | – |
 
 _Preise werden nie geschätzt: Was nicht lesbar war, steht als „nicht prüfbar“ da. Codes nur, wenn belegt und gültig; Cashback zählt nicht zum Preis. Vor dem Kauf im Shop prüfen._

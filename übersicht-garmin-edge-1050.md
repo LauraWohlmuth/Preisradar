@@ -2,9 +2,9 @@
 
 *Garmin Edge 1050 Fahrradcomputer, neu* · Zielpreis **0 €**
 
-**Stand 2026-12-31 22:19:** Keine Quelle konnte geprüft werden. Details unten.
+**Stand 2027-01-01 03:39:** Keine Quelle konnte geprüft werden. Details unten.
 
-Tiefstwert 517,90 € · Höchstwert 548,98 € · 131 Läufe seit 2026-11-27
+Tiefstwert 517,90 € · Höchstwert 548,98 € · 132 Läufe seit 2026-11-27
 
 ## Quellen
 
@@ -16,6 +16,7 @@ Tiefstwert 517,90 € · Höchstwert 548,98 € · 131 Läufe seit 2026-11-27
 
 | Zeit | günstigster Preis |
 |---|---:|
+| 2027-01-01 03:39 | – |
 | 2026-12-31 22:19 | – |
 | 2026-12-31 15:20 | 522 € |
 | 2026-12-31 02:39 | 522 € |
@@ -27,6 +28,5 @@ Tiefstwert 517,90 € · Höchstwert 548,98 € · 131 Läufe seit 2026-11-27
 | 2026-12-29 02:00 | 522 € |
 | 2026-12-28 17:21 | 522 € |
 | 2026-12-27 23:50 | 522 € |
-| 2026-12-27 19:26 | – |
 
 _Preise werden nie geschätzt: Was nicht lesbar war, steht als „nicht prüfbar“ da. Codes nur, wenn belegt und gültig; Cashback zählt nicht zum Preis. Vor dem Kauf im Shop prüfen._
