@@ -2,24 +2,24 @@
 
 *Garmin Edge 840 Fahrradcomputer (010-02695-01), neu, ohne Solar und ohne Bundle* · Zielpreis **310 €**
 
-**Stand 2027-01-01 15:51: günstigster geprüfter Preis 341,99 €** (0 € zum Lauf davor), noch 31,99 € über dem Ziel
+**Stand 2027-01-01 22:40: günstigster geprüfter Preis 341,99 €** (0 € zum Lauf davor), noch 31,99 € über dem Ziel
 
-Tiefstwert 319,44 € · Höchstwert 349 € · 135 Läufe seit 2026-11-27
+Tiefstwert 319,44 € · Höchstwert 349 € · 136 Läufe seit 2026-11-27
 
 ## Angebote
 
 | Händler | Mit Code | Preis | Versand | Code | Cashback (später) |
 |---|---:|---:|---:|---|---|
-| [SportOkay.com Deutschland](https://geizhals.de/redir/BAAAAOHGNgn-lZYpZ_LB4j8PhZ3NZ3QliajS845u3yEs1UpaJMEg7UDxJ5D2Cbo96lDuEa6Gm2FOuTtN1krAGXVL_OuwvItJs3BNPvVFS2b-e6XDVnhNeghQS2okBdp3W3KWZQOVsO6aJVRXNMDsaERhfkmxnYNaZR44fIilf_KNlMttAmZl7bWO8JgcEIY-6q4eeBkcOg9afi2DnMLTi5-2lSdBC0PLzZeE1qqUItGzFKVJDmW148YkdXIbD38ii4gcMbhKw5LW_qBM3qCDwtc7Mf0) | **341,99 €** | 341,99 € | 0 € | – | – |
-| [SportScheck](https://geizhals.de/redir/BAAAAEDqfxovg-Xdl1qwgTCHvWALLm-je9OBQGOHZ0WaiMxCmpLLIViN_czzbfJMHU5W3yp9eAm0riVsYBAy3s3bMJH6UwWsTqXysrrbIf3HT-GxWQ6sLrE9Nej9-MjePXZUaTMe3_iD8_Hy8mz1yu17d2iddBVessMHd6Tibo4OrPvmN6fiRWfw2UPaTfG4JlVwPJ5xBXLlfKINtTApWGfY5pVri8taBV2Et8nAj3jZ--AIJQ__w66bKdo3R4-Ts5MIycwp1ahDGrGIwH3c0hPg4U1fp7JNtKP3DP7nIeHHRcsG9VbbwmzW2xKJ77LjvQn9BlZk15_kPJiSfOMu33G-WN5TyFxq0AWsf8tUyqeiiqfxzXywJZUWCFfvDAVdvaRRUQ) | **349 €** | 349 € | unbekannt | – | – |
-| [TechnikDirekt](https://geizhals.de/redir/BAAAANfDP1J7C1_RLO-4SZYGl_7KdHWJE0aRFzGp-BxGItW0k-rSK_vMwSbFBGchSFXaLa9J7Y1NcR05M9mijkr5voltDYJk-NYHazUHDiLBgje7nyeZ9RLMhhpOfn71JkDD38_Mby-dDMCn5QFC9IDYJgdLqIGjBOcNQM9WC8UD96J9hNaw3jtBq4GMnK7VZP1hyw) | **367,87 €** | 367,87 € | unbekannt | – | – |
-| [bike-components](https://geizhals.de/redir/BAAAAF7zF6dl6ohO5lnmptLkxFY17_cEKJt6trqS6SVtPYsUvYHbpTyYPVwvPx12N_p_73J9kVj6wLBqiqgFrsXLzLrvDCIsA_PivWYrVx9qS_WeP7P4YGwzxmLisYekvj714lmQNZ-mTYNBb5d13mj9FP-5M_wUiTq0GYDQSZ0Qq8eYZlU3hbfa2eiWPwJuXP6i1RqXAgkeU65tLvOFE4G8AafE4Zx1DdQ7Bq31dOLldHG_UJxwO7rvvcJnOijAOB_bbRh-NL6alNwtAPyNxTtz5N440SRfZZR5TFggC9FQAxcJkH_hOG_IyM6mR2dEfDStqKx6PQTZSWmurqi6H7gIdVqppUANS82KdmKsBLTEDF3cwVdQ86iOovW0WfapjFHZWrdJ5qxWR96q2vmCgsSGxn5Dhxqo3znw30Bhu1RZZQA5v2JhMbtJFLxqEITVW48QI00BHsI_3sXSD8jXFMa2qLM) | **369 €** | 369 € | unbekannt | – | – |
-| [galaxus](https://geizhals.de/redir/BAAAAGi7wiIMJgrvl_He2EpRfFAIjIRwaqKpBIYaLxJq4cjx_2sUapKKwq4kfvFCb6gmHGFTyskrpFIysK4zNsz9LJgWr8FJVLOIygqsZmWjgo7tQWmHdPvvLtkt0WEE5G8h_vwoX2BPh3iGw1Hhy7Vy3AlMaUMEICiVslPafCgAj6_8ZqkXdVJh05zgHoLpg_xgKlfKpCDQt-pvKcwWHzY0o4JCuaX-LT6ru4W6Sy3c8jv39EwvrYnoek3K3cc9hBwly62kTk14ZndIu4qzDP77UIhn0FPKoPoeSPBHFi739Bwl2UHd3tPLgmA1328Xlzho6w) | **385,21 €** | 385,21 € | 0 € | – | – |
-| [Bergzeit](https://geizhals.de/redir/BAAAAF52IPSO9D2P3yd-iV82UkrFQ_Z2og4vpCHSFks3oyLR8k_RVTdHRl60-bioY3v_ECr244nXV14vR6Gzrklr2upMXARNe-osHYqtcivm08EYH6Obk7unDlrviYXdUG6kceV2iTyt3VT_Pt-RPiLafgafVBJ30YgqtEal7mAJjQSU0sSkrMUTYjKVlQLiOEElLuTF_KacMT16GopLIvzeY9itN3r2JTKZzqp3BA-8nruJDuWYdQx8vwH0jB7Gac3QV-B_OsdVgHVpHD2jufBPiGM) | **385,95 €** | 385,95 € | 0 € | – | – |
-| [barax](https://geizhals.de/redir/BAAAAD5-XnBOl4dRmBzC-QdktyEazYsJsmSHOnMxYm5AJhIxAOSmTm36q2mOoc14XxpOOUdafzVDWKyhwRzVi8hvUk-jcT6jHYtgfItk2FjPWvpu8uHI1KNX27CG_iIXMmiJlM2KzeHzJ64WLl2BbKaWlME) | **398,53 €** | 398,53 € | unbekannt | – | – |
-| [DigitalEmporium](https://geizhals.de/redir/BAAAAM0auSk-zG59LlzFyuHybRrlWUvcowXcrxXWYjKZgHBuK_ngR7Zs8K_vwdzUTuuY2din8hkfsae6-EWg9llPB56geZ1OmAg1Vrjd-YxsMXI5JYCbebfljmKw9mc5NMJBxbutBLo_MIIu1X80bZmmb46B5Y_q24lqeHH1C_LgqCawzKDmhvCzejKSsqVtJtGCrLSmrAKJhwSMvHzU3K6rw0ce1E4XIAlnuN_Lb7NPqCiuhNaw3jtBq4GMnK7VZP1hyw) | **399,90 €** | 399,90 € | 0 € | – | – |
-| [mediareichgmbh](https://geizhals.de/redir/BAAAABMVxCMR9yPbsDFkFUHFUg2eGeenpkguE6JyLJnuKylW9B8cBwYf9-cS_xHj0T9W2jhFHHRusk4rbj1YFXyHTt_SHZG3O3GvytIfiX9ctToY9kZR4HmqO0ZZFmReTHurTzJRG3IR1hjrH-2D9gLLt3Z07Gg0IhZLyKiRa4avqGibKmkMu-6c-_yGebrWcXaB3aDja8Ucy8MObtQCDNfci_HaThP6G0tAsxQ6vSFpnWG4) | **417,92 €** | 417,92 € | 0 € | – | – |
-| [TTW Offroad](https://geizhals.de/redir/BAAAAIOKoiZ75O_vnMcb9LNP-15MQ8RuIbjySy65Z6UoTaZgdzmzddj6aJ1yeM1QCWG9lD_ErQiQpCu7M_4zCrPchbftpEATzJWHoXvagg7HAa96Q4caqN858N9AYbtUWWUAOeDHnlWeamS7bdDcqXsjhz5NAR7CP97F0g_I1xTGtqiz) | **571,34 €** | 571,34 € | 0 € | – | – |
+| [SportOkay.com Deutschland](https://geizhals.de/redir/BAAAAOHGNgn-lZYpZ_LB4j8PhZ3NZ3QliajS845u3yEs1UpaJMEg7UDxJ5D2Cbo96lDuEa6Gm2FOuTtN1krAGXVL_OuwvItJs3BNPvVFS2b-e6XDVnhNeghQS2okBdp3W3KWZQOVsO6aJVRXNMDsaERhfkmxnYNaZR44fIilf_KNlMttAmZl7bWO8JgcEIY-6q4eeBkcOg9afi2DnMLTi5-2lSfXDhC8bAykMKyE4FSOLtbKDmW148YkdXIbD38ii4gcMRSVSc2n6QPUseazqGSn-GS1BObfaE99D-P9Is8lyoYe) | **341,99 €** | 341,99 € | 0 € | – | – |
+| [SportScheck](https://geizhals.de/redir/BAAAAEDqfxovg-Xdl1qwgTCHvWALLm-je9OBQGOHZ0WaiMxCmpLLIViN_czzbfJMHU5W3yp9eAm0riVsYBAy3s3bMJH6UwWsTqXysrrbIf3HT-GxWQ6sLrE9Nej9-MjePXZUaTMe3_iD8_Hy8mz1yu17d2iddBVessMHd6Tibo4OrPvmN6fiRWfw2UPaTfG4JlVwPJ5xBXLlfKINtTApWGfY5pVri8taBV2Et8nAj3jZ--AIJQ__w66bKdo3R4-Ts5MIycwp1ahDGrGIwH3c0hPg4U1fp7JNtKP3DP7nIeHHRcsGz2eV4QpDLAdLfEGzBoMUkFZk15_kPJiSfOMu33G-WN6X0xjmJa3Z3fWUlkXVPoUc5hGwXjXxJ1SMKsf0fEL7Ug) | **349 €** | 349 € | unbekannt | – | – |
+| [TechnikDirekt](https://geizhals.de/redir/BAAAANfDP1J7C1_RLO-4SZYGl_7KdHWJE0aRFzGp-BxGItW0k-rSK_vMwSbFBGchSFXaLa9J7Y1NcR05M9mijkr5voltDYJk-NYHazUHDiLBgje7KraPpxtJT_M8arE1yO72us_Mby-dDMCn5QFC9IDYJgcayw0vW6w7KnG3Ad9VNBow32Bf1twKxIqlICdV6sRoZg) | **367,87 €** | 367,87 € | unbekannt | – | – |
+| [bike-components](https://geizhals.de/redir/BAAAAF7zF6dl6ohO5lnmptLkxFY17_cEKJt6trqS6SVtPYsUvYHbpTyYPVwvPx12N_p_73J9kVj6wLBqiqgFrsXLzLrvDCIsA_PivWYrVx9qS_WeP7P4YGwzxmLisYekvj714lmQNZ-mTYNBb5d13mj9FP-5M_wUiTq0GYDQSZ0Qq8eYZlU3hbfa2eiWPwJuXP6i1RqXAgkeU65tLvOFE4G8AafE4Zx1DdQ7Bq31dOLldHG_UJxwO7rvvcJnOijAOB_bbRh-NL6alNwtAPyNxTtz5N440SRfZZR5TFggC9FQAxcJkH_hOG_IyM6mR2dEfDStqKx6PQTZSWmurqi6H7gIdVqppUANS82KdmKsBLTEDF3cwVdQ86iOovW0WfapjFHZWkl2ezfx38qr7-mhgZGGIaBDhxqo3znw30Bhu1RZZQA5FgC0FWyfa0uVr8bAtt_dXEME8X4glQhUmUEkkvIw6z4) | **369 €** | 369 € | unbekannt | – | – |
+| [galaxus](https://geizhals.de/redir/BAAAAGi7wiIMJgrvl_He2EpRfFAIjIRwaqKpBIYaLxJq4cjx_2sUapKKwq4kfvFCb6gmHGFTyskrpFIysK4zNsz9LJgWr8FJVLOIygqsZmWjgo7tQWmHdPvvLtkt0WEE5G8h_vwoX2BPh3iGw1Hhy7Vy3AlMaUMEICiVslPafCgAj6_8ZqkXdVJh05zgHoLpg_xgKlfKpCDQt-pvKcwWHzY0o4JCuaX-LT6ru4W6Sy3c8jv3swdmTCsBhl7GlsbAQsr_Ga2kTk14ZndIu4qzDP77UIhTsmdkTLsrOxEObGrFO22WxuQCp9PvCvbU83YtUJbKCw) | **385,21 €** | 385,21 € | 0 € | – | – |
+| [Bergzeit](https://geizhals.de/redir/BAAAAF52IPSO9D2P3yd-iV82UkrFQ_Z2og4vpCHSFks3oyLR8k_RVTdHRl60-bioY3v_ECr244nXV14vR6Gzrklr2upMXARNe-osHYqtcivm08EYH6Obk7unDlrviYXdUG6kceV2iTyt3VT_Pt-RPiLafgafVBJ30YgqtEal7mAJjQSU0sSkrMUTYjKVlQLiOEElLoz1PVNbvrvHMBau_4ZMCMKtN3r2JTKZzqp3BA-8nruJw5g69nMqql_RUYD_7wVgpiztAy5HkNKMQ4963tkO8tM) | **385,95 €** | 385,95 € | 0 € | – | – |
+| [barax](https://geizhals.de/redir/BAAAAD5-XnBOl4dRmBzC-QdktyEazYsJsmSHOnMxYm5AJhIxAOSmTm36q2mOoc14XxpOOTw7M7Du82EyKjjRvP3R5BxmxZM63Fnxb042gsvvhFnOuz1hWVG6ghYgCcGN9Jxs20y30a97q7uyE5eJNTqe14E) | **398,53 €** | 398,53 € | unbekannt | – | – |
+| [DigitalEmporium](https://geizhals.de/redir/BAAAAM0auSk-zG59LlzFyuHybRrlWUvcowXcrxXWYjKZgHBuK_ngR7Zs8K_vwdzUTuuY2din8hkfsae6-EWg9llPB56geZ1OmAg1Vrjd-YxsMXI5JYCbebfljmKw9mc5NMJBxbutBLo_MIIu1X80bZmmb46B5Y_q24lqeHH1C_LgqCawTZdzh9o2JodbxCtoaZbXq7SmrAKJhwSMvHzU3K6rw0ffp2gH2Oy0xP4J0_79IO3e32Bf1twKxIqlICdV6sRoZg) | **399,90 €** | 399,90 € | 0 € | – | – |
+| [mediareichgmbh](https://geizhals.de/redir/BAAAABMVxCMR9yPbsDFkFUHFUg2eGeenpkguE6JyLJnuKylW9B8cBwYf9-cS_xHj0T9W2jhFHHRusk4rbj1YFXyHTt_SHZG3O3GvytIfiX9ctToY9kZR4HmqO0ZZFmReTHurTzJRG3IR1hjrH-2D9gLLt3Z07Gg0IhZLyKiRa4avqGib3ZhEGB8Q-61DEQGZ_QaTx6Dja8Ucy8MObtQCDNfci_GCfJhtRN7CfUNzms5t9s9g) | **417,92 €** | 417,92 € | 0 € | – | – |
+| [TTW Offroad](https://geizhals.de/redir/BAAAAIOKoiZ75O_vnMcb9LNP-15MQ8RuIbjySy65Z6UoTaZgdzmzddj6aJ1yeM1QCWG9lD_ErQiQpCu7M_4zCrPchbcu3D0JZPl37NFICGaiIonIQ4caqN858N9AYbtUWWUAOQLvWtHjd9HMF9kfcQfrwWlDBPF-IJUIVJlBJJLyMOs-) | **571,34 €** | 571,34 € | 0 € | – | – |
 
 ## Quellen
 
@@ -32,6 +32,7 @@ Tiefstwert 319,44 € · Höchstwert 349 € · 135 Läufe seit 2026-11-27
 
 | Zeit | günstigster Preis |
 |---|---:|
+| 2027-01-01 22:40 | 341,99 € |
 | 2027-01-01 15:51 | 341,99 € |
 | 2027-01-01 03:39 | – |
 | 2026-12-31 22:20 | – |
@@ -43,6 +44,5 @@ Tiefstwert 319,44 € · Höchstwert 349 € · 135 Läufe seit 2026-11-27
 | 2026-12-29 22:48 | 341,99 € |
 | 2026-12-29 15:53 | 341,99 € |
 | 2026-12-29 02:00 | 341,99 € |
-| 2026-12-28 17:21 | 341,99 € |
 
 _Preise werden nie geschätzt: Was nicht lesbar war, steht als „nicht prüfbar“ da. Codes nur, wenn belegt und gültig; Cashback zählt nicht zum Preis. Vor dem Kauf im Shop prüfen._
