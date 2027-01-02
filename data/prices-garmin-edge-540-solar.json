@@ -3977,7 +3977,42 @@
    "guenstigster": 585.97,
    "neuer_tiefstwert": false,
    "melden": false
+  },
+  {
+   "zeit": "2027-01-02T14:29:28+01:00",
+   "quellen": [
+    {
+     "quelle": "geizhals.de: Garmin Edge 540 Solar",
+     "url": "https://geizhals.de/garmin-edge-540-solar-010-02694-21-a2928610.html",
+     "abgerufen_um": "2027-01-02T14:29:28+01:00",
+     "status": "geprüft",
+     "tiefstpreis": 541.86,
+     "angebote_anzahl": 1,
+     "grund": "1 lieferbar"
+    }
+   ],
+   "angebote": [
+    {
+     "haendler": "galaxus",
+     "preis": 541.86,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAA5seWV4MaLUUWeHlVfethoIjIRwaqKpBIYaLxJq4cjxFYaD0in1u_qLXmYydMSt1ygL0EwqOJb2EzgnZAAmNoqjVJchwCSaXSOv-R8VfOLiT5wVOgmuxprGEWh3edk0b2ZDbhaxNZXqwoRxeZm79WomVGKMeDpOBbZU4wvCFZIveySMdxGhqtDXz--PWEXv6aGkSBfy0dl8w8T-G_zwm5p7jw_XuCRYtCFrVphDa0iEVpOxtz-K-TDGBr8jKLqsPapK0yS-1UrwcR47iG3qTP12fsN4ArSlDeQn9cwuyO-GPV-yFgvIUMZFaNXunLMBoA",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 541.86,
+     "lieferung": "8-12 Werktage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 541.86
+    }
+   ],
+   "guenstigster": 541.86,
+   "neuer_tiefstwert": false,
+   "melden": false
   }
  ],
- "stand": "2027-01-02T03:38:20+01:00"
+ "stand": "2027-01-02T14:29:28+01:00"
 }
