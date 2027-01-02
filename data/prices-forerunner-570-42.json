@@ -23454,7 +23454,196 @@
    "guenstigster": 439.0,
    "neuer_tiefstwert": false,
    "melden": false
+  },
+  {
+   "zeit": "2027-01-02T03:38:16+01:00",
+   "quellen": [
+    {
+     "quelle": "geizhals.de: Forerunner 570 42 mm Cloud Blue",
+     "url": "https://geizhals.de/garmin-forerunner-570-42mm-cloud-blue-aluminium-translucent-whitestone-cloud-blue-010-02970-01-a3493611.html",
+     "abgerufen_um": "2027-01-02T03:38:16+01:00",
+     "status": "geprüft",
+     "tiefstpreis": 439.0,
+     "angebote_anzahl": 14,
+     "grund": "9 lieferbar"
+    },
+    {
+     "quelle": "bike-components",
+     "url": "https://www.bike-components.de/de/Garmin/Forerunner-570-42-mm-Smartwatch-p216937/",
+     "abgerufen_um": "2027-01-02T03:38:16+01:00",
+     "status": "nicht prüfbar",
+     "grund": "Seite nicht geladen: HTTP Error 403: Forbidden"
+    },
+    {
+     "quelle": "r2-bike",
+     "url": "https://r2-bike.com/GARMIN-Forerunner-570-GPS-Lauf-und-Triathlon-Smartwatch-42-mm-Steinweiss-Cloud-Blue",
+     "abgerufen_um": "2027-01-02T03:38:16+01:00",
+     "status": "nicht prüfbar",
+     "grund": "Seite nicht geladen: HTTP Error 403: Forbidden"
+    },
+    {
+     "quelle": "Bike24",
+     "url": "https://www.bike24.de/p1936960.html",
+     "abgerufen_um": "2027-01-02T03:38:16+01:00",
+     "status": "nicht prüfbar",
+     "grund": "Seite nicht geladen: HTTP Error 403: Forbidden"
+    },
+    {
+     "quelle": "mydealz.de",
+     "url": "https://www.mydealz.de/search?q=forerunner+570",
+     "abgerufen_um": "2027-01-02T03:38:16+01:00",
+     "status": "geprüft",
+     "grund": "0 aktive Deals zur Variante",
+     "deals": []
+    }
+   ],
+   "angebote": [
+    {
+     "haendler": "Joybuy",
+     "preis": 439.0,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAG9TD8OV4g2CSchn_XP28xLMpQSGVZ3ycyU00uYMNdpsUnnt4LAukvj3HRX2QOOrWWUdbT6xxv5I2Ic5G8d4Z4Ripotab-oogPgJzS63Uyee-51g5WoXQJGlHL1m5MK7PfNGFU0wlVo8QVyw50SpaXaN0ksnfjGR7yrwzlVfYSxb0wcnfNunTmZnmHZ7H7C5FPmHJ1084QfGQZEjHA8Qbrp-ASeyB3bAUMvk6V36vvtJKV-Xzsuv4gQg6ji2aOcVGiMwcF0jlvG-xzJWfCZ0oLDotTS0c2y55TKHr2CmG2AKTqa5P_YnIPHhi190xZxlVQA_EZUXgsp1kr-uVE2Fn-20VaX35u4bt1ji9wHM_UO_6a4nlm_Q1vCrmcnb2n6UQw",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 439.0,
+     "lieferung": "Lieferzeit 1-2 Werktage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 439.0
+    },
+    {
+     "haendler": "e-tec.at",
+     "preis": 466.0,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAABW_v0UG4Tj3-AJmSEtTNX5UqPNmo8-uerWcG-FrbYxphkxm35-iD_fkMLlioVPfhA8muEM4xmnBr3laQTM9yBndPgqO7_9tXIRVCXFgQHGy2mA0jYj3MMBX1UovX7zfSQuaqLzl9-ZA-A7U7QCOhJjrirnd3RW3qqKrlYxR-NZrMlzo7v1Hz_1BFyyOUrAHFV88cOc0fYHyzVa8A8Vz-fnKCacKsGMfUxa0-XXT8CuMtMAOqwkvX-BTwb4EWel6V9wyzdywg_ZzeRnDZQHgml8R91mm4PPNYrSw8F9FdrbaRcbOtF8O6pH61e5NJEyIRfdeY4HLvRyLGNt-OFSZDLQRMHa4Y2P_DZd4-KaKovXKyIZm6xks2B1BmwZy8F_UBzajNO5ajHUXIySKjnYTzCw",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 466.0,
+     "lieferung": "ca. 2-3 Werktagen versandbereit, Lieferzeit 3-4 Werktage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 466.0
+    },
+    {
+     "haendler": "DiTech.at",
+     "preis": 470.9,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAABHOwfbSJ4XUlM9DLcr0sEbauVfASHIoQYMHnkctPBQ0OEqxcs7BPhdLgzX89ToexTMTqo8nlxjPnNt0IFXt8o_cfC1JAiLHRdepdVRBZY8jQa1LAUx8FEUXUD-uxE2CVDRfr32uzTlDKtsKGVE0BVcrvJKZ4Bs9zoQrusxLRtMDpPrJi2Omb2hNQ6o7DQMoGUYhEmx9hO4VUlIjtArtDT0AcEvqZ2zeCozpBxj8yiFHwjP6WAJ9Ia-UrYvqONy5LiTOM8wKHZEpAaqoP2_UhyPz88eMg8SIiNyYpAwUy9XGckTnyc8m0iTXmpR8ay5PbMl4O80aluOsqIj8sKQ-mrpaL7Z4W0KSZtQMyJqnZQUf43JccR4EMTj_IQyYO72wcwWPr9bZYMo3xa2F9vDpgnQ",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 470.9,
+     "lieferung": "ca. 2-3 Werktagen versandbereit, Lieferzeit 3-4 Werktage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 470.9
+    },
+    {
+     "haendler": "Mindfactory",
+     "preis": 477.9,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAALpFcgNVADZJ91mOqceiffvmeDEcIG9K73V5RC6uSPzF0yCv71bby8jytFOxlN-h7j2K0tnywYWhufnttBGB2zv00A-5fVEy41BBkCBdJ_yZYFuEviIuPtU2cI5BVDYUz-zbIgSUPgRc8-Xt_SdEQNvXAdJZHchF9929r0wpVVk1",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 477.9,
+     "lieferung": "Lagernd im Außenlager, Lieferung 2-3 Werktage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 477.9
+    },
+    {
+     "haendler": "Running Point",
+     "preis": 477.95,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAChttDisEv2Pt2d33GwMSzVMQ8RuIbjySy65Z6UoTaZgzqZ6bHTCAtwYX-w633GKaiTrPvCZrS8pUPPMAtFNrusnJv7wN7whDCDS4NyM2yNP6_2dMe8M4PQDBdGbWSeekeF5xfpgpGK4e5J3eafdPajZboW0Gz4VyZRzeFLb3UEj",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 477.95,
+     "lieferung": "2-3 Werktage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 477.95
+    },
+    {
+     "haendler": "JB-Computer",
+     "preis": 477.95,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAAq8WKMNRznudjFF1dxIvEOv_75L4fruzPCT0x_o-waIP3HJOIntr4irwKJlNYz1Sssy72xQjOnslXTfAuT4QJeHkitzK6fBtkbRGelbIyuec7jWLIVLahqE9M-E0jx8KxH9AxH-Crio1eM39VOhlnEIkvoRXiYYLptOfqd87VQsPFLalBvqakQtw2mVVJ3XF6z_greVMqHR-B8rZtnqyl0bEnMESKYXazmLUOi4MjkzeK7tAE-agCwymAaJg5VYeBPccNeOfwJ8p4RWVD6txCHZQd3e08uCYDXfbxeXOGjr",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 477.95,
+     "lieferung": "Auf Lager, sofort versandfertig Lieferzeit 1-2 Werktage",
+     "verfuegbar": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 477.95
+    },
+    {
+     "haendler": "Bergfreunde",
+     "preis": 478.46,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAAAsAv3eRojM9YxKiCbcr27011lutW_0ik-VeDd1XuD9SvFmwRmz8H8UQ0dhpjOIhRLRynuc40XzOJ683v72_jJtUCqVeeoGKP5Q8LoQK8BRRCdlU9eZFBGmX5YEJFKlzgxzRana90aHow6vxbctVnMDl8V3Tg7xBi8f0T1aLKAWNT1w4cY13iktNXiBKhhMS8BtruVDqP86URhSxtRuxU8eLHyQdFMJspkoSRTUh1vdOhLxkC2B9NbxZ78kBUwfTOGJQ8cjBntuRK9-RjzI1Ru5AdmsnDqEYDkcOp7zWETLn7SqcZ28ibeK-pBdnc1ZoMlCq7KZsnaleLM1KU5E2cNE",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 478.46,
+     "lieferung": "2 - 4 Werktage",
+     "verfuegbar": true,
+     "nicht_sofort": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 478.46
+    },
+    {
+     "haendler": "camp4.de",
+     "preis": 499.99,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAADVjihqinxazZ6mnzEkOCdkHBzsFgWL2TtJ0V-V5jBlCDBpRL9kylDoB3T_-IyeOrfRT65IuUPNcxVFd_q4bo4lkNurW0P27F0sWcb-GKwKvtK37k5A8tVDkzM-Ru3xp8GBbhL4iLj7VNnCOQVQ2FM-sUIPihEi0Nk9lDv_XXlTb1wHSWR3IRffdva9MKVVZNQ",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 499.99,
+     "lieferung": "Auf Lager, Lieferzeit 2-3 Werktage oder sofort in Berlin abholen",
+     "verfuegbar": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 499.99
+    },
+    {
+     "haendler": "jb-vertrieb",
+     "preis": 668.44,
+     "via": "geizhals.de",
+     "url": "https://geizhals.de/redir/BAAAABMVxCMR9yPbsDFkFUHFUg1PrVwP6vJCcmmGmDN5JIFH9B8cBwYf9-cS_xHj0T9W2jhFHHRusk4rbj1YFXyHTt_SHZG3O3GvytIfiX9ctToY9kZR4HmqO0ZZFmReTHurT0ScbDBeMzV4SGkK_hHzkjUBGhSYGCYHkdB_qP031kkGoosRvCvskd8Dp8HA7OVbpl2DW4ZECbF5kF0cEaDvCvNVhZ61i4KOsuz5l1Y6mgUdWhuehorGggrfACcRf0o9Rw",
+     "versand": 0.0,
+     "versand_bekannt": true,
+     "gesamtpreis": 668.44,
+     "lieferung": "lagernd",
+     "verfuegbar": true,
+     "preis_stand": null,
+     "variante_ok": true,
+     "netzteil_dabei": null,
+     "preis_mit_code": 668.44
+    }
+   ],
+   "guenstigster": 439.0,
+   "neuer_tiefstwert": false,
+   "melden": false
   }
  ],
- "stand": "2027-01-01T22:40:03+01:00"
+ "stand": "2027-01-02T03:38:16+01:00"
 }
